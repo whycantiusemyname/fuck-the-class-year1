@@ -5775,6 +5775,11 @@
     "sha256": "15d717b54daddcc10c1b1b5902b2a941d22522f8312c168d38d5b607dd365705"
   },
   {
+    "path": "物理/40_派生视图/主题题表.md",
+    "bytes": 23050,
+    "sha256": "02ecc0f8d69e116efd355fb6be872f77d046ea0de0bbf37bee3ec9f858bb3f76"
+  },
+  {
     "path": "物理/40_派生视图/大物上/README.md",
     "bytes": 2186,
     "sha256": "075eb6eed0d4212392916e964cd0f793e7952859524596766376a434bf688e78"
@@ -7793,6 +7798,11 @@
     "path": "物理/40_派生视图/大物上/清华题库高回报路线.md",
     "bytes": 5548,
     "sha256": "5a0b0c5d8c5946b060a8cfb22eb5fb753e85dab0d43cf605ab2efc7e03f1b8f4"
+  },
+  {
+    "path": "物理/40_派生视图/考频矩阵.md",
+    "bytes": 51532,
+    "sha256": "5199dbf36cd797eec0a507f1ca95a38c0a23988f5b47819276bfbbf149611100"
   },
   {
     "path": "物理/90_缓存/pdf-to-markdown/大学物理习题册（上）/certified.md",
@@ -11081,8 +11091,8 @@
   },
   {
     "path": "物理/90_缓存/s2-frequency-analysis.json",
-    "bytes": 1165948,
-    "sha256": "a8f5ab5abdfcd9b9516cfb386724af4b4c76eb31d3c78f54b959ee5b54fb0981"
+    "bytes": 698053,
+    "sha256": "eec2d621bf66b64f3e623edca2ddd9f5947c65fadbe29b126b1684a7fafb83e3"
   },
   {
     "path": "物理/90_缓存/扫描整理/2024-2025期末/2024-2025学年大学物理I期末_方向校正合并_补19.pdf",
@@ -11096,8 +11106,8 @@
   },
   {
     "path": "物理/README.md",
-    "bytes": 3062,
-    "sha256": "00453b688306168799afae0f1bc241c5a8956e30570fdd9de4c3ea14ce33eeb4"
+    "bytes": 3757,
+    "sha256": "d1a86d2b9de91d88058f6d28488501ed2cd7fcf161b9112cc0be1a86ac87f684"
   },
   {
     "path": "物理/大学物理习题册 (上)(2019.3.4) (2) (1).pdf",
