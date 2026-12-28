@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="870" height="366" viewBox="0 0 870 366" role="img" aria-labelledby="title desc">
+<title id="title">电子复习 A7 · 比较器及双向限幅支路</title>
+<desc id="desc">输入 Ui 经 R 到反相端。D1 和 D2 同向并联，阳极接反相端，阴极接地。同相端接地。放大器经 R 到输出，Dz1 与 Dz2 共阳极反串。电源 ±15 V，稳压值均为 5 V。</desc>
+<metadata>{"id": "A7", "source": "电子线路期末复习，第 2 页，A7"}</metadata>
+<rect width="870" height="366" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<g id="input">
+<title>两只输入二极管同向并联</title>
+<path d="M52 94H404 M204 94V255H363V170H404 M294 94V255 M363 255V302"/>
+<path d="M91.0 85h58v18h-58Z" fill="#ffffff"/>
+<text x="120" y="77" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="22" font-weight="normal">R</text>
+<circle cx="52" cy="94" r="5" stroke="#152535" stroke-width="2.6" fill="white"/>
+<text x="52" y="137" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="27" font-weight="normal" font-style="italic">U<tspan font-size="19.44" dy="6.21">i</tspan><tspan dy="-6.21">&#8203;</tspan></text>
+<g id="D1">
+<title>阳极接反相端，阴极接地</title>
+<circle cx="204" cy="94" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<g transform="translate(204 174) rotate(0)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 14H18"/>
+</g>
+<text x="229" y="182" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">D<tspan font-size="16.56" dy="5.29">1</tspan><tspan dy="-5.29">&#8203;</tspan></text>
+</g>
+<g id="D2">
+<title>阳极接反相端，阴极接地</title>
+<circle cx="294" cy="94" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<g transform="translate(294 174) rotate(0)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 14H18"/>
+</g>
+<text x="319" y="182" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">D<tspan font-size="16.56" dy="5.29">2</tspan><tspan dy="-5.29">&#8203;</tspan></text>
+</g>
+<circle cx="294" cy="255" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="363" cy="255" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M347 302h32 M353 308h20 M359 314h8" stroke-width="2.5"/>
+</g>
+<g id="A">
+<title>反相输入在上，同相输入接地，供电 ±15 V</title>
+<path d="M404 56.0l142 76.0l-142 76.0Z" fill="#ffffff"/>
+<text x="419" y="101.0" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="24" font-weight="normal">−</text>
+<text x="419" y="177.0" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="23" font-weight="normal">+</text>
+<text x="463.64" y="140" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">A</text>
+<text x="437" y="31" fill="#476278" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="19" font-weight="normal">±15 V</text>
+</g>
+<g id="clamp">
+<title>Dz1、Dz2 的阳极接在一起，两个阴极分别接输出和地</title>
+<path d="M546 132H798 M690 132V302"/>
+<path d="M578.0 123h58v18h-58Z" fill="#ffffff"/>
+<text x="607" y="115" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="22" font-weight="normal">R</text>
+<circle cx="690" cy="132" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="798" cy="132" r="5" stroke="#152535" stroke-width="2.6" fill="white"/>
+<text x="798" y="104" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="27" font-weight="normal" font-style="italic">U<tspan font-size="19.44" dy="6.21">o</tspan><tspan dy="-6.21">&#8203;</tspan></text>
+<g transform="translate(690 184) rotate(180)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 7V14H18V21"/>
+</g>
+<g transform="translate(690 252) rotate(0)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 7V14H18V21"/>
+</g>
+<path d="M674 302h32 M680 308h20 M686 314h8" stroke-width="2.5"/>
+<text x="723" y="190" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">D<tspan font-size="18.0" dy="5.75">z1</tspan><tspan dy="-5.75">&#8203;</tspan></text>
+<text x="723" y="259" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">D<tspan font-size="18.0" dy="5.75">z2</tspan><tspan dy="-5.75">&#8203;</tspan></text>
+</g>
+</g>
+</svg>

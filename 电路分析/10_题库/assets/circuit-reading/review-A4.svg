@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="632" height="392" viewBox="0 0 632 392" role="img" aria-labelledby="title desc">
+<title id="title">电子复习 A4 · 两只二极管的工作状态</title>
+<desc id="desc">D1、D2 的阳极共接输出上端。D1 阴极接数值未标的电源正端，D2 阴极接公共端。输出上端经 1 kΩ 接 3 V 电源正端。两电源负端共接输出下端。</desc>
+<metadata>{"id": "A4", "source": "电子线路期末复习，第 1 页，A4"}</metadata>
+<rect width="632" height="392" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<g id="return">
+<title>输出下端与两电源的负端</title>
+<path d="M116 221V337H546 M209 166V337 M426 277V337"/>
+<circle cx="209" cy="337" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="426" cy="337" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+</g>
+<g id="E">
+<title>左电源，上正下负，大小未标</title>
+<path d="M116 207V77H290"/>
+<path d="M97 207h38 M106 221h20" stroke-width="3"/>
+<text x="83" y="202" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="21" font-weight="normal">+</text>
+<text x="83" y="241" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="21" font-weight="normal">−</text>
+<text x="63" y="181" fill="#914122" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">E</text>
+<text x="63" y="271" fill="#914122" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="18" font-weight="normal">未标值</text>
+</g>
+<g id="D1">
+<title>阳极 Uo，阴极 E</title>
+<path d="M318 77H546"/>
+<g transform="translate(304 77) rotate(90)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 14H18"/>
+</g>
+<text x="304" y="46" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">D<tspan font-size="18.72" dy="5.98">1</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+</g>
+<g id="D2">
+<title>阳极 Uo，阴极公共端</title>
+<path d="M209 166H290 M318 166H426"/>
+<g transform="translate(304 166) rotate(90)">
+<path d="M-16 -14H16L0 14Z" fill="#ffffff"/>
+<path d="M-18 14H18"/>
+</g>
+<text x="304" y="135" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">D<tspan font-size="18.72" dy="5.98">2</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+</g>
+<g id="pull-up">
+<title>1 kΩ 与 3 V 电源串联</title>
+<path d="M426 77V263"/>
+<circle cx="426" cy="77" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="426" cy="166" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M417 191.0h18v50h-18Z" fill="#ffffff"/>
+<text x="445" y="222.8" fill="#152535" stroke="none" text-anchor="start" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="20" font-weight="normal">1 kΩ</text>
+<path d="M407 263h38 M416 277h20" stroke-width="3"/>
+<text x="453" y="276.6" fill="#125a96" stroke="none" text-anchor="start" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="20" font-weight="normal">3 V</text>
+</g>
+<g id="Uo">
+<title>上正下负</title>
+<circle cx="546" cy="77" r="5" stroke="#152535" stroke-width="2.6" fill="white"/>
+<circle cx="546" cy="337" r="5" stroke="#152535" stroke-width="2.6" fill="white"/>
+<text x="546" y="118" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="25" font-weight="normal">+</text>
+<text x="546" y="307" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="25" font-weight="normal">−</text>
+<text x="547" y="216" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="32" font-weight="normal" font-style="italic">U<tspan font-size="23.04" dy="7.36">o</tspan><tspan dy="-7.36">&#8203;</tspan></text>
+</g>
+</g>
+</svg>

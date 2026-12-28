@@ -11691,8 +11691,8 @@
   },
   {
     "path": "电路分析/10_题库/README.md",
-    "bytes": 2008,
-    "sha256": "df01b3ac6b527dbcbc5f09d89615adc1fad9a32cf79cd1f56180980e81b2a464"
+    "bytes": 1381,
+    "sha256": "6ad1b0f1b3a070034154964d4434dd004bc1572c6012e3c41f141e1149bc0984"
   },
   {
     "path": "电路分析/10_题库/_标签库.md",
@@ -13095,6 +13095,26 @@
     "sha256": "6e6c27ef338b76e9a89d058e7dcc49254d70db320dd4275d875604983b9ae455"
   },
   {
+    "path": "电路分析/10_题库/assets/circuit-reading/2018-2019-A-figure9.svg",
+    "bytes": 17780,
+    "sha256": "1ad16560fc7b475f3208ba7dd5b0adf4bbca279ed02231c717619ed9f0a9308a"
+  },
+  {
+    "path": "电路分析/10_题库/assets/circuit-reading/review-A4.svg",
+    "bytes": 4398,
+    "sha256": "73223f820bb27f805831d4eea241b4c6b1d0ad0117ed2a040416208c32a783e2"
+  },
+  {
+    "path": "电路分析/10_题库/assets/circuit-reading/review-A7.svg",
+    "bytes": 5347,
+    "sha256": "45d62f9561c06fa5b5281907213a8b9b0cd36172dc69fa1ecd890882edafdcce"
+  },
+  {
+    "path": "电路分析/10_题库/assets/circuit-reading/simulation6-signal.svg",
+    "bytes": 5787,
+    "sha256": "547a1d0c8ca26d3659936dc7008c0c8b068dfa658a52543bfcbf377a125077f6"
+  },
+  {
     "path": "电路分析/10_题库/assets/conditional-models/loaded-highpass-check.svg",
     "bytes": 55660,
     "sha256": "f13650773b67690b85d5022c83b304f5d950fb3a18eb88e90498c5b298a630aa"
@@ -13546,8 +13566,8 @@
   },
   {
     "path": "电路分析/10_题库/仿真作业6_题面整理.md",
-    "bytes": 3395,
-    "sha256": "eec9b641bee13724da1b3a0caeb08b470b07e55ae73360c9bef4cfe2d09682b7"
+    "bytes": 4246,
+    "sha256": "424e9cb6615bd239793f49992eaa471d3ef0d6dff65c777b249686a5cd3c7609"
   },
   {
     "path": "电路分析/10_题库/仿真作业入库说明.md",
@@ -13581,8 +13601,8 @@
   },
   {
     "path": "电路分析/10_题库/成惠团队期末卷_5-9章/2018-2019电路分析与模拟电路期末A_5-9章题面整理.md",
-    "bytes": 11628,
-    "sha256": "e5307cf2abe1616ea76ef87c76abdacb47da6d8aec95d421e8acc9d6baa18618"
+    "bytes": 12829,
+    "sha256": "aaf69b7a20653969c2bb1328369f7f174707fb03527c984d9f2ecd13ef1adb20"
   },
   {
     "path": "电路分析/10_题库/成惠团队期末卷_5-9章/2018-2019电路分析与电子线路期末_5-9章题面整理.md",
@@ -14741,8 +14761,8 @@
   },
   {
     "path": "电路分析/10_题库/电子线路期末复习_题面整理.md",
-    "bytes": 44838,
-    "sha256": "26bb6f2a2bc2f70f469791064293f78a96af063c480b1a7a2b932a4e1af6af12"
+    "bytes": 45391,
+    "sha256": "d3e40592a24318ce6cf8bc4151564225905aa2cfcf7a0a4a5a5ed90f5f1fd8d2"
   },
   {
     "path": "电路分析/10_题库/第5章课后习题_覆盖核查.md",
@@ -14967,12 +14987,12 @@
   {
     "path": "电路分析/40_派生视图/考频矩阵.md",
     "bytes": 33968,
-    "sha256": "44ef0b6f67ed98b606443c605dd58300a0afd51fff58df5ce8363822c82ea0d0"
+    "sha256": "d17bd8aba5dfe92d8c1e353f153e06331c6cf5cef77e6b4bfd1368b1e30999e5"
   },
   {
     "path": "电路分析/40_派生视图/解答完成索引.md",
-    "bytes": 6166,
-    "sha256": "51a5e76ed072ed66f89c8fa894ed8616822f84d873690233dbeae30dccab177b"
+    "bytes": 6453,
+    "sha256": "9224d570d45002ba14e31cfcd99aeaf801c3c4b30f379b430388ee8651056309"
   },
   {
     "path": "电路分析/40_派生视图/逐章图像重绘/全科重绘进度与待确认.md",
@@ -15097,7 +15117,7 @@
   {
     "path": "电路分析/90_缓存/s2-frequency-analysis.json",
     "bytes": 268873,
-    "sha256": "e9f82a075f4eb6526fcb82f0e86db5d2a20499a2e812ff8ab96d4e866dc3569f"
+    "sha256": "2dec69420124659c1433bd22be085fd5dde4b04ac02da33945d4204630f9f8f3"
   },
   {
     "path": "电路分析/90_缓存/s8-solo-20260909/chapter06-visual-sources.json",
@@ -15121,7 +15141,7 @@
   },
   {
     "path": "电路分析/README.md",
-    "bytes": 1975,
-    "sha256": "a1626de3a5a94344cb09e8cc2d58647fd1e8b7f745675aba98c97ffb017bceee"
+    "bytes": 1897,
+    "sha256": "7a2dcf752b96ecdb9921438597a54eaf17871be084bea13bb8f3ca6a13103689"
   }
 ]
