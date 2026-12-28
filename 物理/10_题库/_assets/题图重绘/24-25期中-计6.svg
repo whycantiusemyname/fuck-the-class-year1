@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="595" height="500" viewBox="0 0 595 500" role="img" aria-labelledby="title desc">
+<title id="title">细链跨过均匀滑轮</title>
+<desc id="desc">细链从左端 A 上行至 B，沿滑轮上缘绕至 C，再竖直下垂至 D。滑轮中心为 O，半径 R。起始时右段 CD 长 L，长于左段。x 轴以轮心高度为零，向下为正。原扫描局部标记不清，几何关系结合题干重建。</desc>
+<metadata>{"id": "24-25期中-计6", "question": "24-25期中-计6", "source": "大学物理 I 2024–2025 期中 PDF 第 4 页"}</metadata>
+<rect width="595" height="500" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="221" cy="170" r="99" stroke="#152535" stroke-width="2.5" fill="#f0f5f9"/>
+<circle cx="221" cy="170" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M64 170H489" stroke="#476278" stroke-width="1.5" stroke-dasharray="8 6"/>
+<path d="M221 170L283.35 107.65" stroke="#152535" stroke-width="2.1"/>
+<path d="M290 101 L285.26 111.81 L279.19 105.74Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="234" y="123" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">R</text>
+<text x="218" y="201" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">O</text>
+<g id="chain">
+<title>AB 与 CD 竖直，BC 包绕上半周</title>
+<path d="M118 302V170A103 103 0 0 1 324 170V430" stroke="#125a96" stroke-width="5"/>
+<circle cx="118" cy="302" r="4.7" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="97" y="313" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">A</text>
+<circle cx="118" cy="170" r="4.7" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="95" y="160" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">B</text>
+<circle cx="324" cy="170" r="4.7" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="345" y="161" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">C</text>
+<circle cx="324" cy="430" r="4.7" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="303" y="438" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">D</text>
+</g>
+<path d="M334 430H410" stroke="#476278" stroke-width="1.5"/>
+<path d="M398 170L398 430" stroke="#476278" stroke-width="1.7"/>
+<path d="M398 430 L394.10 420.00 L401.90 420.00Z" stroke="#476278" fill="#476278" stroke-width="0.9"/>
+<path d="M398 170 L401.90 180.00 L394.10 180.00Z" stroke="#476278" fill="#476278" stroke-width="0.9"/>
+<text x="418" y="310" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">L</text>
+<path d="M490 170L490.0 450.6" stroke="#152535" stroke-width="2.5"/>
+<path d="M490 462 L484.93 449.00 L495.07 449.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="518" y="181" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="20" font-weight="normal">0</text>
+<text x="518" y="458" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">x</text>
+</g>
+</svg>

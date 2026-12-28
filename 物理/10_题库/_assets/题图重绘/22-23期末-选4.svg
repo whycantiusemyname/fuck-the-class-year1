@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="608" height="310" viewBox="0 0 608 310" role="img" aria-labelledby="title desc">
+<title id="title">横波向负 x 方向传播</title>
+<desc id="desc">水平轴为 x。在点 1 波形向下穿过零位，点 2 为波谷，点 3 向上穿过零位。波沿负 x 方向传播。仅按原图标出点位，不指定长度单位。</desc>
+<metadata>{"id": "22-23期末-选4", "question": "22-23期末-选4", "source": "大学物理 I 2022–2023 期末，历年试卷合集 PDF 第 23 页"}</metadata>
+<rect width="608" height="310" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M54 150L557.6 150.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M568 150 L556.00 154.68 L556.00 145.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M81 273L81.0 32.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M81 22 L85.68 34.00 L76.32 34.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="565" y="136" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">x</text>
+<text x="97" y="34" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">y</text>
+<text x="71" y="172" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">O</text>
+<text x="66" y="75" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">A</text>
+<text x="66" y="238" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">−A</text>
+<path d="M81 68L156 68" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M81 232L306 232" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M306 150L306 232" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M81.00 150.00C87.30 139.17 93.61 128.35 99.91 118.36C106.22 108.37 112.52 99.23 118.83 91.62C125.13 84.02 131.43 77.97 137.74 73.92C144.04 69.88 150.35 67.86 156.65 68.01C162.96 68.16 169.26 70.48 175.57 74.79C181.87 79.10 188.17 85.41 194.48 93.22C200.78 101.03 207.09 110.34 213.39 120.44C219.70 130.54 226.00 141.42 232.30 152.24C238.61 163.06 244.91 173.82 251.22 183.69C257.52 193.56 263.83 202.54 270.13 209.93C276.43 217.32 282.74 223.12 289.04 226.88C295.35 230.65 301.65 232.37 307.96 231.93C314.26 231.49 320.57 228.87 326.87 224.29C333.17 219.71 339.48 213.16 345.78 205.15C352.09 197.13 358.39 187.66 364.70 177.46C371.00 167.26 377.30 156.33 383.61 145.52C389.91 134.71 396.22 124.02 402.52 114.28C408.83 104.53 415.13 95.74 421.43 88.57C427.74 81.39 434.04 75.85 440.35 72.37C446.65 68.88 452.96 67.45 459.26 68.19C465.57 68.93 471.87 71.84 478.17 76.68C484.48 81.53 490.78 88.32 497.09 96.53C503.39 104.74 509.70 114.36 516.00 124.66" stroke="#125a96" stroke-width="3.5"/>
+<circle cx="231" cy="150" r="3.3" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="222" y="176" fill="#152535" stroke="none" text-anchor="end" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="19" font-weight="normal">1</text>
+<circle cx="306" cy="150" r="3.3" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="297" y="176" fill="#152535" stroke="none" text-anchor="end" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="19" font-weight="normal">2</text>
+<circle cx="381" cy="150" r="3.3" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="390" y="176" fill="#152535" stroke="none" text-anchor="start" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="19" font-weight="normal">3</text>
+<path d="M359 63L286.4 63.0" stroke="#07685f" stroke-width="3"/>
+<path d="M274 63 L288.00 57.54 L288.00 68.46Z" stroke="#07685f" fill="#07685f" stroke-width="0.9"/>
+<text x="315" y="48" fill="#07685f" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="22" font-weight="normal" font-style="italic">u</text>
+</g>
+</svg>

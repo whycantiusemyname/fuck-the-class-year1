@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="554" height="294" viewBox="0 0 554 294" role="img" aria-labelledby="title desc">
+<title id="title">两列相干波传播到同一点</title>
+<desc id="desc">S₁ 在左上，S₂ 在左下，两列波均由波源传到右侧 P 点。S₁P 的路程为 r₁，S₂P 的路程为 r₂，图示未标出两源的初相大小。</desc>
+<metadata>{"id": "22-23期末-选2", "question": "22-23期末-选2", "source": "大学物理 I 2022–2023 期末，历年试卷合集 PDF 第 23 页"}</metadata>
+<rect width="554" height="294" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 66H478L70 241" stroke-width="2.7"/>
+<path d="M276 66 L261.00 71.85 L261.00 60.15Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M274 153.5 L262.52 164.79 L257.91 154.04Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<circle cx="70" cy="66" r="5" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="70" y="46" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">S<tspan font-size="18.72" dy="5.98">1</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+<circle cx="70" cy="241" r="5" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="70" y="221" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">S<tspan font-size="18.72" dy="5.98">2</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+<circle cx="478" cy="66" r="5" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="478" y="46" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">P</text>
+<text x="274" y="46" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">r<tspan font-size="18.0" dy="5.75">1</tspan><tspan dy="-5.75">&#8203;</tspan></text>
+<text x="287" y="185" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">r<tspan font-size="18.0" dy="5.75">2</tspan><tspan dy="-5.75">&#8203;</tspan></text>
+</g>
+</svg>

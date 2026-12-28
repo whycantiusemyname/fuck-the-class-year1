@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="610" height="345" viewBox="0 0 610 345" role="img" aria-labelledby="title desc">
+<title id="title">合力随时间的变化</title>
+<desc id="desc">横轴为时间 t，纵轴为合力 F。一个周期内曲线从零上升，正峰值 F₀，半周期时向下过零，随后为负，周期末回到零。曲线按题给正弦函数绘制。</desc>
+<metadata>{"id": "24-25期中-计1", "question": "24-25期中-计1", "source": "大学物理 I 2024–2025 期中 PDF 第 2 页"}</metadata>
+<rect width="610" height="345" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 168L558.6 168.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M569 168 L557.00 172.68 L557.00 163.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M83 306L83.0 36.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M83 26 L87.68 38.00 L78.32 38.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="566" y="154" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">t</text>
+<text x="99" y="38" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">F</text>
+<text x="73" y="190" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">O</text>
+<path d="M83 76L189 76" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="70" y="82" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">F<tspan font-size="17.28" dy="5.52">0</tspan><tspan dy="-5.52">&#8203;</tspan></text>
+<text x="314" y="145" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="22" font-weight="normal" font-style="italic">T/2</text>
+<text x="507" y="198" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">T</text>
+<g id="force">
+<title>F = F₀ sin(2πt/T)，0 ≤ t ≤ T</title>
+<path d="M83.00 168.00C91.83 155.96 100.67 143.92 109.50 132.79C118.33 121.67 127.17 111.46 136.00 102.95C144.83 94.43 153.67 87.61 162.50 83.00C171.33 78.39 180.17 76.00 189.00 76.00C197.83 76.00 206.67 78.39 215.50 83.00C224.33 87.61 233.17 94.43 242.00 102.95C250.83 111.46 259.67 121.67 268.50 132.79C277.33 143.92 286.17 155.96 295.00 168.00C303.83 180.04 312.67 192.08 321.50 203.21C330.33 214.33 339.17 224.54 348.00 233.05C356.83 241.57 365.67 248.39 374.50 253.00C383.33 257.61 392.17 260.00 401.00 260.00C409.83 260.00 418.67 257.61 427.50 253.00C436.33 248.39 445.17 241.57 454.00 233.05C462.83 224.54 471.67 214.33 480.50 203.21C489.33 192.08 498.17 180.04 507.00 168.00" stroke="#125a96" stroke-width="3.5"/>
+</g>
+</g>
+</svg>

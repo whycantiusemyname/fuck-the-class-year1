@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="514" height="239" viewBox="0 0 514 239" role="img" aria-labelledby="title desc">
+<title id="title">选项 A · 速度随时间变化</title>
+<desc id="desc">起点为正峰值，1 s 处为负峰值，2 s 处为正峰值。横轴为 t（秒），纵轴为速度 v。</desc>
+<metadata>{"id": "22-23期末-选5-A", "question": "22-23期末-选5", "source": "大学物理 I 2022–2023 期末，历年试卷合集 PDF 第 23 页"}</metadata>
+<rect width="514" height="239" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M68 119L475.6 119.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M486 119 L474.00 123.68 L474.00 114.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M87 216L87.0 28.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M87 18 L91.68 30.00 L82.32 30.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="483" y="105" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">t (s)</text>
+<text x="103" y="30" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">v</text>
+<text x="69" y="139" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="17" font-weight="normal">0</text>
+<text x="179.5" y="97" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="17" font-weight="normal">0.5</text>
+<path d="M246 119L246 185.0" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="246" y="107" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="17" font-weight="normal">1</text>
+<path d="M405 119L405 53.0" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="405" y="141" fill="#152535" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="17" font-weight="normal">2</text>
+<text x="72" y="57" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">ωA</text>
+<path d="M87.00 53.00C93.65 53.00 100.31 54.73 106.96 58.07C113.62 61.40 120.27 66.34 126.93 72.49C133.58 78.65 140.24 86.03 146.89 94.06C153.54 102.10 160.20 110.78 166.85 119.46C173.51 128.14 180.16 136.80 186.82 144.79C193.47 152.78 200.13 160.08 206.78 166.16C213.43 172.23 220.09 177.06 226.74 180.28C233.40 183.50 240.05 185.11 246.71 184.99C253.36 184.87 260.02 183.02 266.67 179.57C273.32 176.13 279.98 171.09 286.63 164.85C293.29 158.61 299.94 151.16 306.60 143.08C313.25 135.00 319.91 126.29 326.56 117.62C333.21 108.94 339.87 100.31 346.52 92.37C353.18 84.43 359.83 77.19 366.49 71.20C373.14 65.22 379.80 60.49 386.45 57.38C393.10 54.27 399.76 52.78 406.41 53.03C413.07 53.27 419.72 55.24 426.38 58.80C433.03 62.36 439.69 67.49 446.34 73.82" stroke="#125a96" stroke-width="3.5"/>
+</g>
+</svg>

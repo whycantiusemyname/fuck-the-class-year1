@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="598" height="302" viewBox="0 0 598 302" role="img" aria-labelledby="title desc">
+<title id="title">向正 x 方向传播的波在 t = 1 s 时的波形</title>
+<desc id="desc">位移沿纵轴，横轴是位置。波从原点向右先形成一个波峰，在 P 点沿负斜率过零，随后出现波谷。波沿正 x 方向传播，周期为 2 s。</desc>
+<metadata>{"id": "22-23期末-选5-波形", "question": "22-23期末-选5", "source": "大学物理 I 2022–2023 期末，历年试卷合集 PDF 第 23 页"}</metadata>
+<rect width="598" height="302" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M45 153L554.6 153.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M565 153 L553.00 157.68 L553.00 148.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M72 273L72.0 33.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M72 23 L76.68 35.00 L67.32 35.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="562" y="139" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">x</text>
+<text x="88" y="35" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">Y</text>
+<text x="62" y="175" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">O</text>
+<path d="M72 77L169 77" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="56" y="84" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="22" font-weight="normal" font-style="italic">A</text>
+<path d="M72.00 153.00C80.26 142.83 88.53 132.67 96.79 123.30C105.05 113.94 113.31 105.39 121.58 98.33C129.84 91.27 138.10 85.69 146.37 82.05C154.63 78.40 162.89 76.69 171.16 77.05C179.42 77.40 187.68 79.82 195.94 84.12C204.21 88.42 212.47 94.59 220.73 102.15C229.00 109.70 237.26 118.64 245.52 128.26C253.79 137.87 262.05 148.16 270.31 158.30C278.57 168.45 286.84 178.44 295.10 187.50C303.36 196.56 311.63 204.68 319.89 211.22C328.15 217.76 336.41 222.71 344.68 225.68C352.94 228.65 361.20 229.65 369.47 228.58C377.73 227.52 385.99 224.40 394.26 219.47C402.52 214.54 410.78 207.80 419.04 199.79C427.31 191.78 435.57 182.49 443.83 172.67C452.10 162.85 460.36 152.49 468.62 142.42C476.89 132.35 485.15 122.57 493.41 113.86C501.67 105.14 509.94 97.49 518.20 91.51" stroke="#125a96" stroke-width="3.5"/>
+<circle cx="266" cy="153" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="253" y="181" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">P</text>
+<path d="M357 68L424.6 68.0" stroke="#07685f" stroke-width="3"/>
+<path d="M437 68 L423.00 73.46 L423.00 62.54Z" stroke="#07685f" fill="#07685f" stroke-width="0.9"/>
+<text x="395" y="50" fill="#07685f" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">u</text>
+</g>
+</svg>

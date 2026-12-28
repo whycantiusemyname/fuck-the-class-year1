@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="596" height="324" viewBox="0 0 596 324" role="img" aria-labelledby="title desc">
+<title id="title">简谐振动的可辨轮廓（时间刻度待核）</title>
+<desc id="desc">横轴 t，单位秒。纵轴 x，单位厘米。曲线从正位移继续上升，峰值标注 4 cm。原卷首个时间标记被手写笔迹覆盖，示意图不补时间刻度，也不据图宽估计周期。</desc>
+<metadata>{"id": "22-23期末-选3", "question": "22-23期末-选3", "source": "大学物理 I 2022–2023 期末，历年试卷合集 PDF 第 23 页"}</metadata>
+<rect width="596" height="324" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M48 148L546.6 148.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M557 148 L545.00 152.68 L545.00 143.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M75 245L75.0 31.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M75 21 L79.68 33.00 L70.32 33.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="554" y="134" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">t (s)</text>
+<text x="91" y="33" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">x (cm)</text>
+<text x="65" y="170" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">O</text>
+<path d="M75 69L450 69" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="59" y="74" fill="#152535" stroke="none" text-anchor="end" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="20" font-weight="normal">4</text>
+<path d="M75 109C101 80 115 69 134 69C195 69 231 227 292 227S389 69 450 69Q491 69 528 178" stroke="#125a96" stroke-width="3.5"/>
+<text x="305" y="292" fill="#914122" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="18" font-weight="normal">时间刻度被遮挡，横向距离仅作示意</text>
+</g>
+</svg>

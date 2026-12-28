@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="572" height="385" viewBox="0 0 572 385" role="img" aria-labelledby="title desc">
+<title id="title">质点从 A 到 B 的轨迹及速度</title>
+<desc id="desc">A 在正 x 轴上，速度与正 x 轴成 45°，指向右上。B 处切线水平，速度沿负 x 方向。质点沿弧线由 A 到 B，两处速率均为 20 m/s。</desc>
+<metadata>{"id": "24-25期中-计2", "question": "24-25期中-计2", "source": "大学物理 I 2024–2025 期中 PDF 第 2 页"}</metadata>
+<rect width="572" height="385" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M48 316L516.6 316.0" stroke="#152535" stroke-width="2.1"/>
+<path d="M527 316 L515.00 320.68 L515.00 311.32Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<path d="M166 349L166.0 37.4" stroke="#152535" stroke-width="2.1"/>
+<path d="M166 27 L170.68 39.00 L161.32 39.00Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<text x="524" y="302" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">x</text>
+<text x="182" y="39" fill="#152535" stroke="none" text-anchor="start" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="21" font-weight="normal" font-style="italic">y</text>
+<text x="156" y="338" fill="#152535" stroke="none" text-anchor="end" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="19" font-weight="normal" font-style="italic">O</text>
+<g id="trajectory">
+<title>由 A 到 B</title>
+<path d="M333 316C398 251 352 100 214 100C169 100 127 142 61 200" stroke-width="3.5"/>
+<path d="M337 159 L348.04 167.54 L339.34 172.76Z" stroke="#152535" fill="#152535" stroke-width="0.9"/>
+<circle cx="333" cy="316" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="214" cy="100" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="325" y="346" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">A</text>
+<text x="223" y="133" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">B</text>
+</g>
+<g id="velocities">
+<title>两处等速率，方向不同</title>
+<path d="M333 316L435.82 213.18" stroke="#125a96" stroke-width="3.4"/>
+<path d="M446 203 L439.10 218.73 L430.27 209.90Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<path d="M214 100L68.4 100.0" stroke="#125a96" stroke-width="3.4"/>
+<path d="M54 100 L70.00 93.76 L70.00 106.24Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<text x="459" y="193" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">v<tspan font-size="18.72" dy="5.98">A</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+<text x="77" y="79" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">v<tspan font-size="18.72" dy="5.98">B</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+<path d="M384 316A51 51 0 0 0 369.06 279.94" stroke="#476278" stroke-width="1.8"/>
+<text x="416" y="294" fill="#476278" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="19" font-weight="normal">45°</text>
+</g>
+</g>
+</svg>

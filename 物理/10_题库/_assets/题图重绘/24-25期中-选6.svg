@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="520" height="352" viewBox="0 0 520 352" role="img" aria-labelledby="title desc">
+<title id="title">圆盘上的一对平行力</title>
+<desc id="desc">圆盘绕 O 轴转动。上方的力向右，下方的力向左，两力大小均为 F，作用线平行且不重合。原图圆心附近的转向标记被笔迹遮挡，角速度方向待核。</desc>
+<metadata>{"id": "24-25期中-选6", "question": "24-25期中-选6", "source": "大学物理 I 2024–2025 期中 PDF 第 1 页"}</metadata>
+<rect width="520" height="352" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="258" cy="157" r="128" stroke="#152535" stroke-width="2.5" fill="#f8fbfd"/>
+<g id="couple">
+<title>上方力向右，下方力向左</title>
+<path d="M75 73L459 73" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M62 116L446 116" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M51 73L144.6 73.0" stroke="#125a96" stroke-width="3.8"/>
+<path d="M161 73 L143.00 80.02 L143.00 65.98Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<path d="M468 116L395.4 116.0" stroke="#125a96" stroke-width="3.8"/>
+<path d="M379 116 L397.00 108.98 L397.00 123.02Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<text x="85" y="56" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="27" font-weight="normal" font-style="italic">F</text>
+<text x="444" y="98" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="27" font-weight="normal" font-style="italic">F</text>
+</g>
+<circle cx="258" cy="157" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="258" y="184" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">O</text>
+<text x="260" y="326" fill="#914122" stroke="none" text-anchor="middle" font-family="Arial, Microsoft YaHei, SimSun, sans-serif" font-size="20" font-weight="normal">ω 的转向待核</text>
+</g>
+</svg>

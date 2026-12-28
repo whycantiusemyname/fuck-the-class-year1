@@ -4980,6 +4980,81 @@
     "sha256": "f8e872a075b342a27a6129c97f9ef47ac4f128418cde180c6c2019fcca3dc65c"
   },
   {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选2.svg",
+    "bytes": 2555,
+    "sha256": "33df543d9872dd5662b69a665aea6cf4c873a6d83201f1d888f6a9c414baf1a9"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选3.svg",
+    "bytes": 2338,
+    "sha256": "242e4623f33140876529c733ac9f81ff21f26e2814f300c5889ef61fc565b6f7"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选4.svg",
+    "bytes": 4478,
+    "sha256": "3e88018bcae1dc3f8b045ed93e8be65706cffedbc426883e21c71ff27917876d"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选5-A.svg",
+    "bytes": 3282,
+    "sha256": "54738fb8698257dfcf07c6540dc6a1a8b95e409e45ac354094a16231d7f0e6e6"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选5-B.svg",
+    "bytes": 3133,
+    "sha256": "1de02920b5d52acf433197a17333ca88b5caa249050dd49d43483d37b9c9f47e"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选5-C.svg",
+    "bytes": 3294,
+    "sha256": "39b30807e825ba8e3ca7fe2b9dce8ea3ed2020b1687343847d6093a7858d067a"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选5-D.svg",
+    "bytes": 3126,
+    "sha256": "9b506f2dafba9bc618e561322d81af6b7a3f9f09a67728f2c57368008eb440e4"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/22-23期末-选5-波形.svg",
+    "bytes": 3445,
+    "sha256": "fe8c57cd8aaf84bc7c5ab62d87edf104ba374ea3c0b697953184f05ff9029faf"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-计1.svg",
+    "bytes": 3235,
+    "sha256": "c19f3997aee0cabfa767708a6199fbd129ccf2a4001ebf150c1c00068e74a2b7"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-计2.svg",
+    "bytes": 3717,
+    "sha256": "c858fe3a115cbf7ed4e7d140973339b034f9712554c0fe9c8246b42fa825c408"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-计4.svg",
+    "bytes": 2987,
+    "sha256": "2282ff831270d00f4ad473ab630d9721fd960b63d460b9d7cef28faf14f7bcf7"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-计5.svg",
+    "bytes": 2557,
+    "sha256": "6ec46166379462896bb584fc403a1f5207166b8f39b657e675174cec022394e7"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-计6.svg",
+    "bytes": 4044,
+    "sha256": "a61d77fe1d38f87bf9cb0651871437675edfc34c75d59141c3ed1d99dcddcce9"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-选6.svg",
+    "bytes": 2280,
+    "sha256": "8aaf48022b33beb6afc4c0aca78c3b71c0612399ee1588c0e049eccbd32b1aa6"
+  },
+  {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期中-选7.svg",
+    "bytes": 3300,
+    "sha256": "4efba9d13846e4ba822e6671dd582e5551fb16af90f13a46e6d7f8b31974d5d3"
+  },
+  {
     "path": "物理/10_题库/_标签库.md",
     "bytes": 15026,
     "sha256": "6ec2cec8e309452101382dfaf588913134674dee57c894cf830e9fbf36b8a5dd"
@@ -5176,8 +5251,8 @@
   },
   {
     "path": "物理/10_题库/历年真题/期中/2024-2025学年大学物理I期中题面整理.md",
-    "bytes": 12807,
-    "sha256": "79e972328dcdb6621b262b2ed98e1531db044366d6780845fd8d4c256c8db5c9"
+    "bytes": 14842,
+    "sha256": "9ecd5d64fadb2e3eacbec2973baaccc458bfcd21ed72a34ffe0239737bd2a456"
   },
   {
     "path": "物理/10_题库/历年真题/期末/2016-2017学年大学物理I期末题面整理.md",
@@ -5201,8 +5276,8 @@
   },
   {
     "path": "物理/10_题库/历年真题/期末/2022-2023学年大学物理I期末题面整理.md",
-    "bytes": 14863,
-    "sha256": "ac2a80066c11239217ca55ce48b39db81f861fa226308873d47c8c80ce72daf9"
+    "bytes": 16900,
+    "sha256": "57b479ca4863e7219fb6193256b103fb8030c1a2afef07bfbb02209b6896e9cf"
   },
   {
     "path": "物理/10_题库/历年真题/期末/2023-2024学年大学物理I期末题面整理.md",
