@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="657" height="230" viewBox="0 0 657 230" role="img" aria-labelledby="title desc">
+<title id="title">光滑导轨上两根轻弹簧串联</title>
+<desc id="desc">从固定壁向右依次为轻弹簧 k₁、连接点、轻弹簧 k₂ 和质量为 m 的物体。两弹簧串联，物体在水平光滑导轨上运动。</desc>
+<metadata>{"id": "11-12期中-选22", "question": "11-12期中-选22", "source": "大学物理 I 2011–2012 期中，历年试卷合集 PDF 第 17 页"}</metadata>
+<rect width="657" height="230" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52 36V173H611"/>
+<path d="M41 49L52 39" stroke-width="1.45"/>
+<path d="M41 61L52 51" stroke-width="1.45"/>
+<path d="M41 73L52 63" stroke-width="1.45"/>
+<path d="M41 85L52 75" stroke-width="1.45"/>
+<path d="M41 97L52 87" stroke-width="1.45"/>
+<path d="M41 109L52 99" stroke-width="1.45"/>
+<path d="M41 121L52 111" stroke-width="1.45"/>
+<path d="M41 133L52 123" stroke-width="1.45"/>
+<path d="M41 145L52 135" stroke-width="1.45"/>
+<path d="M41 157L52 147" stroke-width="1.45"/>
+<path d="M41 169L52 159" stroke-width="1.45"/>
+<path d="M52 132l23.200000000000003 0.0L82.93 114.00L98.40 150.00L113.87 114.00L129.33 150.00L144.80 114.00L160.27 150.00L175.73 114.00L191.20 150.00L206.67 114.00L222.13 150.00L237.60 114.00L253.07 150.00L260.8 132.0L284 132" stroke="#125a96" stroke-width="2.7"/>
+<path d="M284 132l21.900000000000002 0.0L313.20 114.00L327.80 150.00L342.40 114.00L357.00 150.00L371.60 114.00L386.20 150.00L400.80 114.00L415.40 150.00L430.00 114.00L444.60 150.00L459.20 114.00L473.80 150.00L481.1 132.0L503 132" stroke="#125a96" stroke-width="2.7"/>
+<circle cx="284" cy="132" r="4" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M503 91H592V173H503Z" fill="#e8f1f8"/>
+<text x="548" y="141" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">m</text>
+<text x="166" y="86" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">k<tspan font-size="18.72" dy="5.98">1</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+<text x="391" y="86" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="26" font-weight="normal" font-style="italic">k<tspan font-size="18.72" dy="5.98">2</tspan><tspan dy="-5.98">&#8203;</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="640" height="336" viewBox="0 0 640 336" role="img" aria-labelledby="title desc">
+<title id="title">卡车上的固定斜面与物块</title>
+<desc id="desc">车头在左，固定斜面向右上方升高，倾角 θ 相对车厢底板量取。质量为 m 的物块随车一起运动，在斜面上无相对滑动。</desc>
+<metadata>{"id": "15-16期中-选2", "question": "15-16期中-选2", "source": "大学物理 I 2015–2016 期中，历年试卷合集 PDF 第 11 页"}</metadata>
+<rect width="640" height="336" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M38 229Q39 136 89 126H122V64H209V229Z" fill="#eef5f9"/>
+<path d="M38 229H601V252H59Z" fill="#dceaf4"/>
+<circle cx="137" cy="269" r="33" stroke="#152535" stroke-width="2.5" fill="white"/>
+<circle cx="137" cy="269" r="10" stroke="#152535" stroke-width="2.5" fill="#e9eff5"/>
+<circle cx="508" cy="269" r="33" stroke="#152535" stroke-width="2.5" fill="white"/>
+<circle cx="508" cy="269" r="10" stroke="#152535" stroke-width="2.5" fill="#e9eff5"/>
+<path d="M209 229L569 73V229Z" fill="#f5f8fa"/>
+<g id="block" transform="translate(506 100.3) rotate(-23.4287)">
+<title>物块底边与斜面平行</title>
+<path d="M-33 0V-53H33V0Z" stroke="#125a96" fill="#deedf8"/>
+<text x="0" y="-20" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">m</text>
+</g>
+<path d="M287 229A78 78 0 0 0 280.56 197.99" stroke-width="1.9"/>
+<text x="309" y="216" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="22" font-weight="normal" font-style="italic">θ</text>
+</g>
+</svg>

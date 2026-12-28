@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="510" height="480" viewBox="0 0 510 480" role="img" aria-labelledby="title desc">
+<title id="title">子弹斜射入轮缘最高点</title>
+<desc id="desc">轮心为 O，半径为 R。入射点 A 在 O 正上方，子弹从左上方以初速 v₀ 射向 A，与水平线夹角为 α。碰撞后子弹留在轮缘。</desc>
+<metadata>{"id": "15-16期中-问4", "question": "15-16期中-问4", "source": "大学物理 I 2015–2016 期中，历年试卷合集 PDF 第 14 页"}</metadata>
+<rect width="510" height="480" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="267" cy="288" r="155" stroke="#152535" stroke-width="2.5" fill="white"/>
+<path d="M267 133L267 288" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M267 133L66 133" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<circle cx="267" cy="288" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="267" cy="133" r="5" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+<text x="247" y="309" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">O</text>
+<text x="287" y="116" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">A</text>
+<path d="M267 288L410.6 288.0" stroke="#476278" stroke-width="2.1"/>
+<path d="M421 288 L409.00 292.68 L409.00 283.32Z" stroke="#476278" fill="#476278" stroke-width="0.9"/>
+<text x="341" y="318" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">R</text>
+<text x="425" y="212" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">M</text>
+<path d="M94 34L250.51 123.83" stroke="#125a96" stroke-width="3.2"/>
+<path d="M263 131 L246.02 128.45 L252.23 117.62Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<path d="M183 133A84 84 0 0 1 194.08 91.26" stroke-width="2"/>
+<text x="157" y="113" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">α</text>
+<text x="165" y="49" fill="#125a96" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">v<tspan font-size="16.56" dy="5.29">0</tspan><tspan dy="-5.29">&#8203;</tspan></text>
+</g>
+</svg>

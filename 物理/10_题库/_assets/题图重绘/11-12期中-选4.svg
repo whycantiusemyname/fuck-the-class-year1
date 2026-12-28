@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="468" height="413" viewBox="0 0 468 413" role="img" aria-labelledby="title desc">
+<title id="title">圆锥摆的水平圆轨道</title>
+<desc id="desc">摆球质量 m，绕竖直轴在水平圆周上运动。R 是轨道半径，速度 v 沿圆周切线方向。实线绳连接悬点和左侧摆球，右侧虚线表示另一位置。</desc>
+<metadata>{"id": "11-12期中-选4", "question": "11-12期中-选4", "source": "大学物理 I 2011–2012 期中，历年试卷合集 PDF 第 15 页"}</metadata>
+<rect width="468" height="413" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M141 36L319 36"/>
+<path d="M142 36L151 27" stroke-width="1.6"/>
+<path d="M154 36L163 27" stroke-width="1.6"/>
+<path d="M166 36L175 27" stroke-width="1.6"/>
+<path d="M178 36L187 27" stroke-width="1.6"/>
+<path d="M190 36L199 27" stroke-width="1.6"/>
+<path d="M202 36L211 27" stroke-width="1.6"/>
+<path d="M214 36L223 27" stroke-width="1.6"/>
+<path d="M226 36L235 27" stroke-width="1.6"/>
+<path d="M238 36L247 27" stroke-width="1.6"/>
+<path d="M250 36L259 27" stroke-width="1.6"/>
+<path d="M262 36L271 27" stroke-width="1.6"/>
+<path d="M274 36L283 27" stroke-width="1.6"/>
+<path d="M286 36L295 27" stroke-width="1.6"/>
+<path d="M298 36L307 27" stroke-width="1.6"/>
+<circle cx="230" cy="36" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M230 36L92 295" stroke-width="3"/>
+<path d="M230 36L230 295" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M230 36L368 295" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M92 295A138 45 0 0 1 368 295" stroke="#476278" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M92 295A138 45 0 0 0 368 295"/>
+<path d="M92 295L230 295" stroke="#476278" stroke-width="1.9"/>
+<circle cx="230" cy="295" r="3.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="167" y="285" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">R</text>
+<circle cx="92" cy="295" r="9" stroke="#125a96" stroke-width="2.5" fill="#125a96"/>
+<text x="64" y="285" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">m</text>
+<path d="M92 308L92.0 372.6" stroke="#07685f" stroke-width="3.0"/>
+<path d="M92 386 L86.15 371.00 L97.85 371.00Z" stroke="#07685f" fill="#07685f" stroke-width="0.9"/>
+<text x="68" y="371" fill="#07685f" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">v</text>
+</g>
+</svg>

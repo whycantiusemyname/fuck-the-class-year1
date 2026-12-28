@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="618" height="291" viewBox="0 0 618 291" role="img" aria-labelledby="title desc">
+<title id="title">细绳穿过光滑桌面小孔</title>
+<desc id="desc">桌面中部有小孔 O。绳的一端接桌面右侧的物块，另一端经 O 竖直向下。箭头表示缓慢下拉绳端的方向。</desc>
+<metadata>{"id": "15-16期中-问2", "question": "15-16期中-问2", "source": "大学物理 I 2015–2016 期中，历年试卷合集 PDF 第 12 页"}</metadata>
+<rect width="618" height="291" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M44 104H263V137H44 M574 104H287V137H574" fill="#edf3f8"/>
+<path d="M413 55H507V104H413Z" fill="#ddecf6"/>
+<text x="460" y="86" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">m</text>
+<path d="M413 79L275 97V243" stroke="#125a96" stroke-width="3"/>
+<path d="M275 249 L268.76 233.00 L281.24 233.00Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+<text x="254" y="82" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">O</text>
+</g>
+</svg>

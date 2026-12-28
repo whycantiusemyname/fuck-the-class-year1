@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="524" height="340" viewBox="0 0 524 340" role="img" aria-labelledby="title desc">
+<title id="title">质点从半球容器边缘滑到最低点</title>
+<desc id="desc">A 是半球容器左侧边缘，O 为球心，B 是最低点，半径为 R。质点 m 从 A 处由静止滑下。原扫描底部的手写受力标记未作题设。</desc>
+<metadata>{"id": "11-12期中-选11", "question": "11-12期中-选11", "source": "大学物理 I 2011–2012 期中，历年试卷合集 PDF 第 16 页"}</metadata>
+<rect width="524" height="340" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 89A192 192 0 0 0 454 89" stroke-width="3.2"/>
+<path d="M70 89L454 89" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<circle cx="262" cy="89" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="262" y="69" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">O</text>
+<circle cx="262" cy="281" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="262" y="314" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">B</text>
+<circle cx="70" cy="89" r="9" stroke="#125a96" stroke-width="2.5" fill="#125a96"/>
+<text x="41" y="98" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">A</text>
+<text x="84" y="66" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">m</text>
+<path d="M262 89L406.48 197.36" stroke="#476278" stroke-width="2.2"/>
+<path d="M415.6 204.2 L402.16 200.46 L408.24 192.34Z" stroke="#476278" fill="#476278" stroke-width="0.9"/>
+<text x="356" y="139" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">R</text>
+</g>
+</svg>

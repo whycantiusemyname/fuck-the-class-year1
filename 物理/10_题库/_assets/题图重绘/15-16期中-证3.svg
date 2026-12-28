@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="540" height="423" viewBox="0 0 540 423" role="img" aria-labelledby="title desc">
+<title id="title">接触的两只匀质圆轮</title>
+<desc id="desc">上方 A 轮的中心由水平轻杆支承，A 轮初始转动。下方 B 轮的中心轴固定，B 轮初始静止。两轮外切，质量、半径依次为 m₁、r₁ 和 m₂、r₂。</desc>
+<metadata>{"id": "15-16期中-证3", "question": "15-16期中-证3", "source": "大学物理 I 2015–2016 期中，历年试卷合集 PDF 第 14 页"}</metadata>
+<rect width="540" height="423" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M60 41V183"/>
+<path d="M45 53L60 42" stroke-width="1.6"/>
+<path d="M45 66L60 55" stroke-width="1.6"/>
+<path d="M45 79L60 68" stroke-width="1.6"/>
+<path d="M45 92L60 81" stroke-width="1.6"/>
+<path d="M45 105L60 94" stroke-width="1.6"/>
+<path d="M45 118L60 107" stroke-width="1.6"/>
+<path d="M45 131L60 120" stroke-width="1.6"/>
+<path d="M45 144L60 133" stroke-width="1.6"/>
+<path d="M45 157L60 146" stroke-width="1.6"/>
+<path d="M45 170L60 159" stroke-width="1.6"/>
+<path d="M45 183L60 172" stroke-width="1.6"/>
+<circle cx="329" cy="110" r="57" stroke="#152535" stroke-width="2.5" fill="#eef5fc"/>
+<circle cx="329" cy="271" r="104" stroke="#152535" stroke-width="2.5" fill="#f7f9fc"/>
+<path d="M79 103H329V117H79Z" fill="#ffffff"/>
+<path d="M60 90H95V130H60Z" fill="#ffffff"/>
+<circle cx="79" cy="110" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<circle cx="329" cy="110" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M311 294V254H347V294Z" fill="#ffffff"/>
+<circle cx="329" cy="271" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<path d="M286 294L372 294"/>
+<path d="M287 294L296 303" stroke-width="1.6"/>
+<path d="M299 294L308 303" stroke-width="1.6"/>
+<path d="M311 294L320 303" stroke-width="1.6"/>
+<path d="M323 294L332 303" stroke-width="1.6"/>
+<path d="M335 294L344 303" stroke-width="1.6"/>
+<path d="M347 294L356 303" stroke-width="1.6"/>
+<path d="M359 294L368 303" stroke-width="1.6"/>
+<text x="417" y="117" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">A</text>
+<text x="461" y="278" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="25" font-weight="normal" font-style="italic">B</text>
+<text x="329" y="36" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">m<tspan font-size="16.56" dy="5.29">1</tspan><tspan dy="-5.29">&#8203;</tspan> , r<tspan font-size="16.56" dy="5.29">1</tspan><tspan dy="-5.29">&#8203;</tspan></text>
+<text x="329" y="404" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">m<tspan font-size="16.56" dy="5.29">2</tspan><tspan dy="-5.29">&#8203;</tspan> , r<tspan font-size="16.56" dy="5.29">2</tspan><tspan dy="-5.29">&#8203;</tspan></text>
+<circle cx="329" cy="167" r="4" stroke="#125a96" stroke-width="0" fill="#125a96"/>
+</g>
+</svg>

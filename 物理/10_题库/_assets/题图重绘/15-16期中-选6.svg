@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="562" height="351" viewBox="0 0 562 351" role="img" aria-labelledby="title desc">
+<title id="title">光滑圆弧轨道上的下滑</title>
+<desc id="desc">A 位于竖直半圆轨道左端，C 为最低点。O 为圆心，R 为半径，θ 从向左的水平半径量到物体所在半径。沿轨道的箭头指向 C。</desc>
+<metadata>{"id": "15-16期中-选6", "question": "15-16期中-选6", "source": "大学物理 I 2015–2016 期中，历年试卷合集 PDF 第 11 页"}</metadata>
+<rect width="562" height="351" fill="#fff"/>
+<g fill="none" stroke="#152535" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M67 76A214 214 0 0 0 495 76" stroke-width="3.5"/>
+<path d="M67 76L495 76" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<circle cx="281" cy="76" r="4.6" stroke="#152535" stroke-width="0" fill="#152535"/>
+<text x="281" y="55" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">O</text>
+<text x="43" y="78" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">A</text>
+<text x="281" y="320" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="24" font-weight="normal" font-style="italic">C</text>
+<text x="166" y="62" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="23" font-weight="normal" font-style="italic">R</text>
+<path d="M281 76L117 213.56" stroke="#476278" stroke-width="1.65" stroke-dasharray="6 5"/>
+<path d="M212 76A69 69 0 0 0 228.14 120.36" stroke-width="1.9"/>
+<text x="190" y="113" fill="#152535" stroke="none" text-anchor="middle" font-family="Cambria, Times New Roman, Microsoft YaHei, SimSun, serif" font-size="22" font-weight="normal" font-style="italic">θ</text>
+<g id="block" transform="translate(117.06 213.56) rotate(50)">
+<title>沿圆弧下滑</title>
+<path d="M-20 0V-32H20V0Z" stroke="#125a96" fill="#dfedf8"/>
+</g>
+<path d="M144 229Q167 250 195 259" stroke="#125a96" stroke-width="2.7"/>
+<path d="M195 259 L182.16 260.03 L184.85 251.07Z" stroke="#125a96" fill="#125a96" stroke-width="0.9"/>
+</g>
+</svg>
