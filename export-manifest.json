@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2675,
-    "sha256": "54a7841d415b3e82618c29bb6131d1dd2c406c46453291c6043b9263c7752db0"
+    "bytes": 2589,
+    "sha256": "902fa8c3a2603a80c9a5b42847ee1e812ae0b3ca9bae397976b090d403221511"
   },
   {
     "path": "tools/export_year1.py",
@@ -266,8 +266,8 @@
   },
   {
     "path": "微积分/10_题库/2013-2014期末_题面整理.md",
-    "bytes": 23495,
-    "sha256": "db3de93d42e2f29d37b82439e70ec67663a99c5bfa8899e0198e4ab8b89d2289"
+    "bytes": 23486,
+    "sha256": "b778414ef732e4540aa275a9582bc6d7e69a32c7167fba3f7ad7b61f88c41bab"
   },
   {
     "path": "微积分/10_题库/2014-2015期中A_题面整理.md",
@@ -526,8 +526,8 @@
   },
   {
     "path": "微积分/20_知识/README.md",
-    "bytes": 6768,
-    "sha256": "3ac505c4ec2c65290a89a6350a96d21314296f8aa54ace768abf8f6e3c6b9041"
+    "bytes": 6749,
+    "sha256": "b491b80587fe5ab1d3a57897537b7941bb34ad1e7d1f2762d8eddd9c0c1dc8c5"
   },
   {
     "path": "微积分/20_知识/整体知识框架.md",
@@ -667,7 +667,7 @@
   {
     "path": "微积分/40_派生视图/考频矩阵.md",
     "bytes": 84899,
-    "sha256": "5559092ebd9b961db74f8eb93c7895fb0af429d1a78852c490b4379996389cca"
+    "sha256": "cdbcbd4eec6155f135baf3f6948752b91613c91846754ada40e5426a1def830f"
   },
   {
     "path": "微积分/40_派生视图/解答复核_20261106/README.md",
@@ -702,7 +702,7 @@
   {
     "path": "微积分/90_缓存/s2-frequency-analysis.json",
     "bytes": 882258,
-    "sha256": "06d00b11d54fa78a9ec2a223860c81c63f56d77dce7b2c065da6780bff8b37f1"
+    "sha256": "5ffada20f69ff9aceb03a23e1b05e990b0bc9f1b4ea31c8e35048dc01e7a4ab6"
   },
   {
     "path": "物理/00_原材料/大学物理学（下册）（第二版） (孙云卿，雷雨) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
