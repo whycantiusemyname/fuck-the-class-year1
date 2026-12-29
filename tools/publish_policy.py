@@ -22,6 +22,9 @@ def excluded(path):
     p = Path(str(path).replace(chr(92), "/"))
     parts = p.parts
     name = p.name.lower()
+    # The active workbook already includes the same text with corrected figure links.
+    if parts[:3] == ("物理", "00_原材料", "旧整理"):
+        return "archived_workbook"
     if {"30_我的数据", "s7-dialogue", "s10-events"} & set(parts) or name in {
         "学生状态快照.md", "本轮练习候选.md", "复盘报告.md", "冲刺包.md"
     }:
