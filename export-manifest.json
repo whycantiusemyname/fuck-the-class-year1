@@ -11,8 +11,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 2589,
-    "sha256": "902fa8c3a2603a80c9a5b42847ee1e812ae0b3ca9bae397976b090d403221511"
+    "bytes": 2926,
+    "sha256": "7cbd2f114a548b4004ec9ac24c819c1d18de304910a398f65d5f40181e073e40"
   },
   {
     "path": "tools/export_year1.py",
@@ -26,203 +26,203 @@
   },
   {
     "path": "微积分/00_原材料/Apr10th.pdf",
-    "bytes": 685133,
-    "sha256": "9baf129fa9a094f20cb32c008e3d63c5b10100166aa9822e9413e754dc67c732"
+    "bytes": 721363,
+    "sha256": "092b332d1aac2941862e4c1736bf35529e79b01d1b97ac5235c9f049427b8c50"
   },
   {
     "path": "微积分/00_原材料/Apr13th.pdf",
-    "bytes": 632178,
-    "sha256": "f917e115298cca630c07c17c913bc8f02893fd3fc6694838d493a63d9ae8e59b"
+    "bytes": 667428,
+    "sha256": "a911db290ef2a338ef91de1ea0e47314b4b97df6b0db228940090e3ac7a4431c"
   },
   {
     "path": "微积分/00_原材料/Apr15th.pdf",
-    "bytes": 547179,
-    "sha256": "48925511d87d27ac7b6dcd2c5916af96a812a3c55886172eaf65c5b05c591f17"
+    "bytes": 576826,
+    "sha256": "626477889d5930ac9700b85d5314a51e8ead5539d540fa6f8c7c5cc690ac87a0"
   },
   {
     "path": "微积分/00_原材料/Apr17th.pdf",
-    "bytes": 536713,
-    "sha256": "2ad128b55bdfbcced7ab87eca93942b57cfb3d602cf475c464c3291ef67fed50"
+    "bytes": 570345,
+    "sha256": "84a50e09aa4bc195ceda59b9dfc2c3cd2a3a02415d2b7ee41e296276b300b46b"
   },
   {
     "path": "微积分/00_原材料/Apr1st.pdf",
-    "bytes": 644278,
-    "sha256": "766fc5f758309138c889e67085080c678a4518e0c8c083e99cffc7e972ae0d95"
+    "bytes": 709789,
+    "sha256": "89ea20f9acdbf4d7e8a540ac0dfad1ea7891a5a3b1f23abc92416dadf436c34e"
   },
   {
     "path": "微积分/00_原材料/Apr20th.pdf",
-    "bytes": 548972,
-    "sha256": "863d2603aa2d518759cb7bd5ab0a7afe519d9a22628e726396df362d5e987010"
+    "bytes": 585163,
+    "sha256": "7b4006c758fd1520be35037c27244f88b60779d44500e27047992153b9221178"
   },
   {
     "path": "微积分/00_原材料/Apr22nd.pdf",
-    "bytes": 472064,
-    "sha256": "7b8782f27733f518b586d24ec1e9505998e63071e5671227b9b5eb1a7f5dca95"
+    "bytes": 495912,
+    "sha256": "30162c085938d08fc6a39a547b279216da0706061e41367e2bf80461fe9e5aea"
   },
   {
     "path": "微积分/00_原材料/Apr22ndII.pdf",
-    "bytes": 539341,
-    "sha256": "19d57f51142ea10080251a8ad41db287b6266f2987279351c833d0a2747f381b"
+    "bytes": 568122,
+    "sha256": "0625544beb971d7f69dcaabe82c7ae18e62a8477ca0c7774fb7c1e727ecb20f7"
   },
   {
     "path": "微积分/00_原材料/Apr24th.pdf",
-    "bytes": 707787,
-    "sha256": "c0313f092fd967700199a8a85c759fecf961dfbd9a8bcd8b84c80cc2bae6bcb1"
+    "bytes": 758811,
+    "sha256": "58205874a3e63232a7b305e5bcb8a24a68b5155cd6c72464c1f8d8a8312da89d"
   },
   {
     "path": "微积分/00_原材料/Apr27th.pdf",
-    "bytes": 570874,
-    "sha256": "5d24b53196cf352bd4b4a30a6bb92cc6b1601bbe70600d08de55ce546de22628"
+    "bytes": 609427,
+    "sha256": "5e28698d51104f872ad6fb7a87dd9e8296dcb04041ecabd1885ab49c21fb5eda"
   },
   {
     "path": "微积分/00_原材料/Apr29th.pdf",
-    "bytes": 559120,
-    "sha256": "2859ad84aaed8e5e9624672d23f0d44956f3e50b267f21dbbacdc4866ee120ed"
+    "bytes": 597777,
+    "sha256": "23d5f87f46691187e72b2747fbb92e9f7e4ab17e6b497f08a0b72828ffb42e37"
   },
   {
     "path": "微积分/00_原材料/Apr3rd.pdf",
-    "bytes": 626395,
-    "sha256": "e0b2d748534be3fd542528fbced494fb0824a54002a04ebf53f673e997a77a4c"
+    "bytes": 710059,
+    "sha256": "b60a28d84f5cce35b031e29c6b8f6f0d2f448b1ed068d78e30379cd2f9af732c"
   },
   {
     "path": "微积分/00_原材料/Apr8th.pdf",
-    "bytes": 644911,
-    "sha256": "807a962a94ec6f9f3168dd356af64cb1dc7e9e1d8a98fbf3c6f01a17b10123cb"
+    "bytes": 716744,
+    "sha256": "6cda4f437bbe0ec30e7afe13b9351bbccc1b2cefb712b1be441e9dca00aef112"
   },
   {
     "path": "微积分/00_原材料/Jun1st.pdf",
-    "bytes": 580074,
-    "sha256": "762be0ac4f38132e86553cca8719fb257142d636931813ce31c4b6ba4cd67ffe"
+    "bytes": 623057,
+    "sha256": "75ca3db625209c3abd2c5a037631945fee61a1ad4c3f3b50039969f30c788ae6"
   },
   {
     "path": "微积分/00_原材料/Jun3rd.pdf",
-    "bytes": 668981,
-    "sha256": "a81672698680555428c904a70c868471e89dc93ac22f3568576f8244acdc0afd"
+    "bytes": 719358,
+    "sha256": "574a3d6cc54b5a5ec3edb772a158bc003271fdb14015ee511b7d723d46fb1e0c"
   },
   {
     "path": "微积分/00_原材料/Jun5th.pdf",
-    "bytes": 657558,
-    "sha256": "9cd6976305da4d826b0020379bba4fcaa339ab309428be0028cfad7924c9d647"
+    "bytes": 702800,
+    "sha256": "a71d761d7004e84a741819a27b8c901d50293503cba47b028e8b49a424b37b14"
   },
   {
     "path": "微积分/00_原材料/Mar11th.pdf",
-    "bytes": 571607,
-    "sha256": "432a0db403413dc5d5c881e7c442107a6fdb8e256847767d892db8c4bb48447a"
+    "bytes": 637377,
+    "sha256": "0f31a73084965a261bbc83003ce28532527b132d8d44b3c66c24090a0b4bfa43"
   },
   {
     "path": "微积分/00_原材料/Mar13th.pdf",
-    "bytes": 579527,
-    "sha256": "d0ba0909e659fbd7aacb1ef44b63af15652a16810577e3800417641909a38e32"
+    "bytes": 648650,
+    "sha256": "5731a2bfe2dcb0eddfbd6f5014f10e7f156b6b80ca41bdf42c4f1abe8e1a9d5e"
   },
   {
     "path": "微积分/00_原材料/Mar16th.pdf",
-    "bytes": 565000,
-    "sha256": "21fda707895c33ee0dd7a77f9c8697cbe49ba751cadfb36959b6567c5ddb0ffe"
+    "bytes": 625986,
+    "sha256": "a591946a3991b92bdd772c21771db202968d96facdc227eee76ebbfc15b0bc93"
   },
   {
     "path": "微积分/00_原材料/Mar18th.pdf",
-    "bytes": 599232,
-    "sha256": "ecf18c85f61484e2e59090c65e78de804c7b3975aabaee32f1469415566c78ed"
+    "bytes": 667736,
+    "sha256": "e078aa81aa4b7b5d2c81b88903a2e2b02299d4df5e343593b116a9245f2d1361"
   },
   {
     "path": "微积分/00_原材料/Mar20th.pdf",
-    "bytes": 649791,
-    "sha256": "c7cca1969360962bc5bef4f9aa53b7ef59772ea01b9d20087e3017da01e26613"
+    "bytes": 723610,
+    "sha256": "0f1e6d4854576a18ef0e73120ebddca9326d44b31a66e5d66eeebabdd60a0c1c"
   },
   {
     "path": "微积分/00_原材料/Mar23rd.pdf",
-    "bytes": 613852,
-    "sha256": "3a8f835b1636767b68cbd5f068e0b63db464b42ac674704ed280e177766286fc"
+    "bytes": 680575,
+    "sha256": "0fbac07af4c621b67b394db07f89bb199afcf5e5fee3573856e3b0e8b8fc8581"
   },
   {
     "path": "微积分/00_原材料/Mar25th.pdf",
-    "bytes": 615413,
-    "sha256": "5d6ee4812a77fcd1d0dd1a575e3324a654d1177bd040118592e715d640f39e2c"
+    "bytes": 687738,
+    "sha256": "6d124896d8501d013bd26dfc52710eadf892966a4fef5a59f4b0c26407dc89c1"
   },
   {
     "path": "微积分/00_原材料/Mar27th.pdf",
-    "bytes": 804443,
-    "sha256": "c876f82e18f354a5f8d3f85672c64e93d63aef08f2cabb1f1d46d178c9d460a6"
+    "bytes": 895940,
+    "sha256": "3b58be2893ab1b71d7c84a842aafa8d06bad8730509424e75004df950240adc8"
   },
   {
     "path": "微积分/00_原材料/Mar2nd.pdf",
-    "bytes": 775304,
-    "sha256": "a3e66f321906e774c8dc3c7e72f71e53fd58208842f5946097cdddfad894555e"
+    "bytes": 841555,
+    "sha256": "4f23c8bdf9c90ebd95f5949021b505f5ab32661171efd6634f45d4f65d5bbd32"
   },
   {
     "path": "微积分/00_原材料/Mar30th.pdf",
-    "bytes": 11356528,
-    "sha256": "e5bcec4a1b3a48fdda68386494b88a359ab6aa5da6de2e200f78e4bcae6970e4"
+    "bytes": 11427401,
+    "sha256": "bfbee73109aabde9267fa271cdd5c44b84c026f6e6d344acbabc7308dde5ec84"
   },
   {
     "path": "微积分/00_原材料/Mar4th.pdf",
-    "bytes": 571481,
-    "sha256": "500e41228d605c5c96607e2281ed8d58ffdddf21fea6ed76c3327ca35ee532bc"
+    "bytes": 627877,
+    "sha256": "0b345789b1385457b6a68c2ed2945a21849f1cf739e7eac92f7a10e8aaff8dcc"
   },
   {
     "path": "微积分/00_原材料/Mar6th.pdf",
-    "bytes": 595834,
-    "sha256": "22d67d1051a0fb08fa82722f44e994579ab7e2dcda6b4d738bed6d3866cf88dd"
+    "bytes": 665546,
+    "sha256": "c82990390f39dfd3d974bb14a11fbb05a995b2375da16d295cd7646c7700d08e"
   },
   {
     "path": "微积分/00_原材料/Mar9th.pdf",
-    "bytes": 588609,
-    "sha256": "50eb922383c0d2be9228584cc4642744c80bcd9cd1dbd38d9f118c698e35cab2"
+    "bytes": 655848,
+    "sha256": "0e057d99bd73f8655abdeeb50c6ed7c399cfc88854f0eafe1f9e230bd461f649"
   },
   {
     "path": "微积分/00_原材料/May11th.pdf",
-    "bytes": 522939,
-    "sha256": "534b82b0ea18be086074483554fc0da90e51bd90562567d6b790876d548b7101"
+    "bytes": 552022,
+    "sha256": "df555670f504374871a8590cc5408a51392c55e86bfd61c49c41946e988e5a99"
   },
   {
     "path": "微积分/00_原材料/May13th.pdf",
-    "bytes": 549173,
-    "sha256": "8586694c0bfee5e404823b2d7d4c1316775de965888c352c9c22eb6d649020a5"
+    "bytes": 580102,
+    "sha256": "cde3bbe3d98f51ef9b2bb1c955219a861119d1a443a580d040046b421313eba8"
   },
   {
     "path": "微积分/00_原材料/May15th.pdf",
-    "bytes": 866890,
-    "sha256": "d76202dec198215e195226c6d96b9947e74d199c255b99d902d1dd08b2fa68e7"
+    "bytes": 908935,
+    "sha256": "cce6b0b4cc99795eeb864cfecf8cb0c87533606f596e6d2f4a76c18a9ef6e010"
   },
   {
     "path": "微积分/00_原材料/May18th.pdf",
-    "bytes": 553863,
-    "sha256": "bb1631f37537dbe82c4f167f87866f73a0f9eeb95968b8e0e427ecad14365f69"
+    "bytes": 592587,
+    "sha256": "4f4addc49dcab87ca3c6768ebf6cbaa2f489abe31733abd6b595d05d54706738"
   },
   {
     "path": "微积分/00_原材料/May20th.pdf",
-    "bytes": 514973,
-    "sha256": "a958cd37a9d11cf36c3aa2770f0bd819df18dc39967a016eb9edadd20708dfe5"
+    "bytes": 545048,
+    "sha256": "d4087c04748b000b528d5183aa3e5979e8ddb31cd95f32f59c2c813cd80587c5"
   },
   {
     "path": "微积分/00_原材料/May22nd.pdf",
-    "bytes": 612723,
-    "sha256": "7e6f371ea9e32fcab6eed2155bd7cfd605ffa493f43cc0f030615c4af7be0c38"
+    "bytes": 652240,
+    "sha256": "38377fe06e43b4a4cd704d999292a67b6c35bf837c3ef900244f075b0310563a"
   },
   {
     "path": "微积分/00_原材料/May25th.pdf",
-    "bytes": 512899,
-    "sha256": "d22a261923d56e9516c0389d1c266fe1e910847399597864a28462248ff102a1"
+    "bytes": 539397,
+    "sha256": "5b25c0914cb78c3a1c8b86cbd0b3a1117c593833dbe1a40d50adc43e1134edc7"
   },
   {
     "path": "微积分/00_原材料/May27th.pdf",
-    "bytes": 544471,
-    "sha256": "101bb42f2f5f2c1c9027713655e25bc85e3514b23834c94fc533670478409d36"
+    "bytes": 576787,
+    "sha256": "83087a9aa5e57d9dc0136d26fe685bfe57073802615b383424d96b8aa8d58941"
   },
   {
     "path": "微积分/00_原材料/May29th.pdf",
-    "bytes": 537327,
-    "sha256": "39d16f909cad1d59d0f22145f81b5735e806a4f7ff1799106ae8e0ff56a0d43f"
+    "bytes": 569245,
+    "sha256": "76bf987443804b5c9739e76443a7a6e6d7613897503525e6dfd841ca41199e1c"
   },
   {
     "path": "微积分/00_原材料/May6th.pdf",
-    "bytes": 554727,
-    "sha256": "9b04889321f128876e39e36930c726bb62532eccc48a6e48ad5c3e4e12ff40ec"
+    "bytes": 586345,
+    "sha256": "ad36592fb8ad30d11c5a4d6ab1305221c23ac245eb6af55e711fd7bba4d9140f"
   },
   {
     "path": "微积分/00_原材料/May8th.pdf",
-    "bytes": 544519,
-    "sha256": "e3adc318655c9cceb8968f238289bc5b7967de45fc917643880e050ad0bf45a0"
+    "bytes": 577331,
+    "sha256": "1e82ccf2dc6a71bd26f147ec70f4d69d4d15e99eff148b44d3b6d5465aeeb631"
   },
   {
     "path": "微积分/00_原材料/扫描件_电子科技大学2023-2024学年第2学.pdf",
@@ -346,8 +346,8 @@
   },
   {
     "path": "微积分/10_题库/_标签库.md",
-    "bytes": 9726,
-    "sha256": "2def108baf463590a2e75c0a23cca6157814fabbfaa69b20d7c48f7e9dc8bccc"
+    "bytes": 9514,
+    "sha256": "0f3fdab84c73b08255d13e952ab6d45636a59c5988d60a4d0c2119c3e83ded69"
   },
   {
     "path": "微积分/10_题库/images/0158d11bc3684ccac4f5bc5941362dba6d595c561a466ac540601af12e29e26c.jpg",
@@ -526,8 +526,8 @@
   },
   {
     "path": "微积分/20_知识/README.md",
-    "bytes": 6958,
-    "sha256": "4c5ca43c0c1a9b2b5065a1d516494bbeb68d378781b5baa6fd72c6530f318396"
+    "bytes": 8051,
+    "sha256": "e64419d46f966ed66d2cb1ca0386304a78e19a47fdc81d9fe476c91f1ed3270f"
   },
   {
     "path": "微积分/20_知识/主干讲解/第05章_多元函数微分学_主干讲解.md",
@@ -555,104 +555,14 @@
     "sha256": "8e83f8a76764bb9382a5eac785c70d6732f5f1a262d69ad14b833945a4006139"
   },
   {
-    "path": "微积分/20_知识/新版_等信息量可读版/README.md",
-    "bytes": 9074,
-    "sha256": "1b9784181eba8de4c6d1a15c7e4834664205ff32218a9facf5d7844abed92d5c"
-  },
-  {
-    "path": "微积分/20_知识/新版_等信息量可读版/整体知识框架_等信息量可读版.md",
-    "bytes": 18897,
-    "sha256": "10af117b06a94e3b2cd5e29fa2ba5413e2c77e52ba503bbe1ebc436868f13f3f"
-  },
-  {
-    "path": "微积分/20_知识/新版_等信息量可读版/第05章_多元函数微分学_主干讲解_等信息量可读版.md",
-    "bytes": 23398,
-    "sha256": "9dd391ad30fd8c01fe1a735694f3cd612a647347370d97f9e4b69c8398ae0c00"
-  },
-  {
-    "path": "微积分/20_知识/新版_等信息量可读版/第06章_多元函数积分学_主干讲解_等信息量可读版.md",
-    "bytes": 21886,
-    "sha256": "939a95cfc1d6b7f10d834a0e9144a68fa5b98c9c23210c75da6ab450d05753d1"
-  },
-  {
-    "path": "微积分/20_知识/新版_等信息量可读版/第07章_向量场积分与场论_主干讲解_等信息量可读版.md",
-    "bytes": 20203,
-    "sha256": "891c96dfff76520968cfd6720a697a8eb05eb250f9ca25f9bcd19df179eec51a"
-  },
-  {
-    "path": "微积分/20_知识/新版_等信息量可读版/第08章_无穷级数与傅里叶级数_主干讲解_等信息量可读版.md",
-    "bytes": 21781,
-    "sha256": "65a71f0dd092f4144d1769115e87fa5ba5f969fb480c0aae85eee444f31b1c60"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/README.md",
-    "bytes": 2002,
-    "sha256": "10544eea0f6114f5dbdb400d19dc8d949b87d7127ad82b9f263696898458be12"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/整体知识框架_可读版.md",
-    "bytes": 6814,
-    "sha256": "7a8b4d22942eeb99e85bb91ca6f3fe1477eaf5ddce3d487c2a3cad3808688e1a"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/第05章_多元函数微分学_主干讲解_可读版.md",
-    "bytes": 8654,
-    "sha256": "4206a116a1239df5122dcba76d1f6d8f50387b41692fd62ca19114493809d646"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/第06章_多元函数积分学_主干讲解_可读版.md",
-    "bytes": 7869,
-    "sha256": "c0aa5b487543a364779e2c254ea2f2cecb8f14d27692c46a7c7e0213bd30e222"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/第07章_向量场积分与场论_主干讲解_可读版.md",
-    "bytes": 7916,
-    "sha256": "77f933210d9f49ffcf5c9b756c538823f0cd56a9a8cc4cf87754a506e5469133"
-  },
-  {
-    "path": "微积分/20_知识/新版_解释短段落试写/第08章_无穷级数与傅里叶级数_主干讲解_可读版.md",
-    "bytes": 8129,
-    "sha256": "7cb5e441fd372587e06fc2cabe8eac4dd8d5bd27d3bc6ed772622715e0020a8b"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/README.md",
-    "bytes": 598,
-    "sha256": "fb0829a837c4c9ad83903978edfbdd2bf57fce80d2715031ebd2cb2d94cdcc7b"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/主干讲解/第05章_多元函数微分学_主干讲解.md",
-    "bytes": 17830,
-    "sha256": "e4edb7c9c849254ef7ed887c36eebc4efc7cc54ad2d5312b6ff9ae7f50139e40"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/主干讲解/第06章_多元函数积分学_主干讲解.md",
-    "bytes": 17565,
-    "sha256": "46cb42eabf11395c91f73fcaf42ec2bd6abc6372caa382e9e6290d5c512ca58e"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/主干讲解/第07章_向量场积分与场论_主干讲解.md",
-    "bytes": 16671,
-    "sha256": "dc915070e626f5e64e229eff82fdfb181dd5a7f2b138571e232c9b548c34219a"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/主干讲解/第08章_无穷级数与傅里叶级数_主干讲解.md",
-    "bytes": 18438,
-    "sha256": "bec15053201f62aa0f2c07a04622654b3e2c4e2261574cbcbe39461d25683c2a"
-  },
-  {
-    "path": "微积分/20_知识/老师友好讲解试写/整体知识框架.md",
-    "bytes": 11731,
-    "sha256": "8e83f8a76764bb9382a5eac785c70d6732f5f1a262d69ad14b833945a4006139"
-  },
-  {
     "path": "微积分/40_派生视图/主题题表.md",
     "bytes": 26846,
     "sha256": "ea5c088362e4c80cdf45f211c697493d14d10ac37604652de93da9c69e7c1be2"
   },
   {
     "path": "微积分/40_派生视图/收录范围与缺件说明.md",
-    "bytes": 3828,
-    "sha256": "7dcb2f780f849fcab4966fac76480d11fe1835a2e9f14fbc73c95b98b5a10252"
+    "bytes": 3774,
+    "sha256": "56e02b35517bfd3ec960c395892753e1c41fdfc0d5c178fa8c2c3880f02547fe"
   },
   {
     "path": "微积分/40_派生视图/期末刷题清单覆盖报告.md",
@@ -667,7 +577,7 @@
   {
     "path": "微积分/40_派生视图/考频矩阵.md",
     "bytes": 84865,
-    "sha256": "abeafd149757dc77bf676854da0e120c36df5907138c1b92adf80237794c8163"
+    "sha256": "073eb3f4dce9cb2ad4228086c80f98f82f92e1dd6b790dcecb482b1cc69c5efd"
   },
   {
     "path": "微积分/40_派生视图/解答复核_20261106/README.md",
@@ -695,14 +605,14 @@
     "sha256": "e4137c206ab3d673c464e1cb991cdc44ed789c58b64e9231ba6868327d503fe2"
   },
   {
-    "path": "微积分/40_派生视图/题图重绘_20261106/intake-rebind.txt",
-    "bytes": 150,
-    "sha256": "de6e098f563c4d688eacfaa709ccae4f25e070632f669e7fe012aa5a6fa5c0d3"
-  },
-  {
     "path": "微积分/90_缓存/s2-frequency-analysis.json",
     "bytes": 895116,
-    "sha256": "e9eece9ff949c326d9698027844b46436b70b78062ef4faea4b86a257b0f7e6c"
+    "sha256": "6e6eb4bde24af3041c8c88110ed2dbbd9bfb0a13fc77c9e30e8a1b1635d1cb81"
+  },
+  {
+    "path": "微积分/README.md",
+    "bytes": 1408,
+    "sha256": "d6059c53d0192cb734fce1046d27302b5cae1d4c8899e2314f47bcb5735f59a6"
   },
   {
     "path": "微积分/课程口径.md",
@@ -711,8 +621,8 @@
   },
   {
     "path": "物理/00_原材料/大学物理学（下册）（第二版） (孙云卿，雷雨) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
-    "bytes": 12124251,
-    "sha256": "386ec7784faaff1fb848848cbe9f9ace03f78aa2a5f15dbbb7895a0a9582f122"
+    "bytes": 12093156,
+    "sha256": "c9acf3e03499d449dc84edead93d87b81ff4c897b7660b4c94eb2851fc3909e7"
   },
   {
     "path": "物理/00_原材料/扫描件_普通高等教育十一五规划教材配套教辅.pdf",
@@ -5791,8 +5701,8 @@
   },
   {
     "path": "物理/40_派生视图/大物上/上册入库补齐_2026-11-07.md",
-    "bytes": 3898,
-    "sha256": "be155cc474df8d124d9e9fa37517cedae6fb7ebdd58e1ceab2a5932fbf21ed55"
+    "bytes": 3913,
+    "sha256": "b38e9d3f723ce8063d43738e860915e48d7921a2f64c264f9018ea20fea61225"
   },
   {
     "path": "物理/40_派生视图/大物上/上册逐章/01_运动学/README.md",
@@ -7681,8 +7591,8 @@
   },
   {
     "path": "物理/40_派生视图/大物上/上册题面复核_2026-11-06.md",
-    "bytes": 9017,
-    "sha256": "c48865c08154a5a16386da8384c556664d5bc5c89702da08891bb974412be96b"
+    "bytes": 8993,
+    "sha256": "63edd9377287a536dad1f23fe9614d4b2d4774c319b13e32657785bbd1c740d5"
   },
   {
     "path": "物理/40_派生视图/大物上/今年期末复用高可能题单.md",
@@ -11116,8 +11026,8 @@
   },
   {
     "path": "物理/大学物理习题册 (上)(2019.3.4) (2) (1).pdf",
-    "bytes": 1327475,
-    "sha256": "7f0682e1ef1b917f5b060f9d85cdbe7cdbecd97e1d4a442a8ba9146df2788ac6"
+    "bytes": 2061398,
+    "sha256": "ca0a937e7f6d019f6051e5e0e91a71ec0cd37e8c2ec38d796881b7ac00b0d233"
   },
   {
     "path": "物理/大学物理习题册（上）/01_习题一 质点运动的描述（一）.md",
@@ -11691,163 +11601,128 @@
   },
   {
     "path": "电路分析/00_原材料/作业原件/仿真作业1.docx",
-    "bytes": 32132,
-    "sha256": "6d7fffd10d1a6f9129646af21700ac2bdbe90c1fc2521aa59c394de75438af75"
+    "bytes": 27026,
+    "sha256": "01321429a731d033ef5f8fd27477d1943d44afe02cbd7126045c313c94fea913"
   },
   {
     "path": "电路分析/00_原材料/作业原件/仿真作业2.docx",
-    "bytes": 386314,
-    "sha256": "03bf87ba8b237fb9aaa49c3f42a02f6b2652ad64d3541d9bf59a67640f0f8aa2"
+    "bytes": 176720,
+    "sha256": "1537b4f236019ec34359cca6d0e16636c57ba73bda79fa139ba750718fdad3a5"
   },
   {
     "path": "电路分析/00_原材料/作业原件/仿真作业4-5-6.docx",
-    "bytes": 182911,
-    "sha256": "68e192d188a7f888e6a5613f778f82c5089cadc55753b42965fb9fd9ae595439"
+    "bytes": 168015,
+    "sha256": "6ffab107cad61d98984d5069c44c42dcf9ff8a80a8f8aecb27927b63d8b179e2"
   },
   {
-    "path": "电路分析/00_原材料/课件/5-0-绪论.ppt",
-    "bytes": 996864,
-    "sha256": "43466e15f1f171d35ab4cd2a6c4d36cada42c2b25fe646772abe127097215d29"
+    "path": "电路分析/00_原材料/课件/5-0-绪论.pptx",
+    "bytes": 625150,
+    "sha256": "f6f95f07062a09405f3d2abd2c647855f455d45c4130f6a7cf12458bbfe8c1c6"
   },
   {
-    "path": "电路分析/00_原材料/课件/5-1-半导体基础知识.ppt",
-    "bytes": 1666560,
-    "sha256": "5f182b97e4fbaf4051430762cac9a5b15cbe1a9a2fcacf299f98cc4fab016e9f"
+    "path": "电路分析/00_原材料/课件/5-1-半导体基础知识.pptx",
+    "bytes": 532810,
+    "sha256": "c50c003e707e0e6dbaaf1a4de131666258706d50c8e556122ec0fc1cf64bf370"
   },
   {
     "path": "电路分析/00_原材料/课件/5-2 半导体二极管.pptx",
-    "bytes": 4102647,
-    "sha256": "d082e787b90b6b1703ce44ffbebbe66b943d024e67292eac00277929802c15be"
+    "bytes": 2884913,
+    "sha256": "ad389b99dd21d87a5cd3c604a17e0945bd000191df7f127cf4de5ef56409db15"
   },
   {
     "path": "电路分析/00_原材料/课件/6-1 双极性晶体三极管 (1).pptx",
-    "bytes": 1063434,
-    "sha256": "972057a514ade29b60a6c5aa8747b400cce4412bc004f0dd1ea0169f6695f388"
+    "bytes": 873755,
+    "sha256": "731f9c19fae3b8bf9d003a9386dc5e7281187d8a65dd7f3f12b099d3b4a42b3a"
   },
   {
-    "path": "电路分析/00_原材料/课件/6-1 双极性晶体三极管.pptx",
-    "bytes": 1063434,
-    "sha256": "972057a514ade29b60a6c5aa8747b400cce4412bc004f0dd1ea0169f6695f388"
-  },
-  {
-    "path": "电路分析/00_原材料/课件/6-2 双极性晶体管基本放大电路.ppt",
-    "bytes": 7149568,
-    "sha256": "e4d4f5af18a8d2434a963b6526a862e44b135c61249a449c96c261a56a87c26e"
+    "path": "电路分析/00_原材料/课件/6-2 双极性晶体管基本放大电路.pptx",
+    "bytes": 2093960,
+    "sha256": "42e5893c1c37ae0d14c2594c68a5d9633c7fe5fed3e2be745c05cb1630887671"
   },
   {
     "path": "电路分析/00_原材料/课件/6-3  场效应管MOS及基本放大电路.pptx",
-    "bytes": 2084641,
-    "sha256": "2ddee2044d11639352502bda04a7a35057771d25a6597abaa334471397421da2"
+    "bytes": 1586383,
+    "sha256": "f7f0b0a97baa6f74f3fc8f649548956d844b714fe076e61ebb70d7a63c5b8653"
   },
   {
-    "path": "电路分析/00_原材料/课件/6-4  多级放大电路.ppt",
-    "bytes": 13005312,
-    "sha256": "27d13f2d5e543737d7f373cb4f9d1ba44a908c9d31fc38156d29404e88b88cec"
+    "path": "电路分析/00_原材料/课件/6-4  多级放大电路.pptx",
+    "bytes": 10360358,
+    "sha256": "e1463571261d08a49beb2c9db292d6ca969ff4b4112a50799a9434322d8b7bb4"
   },
   {
-    "path": "电路分析/00_原材料/课件/6-5 功率放大电路.ppt",
-    "bytes": 2434048,
-    "sha256": "cda127f5f6cc8cf049d03eb7800fe83b7781a86862173894570633d16b3b758f"
+    "path": "电路分析/00_原材料/课件/6-5 功率放大电路.pptx",
+    "bytes": 472107,
+    "sha256": "e992d0b8d7dd2f378d1b04299293012f47d72eea5029dcc03a6180ab2dba9fa3"
   },
   {
-    "path": "电路分析/00_原材料/课件/6-6 放大电路中的负反馈-1.ppt",
-    "bytes": 27355648,
-    "sha256": "a54909975c47a82f6540728157e37594760c4b98828778521bb3fb47d3548068"
+    "path": "电路分析/00_原材料/课件/6-6 放大电路中的负反馈-1.pptx",
+    "bytes": 25366492,
+    "sha256": "3d7874ac3013981b5f72ff3df7767e700287b03a49b15ad9d6ab07b8d0dc19f8"
   },
   {
-    "path": "电路分析/00_原材料/课件/6-7 放大电路的频率响应.ppt",
-    "bytes": 2397184,
-    "sha256": "02ac6c62a44cf13f2cf60ad5f6177eeac920205ee6211b0f5d52893da6464113"
+    "path": "电路分析/00_原材料/课件/6-7 放大电路的频率响应.pptx",
+    "bytes": 927094,
+    "sha256": "8ca54854ea9228d0471fd75677850c3b054158e3014f10c7c207cd953658ac20"
   },
   {
     "path": "电路分析/00_原材料/课件/7-模拟集成电路及其应用.pptx",
-    "bytes": 28088145,
-    "sha256": "a23cb225706ce55ec3c4321856f822707e979594d106994522abb2ba6103b6c3"
+    "bytes": 27696629,
+    "sha256": "d52b96e1654f27295cee6743231797aa95c6ffda2a16889921499672140ab1c2"
   },
   {
     "path": "电路分析/00_原材料/课件/7_比较器.pptx",
-    "bytes": 19444650,
-    "sha256": "3eac19ff677a865c1b882cbdfcf1e992341f78de5a22afabdc28f8c2cbadc927"
+    "bytes": 19021726,
+    "sha256": "485205fb51ae4adb61a21ebbf63bd2d042d02831dd203a2089726973e60c22dd"
   },
   {
     "path": "电路分析/00_原材料/课件/8b_信号产生_RC振荡电路--2026.pptx",
-    "bytes": 26510411,
-    "sha256": "e8f84ff712ada71a876d01f400513a7cc92ab4052613796dc4b0742d5b680926"
+    "bytes": 26295317,
+    "sha256": "1240d8cef26bf0094dd15c06d45c9db168af0410e4e58df4a48684282efbf955"
   },
   {
     "path": "电路分析/00_原材料/课件/9_直流电源--2026.pptx",
-    "bytes": 16611208,
-    "sha256": "071b6b627135dec9e1fe5cce7aa4b8c8ce78e019fdc222effcd74ddeb6022887"
+    "bytes": 16100565,
+    "sha256": "c00c56a2bd1fab326aeff50c98a0bb64d4e8b07f353f6f2d30e4ef595f8ac239"
   },
   {
     "path": "电路分析/00_原材料/课件/第一章 电路的基本概念与基本定律.pptx",
-    "bytes": 2041308,
-    "sha256": "9285b256ed98cd227b5e214be8aae9e9816a0d63f4da6293f49a6f3033d0d38c"
+    "bytes": 1487485,
+    "sha256": "c924a20b40cb8aef2be301aacd6015ab1d978d7fa2e7ab5dcdab1dfa3d896fac"
   },
   {
     "path": "电路分析/00_原材料/课件/第三章 正弦稳态电路分析--相量分析，功率 (1).pptx",
-    "bytes": 2760400,
-    "sha256": "a7d0777eded63bb05528bbad0ae5ae218a90c01ac9db5c0f4a0c1907db1551f3"
+    "bytes": 1446018,
+    "sha256": "c7556393e8cd87d9b7a0fd535c93ba5635185c171e4eb66375de3847d6383692"
   },
   {
     "path": "电路分析/00_原材料/课件/第三章 正弦稳态电路分析--相量分析，功率.pptx",
-    "bytes": 2760114,
-    "sha256": "eb3546050cea4c4a9ad281c742ad1050c36cf94bbad60ea2e03656413567bb17"
+    "bytes": 1445760,
+    "sha256": "39fa4121f66372d708b73ce27f812e82d41048f1583b1804fac49e800807b5bb"
   },
   {
-    "path": "电路分析/00_原材料/课件/第三章 正弦稳态电路分析-网络函数，频率特性，谐振.ppt",
-    "bytes": 2900992,
-    "sha256": "cea8f832899f97efd9c694a41df1b45d7a622af9cc59c152e244819e8786caf6"
+    "path": "电路分析/00_原材料/课件/第三章 正弦稳态电路分析-网络函数，频率特性，谐振.pptx",
+    "bytes": 1461640,
+    "sha256": "31d3ab0a94ae9810003d217bd0d3c23e52f17289d4a8cac7983ff3d6bbdfe847"
   },
   {
     "path": "电路分析/00_原材料/课件/第二章 电路分析的系统方法--2.2和2.4节.pptx",
-    "bytes": 3635680,
-    "sha256": "8dad960d6669254cafd7506fc4b01b3b316e8720f2441c32859a32decaa090c9"
+    "bytes": 3179730,
+    "sha256": "808cf7f960f0cd56220bc3015ba8bf7cb5dc1670cabf494e7df65267db6fb939"
   },
   {
     "path": "电路分析/00_原材料/课件/第二章(续1)  等效电路--2.1节.pptx",
-    "bytes": 753581,
-    "sha256": "184a2610b81921d1afc4c5ea3e6e7bf38a94e120a192ddc0e50c4e49f3a35938"
+    "bytes": 524582,
+    "sha256": "bc72bc1868c920e609b650f68644516e7c6ed3821ed55961fc8f6d8b38c2ab38"
   },
   {
     "path": "电路分析/00_原材料/课件/第四章 暂态电路分析--电感和电容.pptx",
-    "bytes": 795862,
-    "sha256": "1ebabf7d36f4e99016c95bf352682a8caf3621db042306b53d3890a763a6c9a7"
+    "bytes": 460414,
+    "sha256": "ef323d724db222391e0dae682df81ebff14b7a14aa2b4c3f7a6e111739555380"
   },
   {
     "path": "电路分析/00_原材料/课件/第四章 暂态电路分析.pptx",
-    "bytes": 1893225,
-    "sha256": "7318741daad366ec5c61fa54d365a14547e021715d26c0b54d976e428b2d418c"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/模拟电路_第05至09章_整体知识框架.md",
-    "bytes": 10539,
-    "sha256": "5a1ac3222b981bd111cef58d9784e9a0bc8ec4efb04f4343f244adfc2195bb7b"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/第05章_半导体二极管_主干重点.md",
-    "bytes": 11845,
-    "sha256": "0525d8bb5ee5f1c595cf72f1ed482a0eaec663b34b30506dd18dbb8d4d1609c1"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/第06章_晶体管放大电路基础_主干重点.md",
-    "bytes": 23701,
-    "sha256": "6ad56ca23b39181efc46a04969089fa2cf98f16448f51bca4d5f4156729f6418"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/第07章_模拟集成电路及运放应用_主干重点.md",
-    "bytes": 16121,
-    "sha256": "39b8f2ee9c3539fd61b5ca6a49b3960b06d0c75dd6585963da81ef162838ae2a"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/第08章_信号产生电路_主干重点.md",
-    "bytes": 13747,
-    "sha256": "e1203f1c23bc536e3f266f722fcc8b82c4634c3c05796d3e24a68e36bc875544"
-  },
-  {
-    "path": "电路分析/10_工作区/章节梳理/第09章_直流电源基础_主干重点.md",
-    "bytes": 15460,
-    "sha256": "9d60445a43c9e9456d3693eaa5f902eff2b91f7c85a0ed937696bdff9ea2e002"
+    "bytes": 1085407,
+    "sha256": "fd370056651298085bbc7e2eb559b0fd9efcfd27135437bbce215705a6395580"
   },
   {
     "path": "电路分析/10_题库/README.md",
@@ -13711,8 +13586,8 @@
   },
   {
     "path": "电路分析/10_题库/仿真作业2_题面整理.md",
-    "bytes": 3170,
-    "sha256": "5945cffff481686a0300e0f3dafa2c072bad2205ad352b81c8086568604c2ff9"
+    "bytes": 3089,
+    "sha256": "e3b8ef9506762e5f8d7f256dd53213e4ab4806c801fc0520dbe6ed56a925003b"
   },
   {
     "path": "电路分析/10_题库/仿真作业4_题面整理.md",
@@ -14926,8 +14801,8 @@
   },
   {
     "path": "电路分析/10_题库/第5章课后习题_覆盖核查.md",
-    "bytes": 6202,
-    "sha256": "84c847a9999b0d8be2b922af002a5f4a42c244397e5489d6efbc3eec99f75423"
+    "bytes": 6204,
+    "sha256": "9c48641d2044eea49852aa1065a108c26b2de23f2c5ed0caaeb0ed94766bd13c"
   },
   {
     "path": "电路分析/10_题库/第5章课后习题_题面整理.md",
@@ -14956,8 +14831,8 @@
   },
   {
     "path": "电路分析/20_知识/README.md",
-    "bytes": 5490,
-    "sha256": "952199fa3e9bb1b5c8aedbdf75fe08a23c086933ea86a16f8bf35fae6ced6aff"
+    "bytes": 7653,
+    "sha256": "f88477788866d2b2ba9e2e268139e7cdb4bb2218259f504110fdfdfba442d0c3"
   },
   {
     "path": "电路分析/20_知识/S10启动卡/第05章_半导体二极管_S10启动卡.md",
@@ -14986,13 +14861,13 @@
   },
   {
     "path": "电路分析/20_知识/grounding/第05章_半导体二极管_grounding.md",
-    "bytes": 6883,
-    "sha256": "0b7f8c684c6fc8156a8592603f56368f209aa26f4af2ed9dc3388ad4cbdb1d89"
+    "bytes": 6822,
+    "sha256": "cd8d6d3769c6d9a62e0d4106205ca79b11f078542d588d7c4f6ebd6ae6dbd334"
   },
   {
     "path": "电路分析/20_知识/grounding/第06章_晶体管放大电路基础_grounding.md",
-    "bytes": 12705,
-    "sha256": "4e429f72eeb564daa2d2ffb6fc79e238408f74cf3015ca8e1bf96fcdc4cba957"
+    "bytes": 12603,
+    "sha256": "fd6d20f6b0de6ce250883d70b317821a8e48cbbe111e4c6a286a4b54ded95b0c"
   },
   {
     "path": "电路分析/20_知识/grounding/第07章_模拟集成电路及运放应用_grounding.md",
@@ -15011,13 +14886,13 @@
   },
   {
     "path": "电路分析/20_知识/主干讲解/第05章_半导体二极管_主干讲解.md",
-    "bytes": 24700,
-    "sha256": "41393d728d656201c4d0b805a4c257b1e4ae3ba20d5f79f5d4620f1f6ba69527"
+    "bytes": 24479,
+    "sha256": "a6eec1ade9ca3a4c2f46eb3454e7218854054ee5eee7bab9a1f02ec455f35eeb"
   },
   {
     "path": "电路分析/20_知识/主干讲解/第06章_晶体管放大电路基础_主干讲解.md",
-    "bytes": 58336,
-    "sha256": "d5be98ce0b1648221c95bd7f354007ded14bd7db60f25de7a5fb8c35a26f9e16"
+    "bytes": 58341,
+    "sha256": "acf01c23733b81681106fad716e633fa3b100605e3c35497dc95888a0137d804"
   },
   {
     "path": "电路分析/20_知识/主干讲解/第07章_模拟集成电路及运放应用_主干讲解.md",
@@ -15301,8 +15176,8 @@
   },
   {
     "path": "电路分析/README.md",
-    "bytes": 1897,
-    "sha256": "7a2dcf752b96ecdb9921438597a54eaf17871be084bea13bb8f3ca6a13103689"
+    "bytes": 2033,
+    "sha256": "46e044811c684e6935cffda5e54a0a70806dfd2341b60b66b9d7745527c1b628"
   },
   {
     "path": "电路分析/课程口径.md",
