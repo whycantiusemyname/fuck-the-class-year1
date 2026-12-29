@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="791" viewBox="0 0 990 791" role="img" aria-labelledby="title5 desc5">
+  <title id="title5">E8-5 解图　差分放大电路与 RC 网络组成的文氏桥</title>
+  <desc id="desc5">蓝线为补接的导线。a 回接 T₂ 集电极，b 接 R_B1 下端并经它到 T₁ 基极，c 与 R_B2 下端相连，作为零电位参考点。R_E 下端接负电源 −U_EE，独立于参考点。</desc>
+  <style>
+    .circuit { fill:none; stroke:#14181d; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round }
+    .parts { fill:white; stroke:#14181d; stroke-width:3; stroke-linejoin:round }
+    .ink { fill:#14181d; stroke:none }
+    .answer { fill:none; stroke:#125bb4; stroke-width:3.6; stroke-linecap:round; stroke-linejoin:round }
+    text { fill:#14181d; font-family:"Times New Roman","Cambria",serif; font-size:31px; font-style:italic }
+    .sub { font-style:normal; font-size:21px }
+    .roman { font-style:normal }
+    .sign { fill:#a34213; font-style:normal; font-weight:bold; font-size:33px; text-anchor:middle }
+    .pol { fill:#125bb4; font-style:normal; font-weight:bold; font-size:39px; text-anchor:middle }
+    .caption { font-family:"Microsoft YaHei","Noto Sans CJK SC",SimSun,sans-serif; font-size:22px; font-style:normal }
+    .num { font-family:Arial,sans-serif; font-weight:bold; font-size:23px; font-style:normal }
+  </style>
+  <rect width="990" height="791" fill="white"/>
+  <g transform="translate(0 60)">
+  <!-- Series-parallel frequency network -->
+  <g class="circuit">
+    <path d="M149 68V122 M149 186V233 M125 233H173 M125 247H173 M149 247V304"/>
+    <path d="M82 376V304H216V351 M216 415V462H82V390 M58 376H106 M58 390H106 M149 462V532"/>
+  </g>
+  <g class="parts">
+    <circle cx="149" cy="68" r="7"/><circle cx="149" cy="532" r="7"/>
+    <rect x="138" y="122" width="22" height="64"/>
+    <rect x="205" y="351" width="22" height="64"/>
+  </g>
+  <g class="ink">
+    <circle cx="149" cy="304" r="5"/><circle cx="149" cy="462" r="5"/>
+  </g>
+  <text x="168" y="76">a</text>
+  <text x="117" y="164" text-anchor="end">R</text>
+  <text x="111" y="249" text-anchor="end">C</text>
+  <text x="149" y="344" text-anchor="middle">b</text>
+  <text x="43" y="393" text-anchor="end">C</text>
+  <text x="244" y="393">R</text>
+  <text x="168" y="540">c</text>
+  <!-- Matched NPN pair with a common emitter resistor and a negative supply. -->
+  <g class="circuit">
+    <path d="M614 42V115 M486 181V115H742V181"/>
+    <path d="M486 245V284L438 312 M438 289V365 M438 342L486 370H742L790 342 M790 289V365 M790 312L742 284V245"/>
+    <path d="M438 327H350V404 M790 327H878V404"/>
+    <path d="M614 370V421"/>
+  </g>
+  <g class="parts">
+    <circle cx="614" cy="42" r="7"/>
+    <rect x="475" y="181" width="22" height="64"/><rect x="731" y="181" width="22" height="64"/>
+    <rect x="339" y="404" width="22" height="64"/><rect x="867" y="404" width="22" height="64"/>
+    <rect x="603" y="421" width="22" height="64"/>
+  </g>
+  <g class="ink">
+    <circle cx="614" cy="115" r="5"/><circle cx="614" cy="370" r="5"/>
+    <path d="M486 370L462 365L470 351Z M742 370L766 365L758 351Z"/>
+  </g>
+  <text x="635" y="51"><tspan class="roman">+</tspan>U<tspan class="sub" dy="7">CC</tspan></text>
+  <text x="455" y="222" text-anchor="end">R<tspan class="sub" dy="7">C1</tspan></text>
+  <text x="772" y="222">R<tspan class="sub" dy="7">C2</tspan></text>
+  <text x="485" y="334">T<tspan class="sub" dy="7">1</tspan></text>
+  <text x="743" y="334" text-anchor="end">T<tspan class="sub" dy="7">2</tspan></text>
+  <text x="379" y="445">R<tspan class="sub" dy="7">B1</tspan></text>
+  <text x="907" y="445">R<tspan class="sub" dy="7">B2</tspan></text>
+  <text x="645" y="462">R<tspan class="sub" dy="7">E</tspan></text>
+
+    <!-- Added connections go to the lower ends of the two base resistors. -->
+    <g class="answer">
+      <path id="a-to-collector" d="M149 60V-28H878V265H742"/>
+      <path id="b-to-rb1" d="M149 275H296V519H350V468"/>
+      <path id="c-to-rb2" d="M149 540V596H878V468 M514 596V629 M488 629H540"/>
+      <path id="emitter-supply" d="M614 485V538"/>
+      <circle cx="614" cy="538" r="7" fill="white"/>
+    </g>
+    <g fill="#125bb4">
+      <circle cx="742" cy="265" r="5.5"/><circle cx="149" cy="275" r="5.5"/>
+      <circle cx="514" cy="596" r="5.5"/>
+    </g>
+    <text x="637" y="546" style="fill:#125bb4"><tspan class="roman">−</tspan>U<tspan class="sub" dy="7">EE</tspan></text>
+  </g>
+  <g transform="translate(0 724)">
+    <path d="M32 0H958" fill="none" stroke="#ccd3db" stroke-width="1.5"/>
+    <text class="num" x="34" y="41">E8-5</text>
+    <path class="answer" d="M149 33H202"/>
+    <text class="caption" x="222" y="41">补接导线</text>
+    <text class="caption" x="425" y="41">c 为参考点，负电源接在发射极电阻下端</text>
+  </g>
+</svg>

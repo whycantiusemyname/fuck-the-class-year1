@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="962" height="490" viewBox="0 0 962 490" role="img" aria-labelledby="title desc">
+<title id="title">E6-9　中频微变等效电路（旁路电容接通）</title>
+<desc id="desc">原题 RS=0，故理想信号源直接接输入端。中频下 C1、C2 视作短路，直流电源交流接地，忽略晶体管输出电阻。RB1、RB2 分别跨接基极 B 与地，rbe 接在 B、E 之间，受控电流源 βİb 从集电极 C 流向发射极 E，RC、RL 均从 C 接地。CE 接通并在中频旁路 RE，发射极 E 直接交流接地。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt { font-style:italic; }
+.volt,.pol,.key { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.mark { font-size:29px; fill:#a13c14; font-weight:bold; }
+.val { font-size:21px; }
+.h,.num,.note,.key,.warn { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num { fill:#076268; }
+.note,.key,.warn { font-size:19px; }
+.note { fill:#405568; }
+.warn { fill:#a13c14; }
+</style>
+<rect width="962" height="490" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="41" text-anchor="start" class="num">E6-9</text>
+<text x="142" y="41" text-anchor="start" class="h">中频微变等效电路</text>
+<text x="928" y="41" text-anchor="end" class="key">旁路接通，发射极交流接地</text>
+<path d="M32 62H930M32 435H930" stroke="#cfdae2" stroke-width="1.5"/>
+<path d="M78 248V138H430V177M78 302V393H850V292M221 138V240M221 292V393M325 138V240M325 292V393M430 229V268H600V241M600 165V138H850V240M730 138V240M730 292V393" />
+<circle cx="78" cy="275" r="27"/>
+<path d="M60 275C66 260 72 260 78 275S90 290 96 275" stroke-width="2.1"/>
+<rect x="212" y="240" width="18" height="52" fill="white"/>
+<rect x="316" y="240" width="18" height="52" fill="white"/>
+<rect x="421" y="177" width="18" height="52" fill="white"/>
+<rect x="721" y="240" width="18" height="52" fill="white"/>
+<rect x="841" y="240" width="18" height="52" fill="white"/>
+<g transform="translate(600 203)"><path d="M0 -38L24 0L0 38L-24 0Z" fill="#fff"/><path d="M0 -21V11"/><path d="M0 24L-6 5H6Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(144 124) rotate(0)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(379 124) rotate(0)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(666 124) rotate(180)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<path d="M515 268V393" stroke="#075861" stroke-width="3.8"/>
+<circle cx="221" cy="138" r="4.4" fill="#152b40" stroke="none"/><circle cx="325" cy="138" r="4.4" fill="#152b40" stroke="none"/><circle cx="730" cy="138" r="4.4" fill="#152b40" stroke="none"/><circle cx="515" cy="268" r="4.4" fill="#152b40" stroke="none"/><circle cx="221" cy="393" r="4.4" fill="#152b40" stroke="none"/><circle cx="325" cy="393" r="4.4" fill="#152b40" stroke="none"/><circle cx="515" cy="393" r="4.4" fill="#152b40" stroke="none"/><circle cx="730" cy="393" r="4.4" fill="#152b40" stroke="none"/>
+<path d="M515 393v19m-17 0h34" />
+<text x="144" y="105" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="379" y="105" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="666" y="105" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">c</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="325" y="124" text-anchor="middle" class="node">B</text>
+<text x="730" y="124" text-anchor="middle" class="node">C</text>
+<text x="498" y="296" text-anchor="end" class="node">E</text>
+<text x="42" y="242" text-anchor="middle" class="pol">+</text>
+<text x="40" y="282" text-anchor="end" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">s</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="42" y="319" text-anchor="middle" class="pol">−</text>
+<text x="125" y="171" text-anchor="middle" class="pol">+</text>
+<text x="125" y="273" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="125" y="379" text-anchor="middle" class="pol">−</text>
+<text x="199" y="273" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="303" y="273" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="408" y="210" text-anchor="end" class="sym">r<tspan dy="5" font-size="17" font-style="normal">be</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="563" y="210" text-anchor="end" class="volt">βİ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="708" y="273" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="828" y="273" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="900" y="171" text-anchor="middle" class="pol">+</text>
+<text x="900" y="273" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="900" y="379" text-anchor="middle" class="pol">−</text>
+<text x="537" y="341" text-anchor="start" class="key">交流短路</text>
+<text x="32" y="472" text-anchor="start" class="note">题设</text>
+<text x="89" y="472" text-anchor="start" class="sym">R<tspan dy="5" font-size="17" font-style="normal">S</tspan><tspan dy="-5">&#8203;</tspan> = 0</text>
+<text x="231" y="472" text-anchor="start" class="note">中频近似</text>
+<text x="334" y="472" text-anchor="start" class="sym">C<tspan dy="5" font-size="17" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>、C<tspan dy="5" font-size="17" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="426" y="472" text-anchor="start" class="note">视为短路，电源交流接地</text>
+<text x="923" y="472" text-anchor="end" class="note">C<tspan dy="5" font-size="17" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan> 旁路 R<tspan dy="5" font-size="17" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+</svg>

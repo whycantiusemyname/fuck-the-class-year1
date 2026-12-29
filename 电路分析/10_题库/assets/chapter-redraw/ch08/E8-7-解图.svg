@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="667" viewBox="0 0 990 667" role="img" aria-labelledby="title7 desc7">
+  <title id="title7">E8-7 解图　两级运算放大器的输入极性</title>
+  <desc id="desc7">蓝色正负号为待标的运放输入极性。A₁ 上端为同相输入，下端为反相输入，直接接回本级输出。A₁ 输出送至 A₂ 上方的同相端。A₂ 下方的反相端接 R₁ 与 R₂ 的分压点。输出经串联 RC 接回 A₁ 的同相端，该端又经并联 RC 接地。</desc>
+  <style>
+    .circuit { fill:none; stroke:#14181d; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round }
+    .parts { fill:white; stroke:#14181d; stroke-width:3; stroke-linejoin:round }
+    .ink { fill:#14181d; stroke:none }
+    .answer { fill:none; stroke:#125bb4; stroke-width:3.6; stroke-linecap:round; stroke-linejoin:round }
+    text { fill:#14181d; font-family:"Times New Roman","Cambria",serif; font-size:31px; font-style:italic }
+    .sub { font-style:normal; font-size:21px }
+    .roman { font-style:normal }
+    .sign { fill:#a34213; font-style:normal; font-weight:bold; font-size:33px; text-anchor:middle }
+    .pol { fill:#125bb4; font-style:normal; font-weight:bold; font-size:39px; text-anchor:middle }
+    .caption { font-family:"Microsoft YaHei","Noto Sans CJK SC",SimSun,sans-serif; font-size:22px; font-style:normal }
+    .num { font-family:Arial,sans-serif; font-weight:bold; font-size:23px; font-style:normal }
+  </style>
+  <rect width="990" height="667" fill="white"/>
+  <g class="circuit">
+    <!-- The series branch returns from the output to the parallel RC node. -->
+    <path d="M170 334V81H361 M425 81H570 M584 81H850V434H750"/>
+    <path d="M570 56V106 M584 56V106"/>
+    <path d="M74 359V188H294 M49 359H99 M49 373H99 M74 373V461H170V398"/>
+    <path d="M122 461V501 M97 501H147"/>
+    <!-- First-stage buffer, then noninverting amplifier. -->
+    <path d="M446 234H614 M294 280H241V411H508V234"/>
+    <path d="M614 326H558V478 M558 434H686 M558 542V569 M533 569H583"/>
+    <path d="M766 280H916"/>
+  </g>
+  <g class="parts">
+    <rect x="294" y="142" width="152" height="184"/>
+    <rect x="614" y="188" width="152" height="184"/>
+    <rect x="361" y="70" width="64" height="22"/>
+    <rect x="159" y="334" width="22" height="64"/>
+    <rect x="686" y="423" width="64" height="22"/>
+    <rect x="547" y="478" width="22" height="64"/>
+    <circle cx="916" cy="280" r="7"/>
+  </g>
+  <g class="circuit" stroke-width="2.4">
+    <path d="M342 157L368 171L342 185Z M662 203L688 217L662 231Z"/>
+  </g>
+  <g class="ink">
+    <circle cx="170" cy="188" r="5.5"/><circle cx="122" cy="461" r="5"/>
+    <circle cx="508" cy="234" r="5"/><circle cx="558" cy="434" r="5"/>
+    <circle cx="850" cy="280" r="5.5"/>
+  </g>
+  <text class="pol" x="317" y="200">+</text>
+  <text class="pol" x="317" y="292">−</text>
+  <text class="pol" x="637" y="246">+</text>
+  <text class="pol" x="637" y="338">−</text>
+  <text class="roman" x="379" y="181">∞</text>
+  <text class="roman" x="699" y="227">∞</text>
+  <text x="376" y="245" text-anchor="middle">A<tspan class="sub" dy="7">1</tspan></text>
+  <text x="696" y="291" text-anchor="middle">A<tspan class="sub" dy="7">2</tspan></text>
+  <text x="393" y="51" text-anchor="middle">R</text>
+  <text x="577" y="42" text-anchor="middle">C</text>
+  <text x="37" y="376" text-anchor="end">C</text>
+  <text x="197" y="376">R</text>
+  <text x="590" y="520">R<tspan class="sub" dy="7">1</tspan></text>
+  <text x="718" y="486" text-anchor="middle">R<tspan class="sub" dy="7">2</tspan></text>
+  <text x="936" y="290">u<tspan class="sub" dy="7">O</tspan></text>
+  <g transform="translate(0 600)">
+    <path d="M32 0H958" fill="none" stroke="#ccd3db" stroke-width="1.5"/>
+    <text class="num" x="34" y="41">E8-7</text>
+    <text class="pol" x="168" y="45">+ −</text>
+    <text class="caption" x="230" y="41">补标的输入极性</text>
+    <text class="caption" x="502" y="41">两级均为上端同相、下端反相</text>
+  </g>
+</svg>

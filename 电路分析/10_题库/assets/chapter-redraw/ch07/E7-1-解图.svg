@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="705" viewBox="0 0 1140 705" role="img" aria-labelledby="E7-1-title E7-1-desc">
+<title id="E7-1-title">E7-1 解图 · 反相与同相比例电路的电压传输特性</title>
+<desc id="E7-1-desc">横轴为输入电压 u_I，纵轴为输出电压 u_O。反相比例器的斜率为 −R_F/R_1，同相比例器的斜率为 1+R_F/R_1。理想无限摆幅时过原点的斜线沿虚线无限延伸。若另设对称饱和电平 ±U_OM，反相曲线的两个折点为 (−T_a,+U_OM)、(+T_a,−U_OM)，T_a=R_1 U_OM/R_F。同相曲线的折点为 (−T_b,−U_OM)、(+T_b,+U_OM)，T_b=R_1 U_OM/(R_1+R_F)。原题未给饱和电平数值。</desc>
+<style>
+  text { fill:#142536; font: 27px 'Times New Roman','Liberation Serif',serif; text-anchor:middle }
+  .zh { font: 22px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .head { font: bold 25px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .small { font: 19px 'Microsoft YaHei','Noto Sans SC',sans-serif; fill:#435668 }
+  .v { font-style:italic }
+  .val { font-size:22px; fill:#425569 }
+  tspan { font-style:normal; font-size:19px }
+  .normal { font-style:normal; font-size:27px }
+  .axis { stroke:#243645; stroke-width:2.1; fill:none }
+  .tip { fill:#243645 }
+  .guide { stroke:#8997a3; stroke-dasharray:7 6; stroke-width:1.7; fill:none }
+  .trace { stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .blue { stroke:#164b88 }
+  .teal { stroke:#007366 }
+  .wire { stroke:#142536; stroke-width:2.6; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .node { fill:#142536 }
+  .port { stroke:#142536; stroke-width:2.5; fill:white }
+</style>
+<rect width="1140" height="705" fill="white"/>
+<text class="head" x="570" y="40">E7-1　反相与同相比例电路的电压传输特性</text>
+<path d="M570 70V569" stroke="#c2cdd5" stroke-width="1.5"/>
+<g transform="translate(285 345)">
+<text class="zh" x="0" y="-260">（a）反相比例电路</text>
+<text x="0" y="-220"><tspan style="font-size:27px;font-style:italic">k</tspan><tspan dy="6">a</tspan><tspan dy="-6" class="normal"> = −</tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">F</tspan><tspan dy="-6" class="normal"> / </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">1</tspan><tspan dy="-6" class="normal"> &lt; 0</tspan></text>
+<path class="guide" d="M0 -110H-104V0 M0 110H104V0"/>
+<path class="axis" d="M-244 0H239 M0 180V-177"/>
+<path class="tip" d="M249 0L230 -6V6Z M0 -187L-6 -168H6Z"/>
+<path class="trace blue" d="M-235 -110H-104L104 110H235"/>
+<path class="trace teal" stroke-dasharray="11 8" d="M-104 -110L-169 -178.75 M104 110L169 178.75"/>
+<g fill="#164b88"><circle cx="-104" cy="-110" r="6"/><circle cx="104" cy="110" r="6"/></g>
+<text x="36" y="-165"><tspan style="font-size:27px;font-style:italic">u</tspan><tspan dy="6">O</tspan></text><text x="231" y="34"><tspan style="font-size:27px;font-style:italic">u</tspan><tspan dy="6">I</tspan></text><text x="53" y="-104">+<tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan></text><text x="-53" y="118">−<tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan></text><text x="-104" y="33">−<tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">a</tspan></text><text x="104" y="-15">+<tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">a</tspan></text>
+<text class="val" x="-19" y="28">0</text>
+<text x="0" y="221"><tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">a</tspan><tspan dy="-6" class="normal"> = </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">1</tspan><tspan dy="-6" class="normal"> </tspan><tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan><tspan dy="-6" class="normal"> / </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">F</tspan></text>
+</g>
+<g transform="translate(855 345)">
+<text class="zh" x="0" y="-260">（b）同相比例电路</text>
+<text x="0" y="-220"><tspan style="font-size:27px;font-style:italic">k</tspan><tspan dy="6">b</tspan><tspan dy="-6" class="normal"> = 1 + </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">F</tspan><tspan dy="-6" class="normal"> / </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">1</tspan><tspan dy="-6" class="normal"> &gt; 0</tspan></text>
+<path class="guide" d="M0 -110H79V0 M0 110H-79V0"/>
+<path class="axis" d="M-244 0H239 M0 180V-177"/>
+<path class="tip" d="M249 0L230 -6V6Z M0 -187L-6 -168H6Z"/>
+<path class="trace blue" d="M-235 110H-79L79 -110H235"/>
+<path class="trace teal" stroke-dasharray="11 8" d="M-79 110L-128.375 178.75 M79 -110L128.375 -178.75"/>
+<g fill="#164b88"><circle cx="-79" cy="110" r="6"/><circle cx="79" cy="-110" r="6"/></g>
+<text x="-36" y="-165"><tspan style="font-size:27px;font-style:italic">u</tspan><tspan dy="6">O</tspan></text><text x="231" y="34"><tspan style="font-size:27px;font-style:italic">u</tspan><tspan dy="6">I</tspan></text><text x="-53" y="-104">+<tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan></text><text x="53" y="118">−<tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan></text><text x="-79" y="-15">−<tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">b</tspan></text><text x="79" y="33">+<tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">b</tspan></text>
+<text class="val" x="19" y="28">0</text>
+<text x="0" y="221"><tspan style="font-size:27px;font-style:italic">T</tspan><tspan dy="6">b</tspan><tspan dy="-6" class="normal"> = </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">1</tspan><tspan dy="-6" class="normal"> </tspan><tspan style="font-size:27px;font-style:italic">U</tspan><tspan dy="6">OM</tspan><tspan dy="-6" class="normal"> / (</tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">1</tspan><tspan dy="-6" class="normal"> + </tspan><tspan style="font-size:27px;font-style:italic">R</tspan><tspan dy="6">F</tspan><tspan dy="-6" class="normal">)</tspan></text>
+</g>
+<path class="trace blue" d="M104 620H169"/><text class="zh" x="345" y="628">有限摆幅下的传输曲线</text>
+<path class="trace teal" stroke-dasharray="11 8" d="M578 620H643"/><text class="zh" x="845" y="628">理想无限摆幅时，斜线沿虚线延伸</text>
+<text class="small" x="570" y="675">两图独立取刻度。有限摆幅按正、负饱和电平对称绘制，原题未给限幅数值。圆点表示折点。</text>
+</svg>

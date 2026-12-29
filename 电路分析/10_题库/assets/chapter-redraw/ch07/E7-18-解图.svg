@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="998" viewBox="0 0 1120 998" role="img" aria-labelledby="e7-18-title e7-18-desc">
+<title id="e7-18-title">E7-18 解图 · 反相与同相限幅电路的电压传输特性及同相接法</title>
+<desc id="e7-18-desc">第 1 问为反相传输，输入 −4 V、+4 V 时分别到达 +10 V、−10 V，线性区斜率 −2.5。第 2 问的同相接法在线性区增益为 3，输入 ±4 V 时输出 ±12 V。输入经 R₃ 接同相端，反相端经 R₁（20 kΩ）接地，R₂（40 kΩ）由 R₄ 右侧输出节点反馈至反相端。双向稳压管从该节点接地，稳压值 ±12 V。实心点表示导线相接。</desc>
+<style>
+  text { fill:#142536; font: 27px 'Times New Roman','Liberation Serif',serif; text-anchor:middle }
+  .zh { font: 22px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .small { font: 19px 'Microsoft YaHei','Noto Sans SC',sans-serif; fill:#435668 }
+  .v { font-style:italic }
+  tspan { font-style:normal; font-size:19px }
+  .normal { font-style:normal; font-size:27px }
+  .axis { stroke:#243645; stroke-width:2.1; fill:none }
+  .tip { fill:#243645 }
+  .guide { stroke:#8997a3; stroke-dasharray:7 6; stroke-width:1.7; fill:none }
+  .trace { stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .blue { stroke:#164b88 }
+  .teal { stroke:#007366 }
+  .wire { stroke:#142536; stroke-width:2.6; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .node { fill:#142536 }
+  .port { stroke:#142536; stroke-width:2.5; fill:white }
+</style>
+<rect width="1120" height="998" fill="white"/>
+<g class="zh">
+  <text x="280" y="45">（1）反相限幅特性</text>
+  <text x="840" y="45">（2）同相限幅特性</text>
+</g>
+<g class="axis">
+  <path d="M46 260H503 M280 427V92 M606 260H1063 M840 427V92"/>
+</g>
+<g class="tip">
+  <path d="M518 260L499 254V266Z M280 77L274 96H286Z M1078 260L1059 254V266Z M840 77L834 96H846Z"/>
+</g>
+<g class="guide">
+  <path d="M180 260V160H280 M280 360H380V260 M740 260V380H840 M840 140H940V260"/>
+</g>
+<path class="trace blue" d="M72 160H180L380 360H488"/>
+<path class="trace teal" d="M632 380H740L940 140H1048"/>
+<g class="v">
+  <text x="213" y="104">u<tspan dy="6">O</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="773" y="104">u<tspan dy="6">O</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="473" y="298">u<tspan dy="6">1</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="1033" y="298">u<tspan dy="6">1</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+</g>
+<g>
+  <text x="323" y="168">+10</text><text x="237" y="368">−10</text>
+  <text x="180" y="292">−4</text><text x="380" y="244">4</text><text x="257" y="291">0</text>
+  <text x="797" y="148">+12</text><text x="883" y="388">−12</text>
+  <text x="740" y="244">−4</text><text x="940" y="292">4</text><text x="795" y="290">0</text>
+</g>
+<text x="280" y="466" class="zh" style="fill:#164b88">线性区斜率 −2.5</text>
+<text x="840" y="466" class="zh" style="fill:#007366">线性区斜率 +3</text>
+<path d="M60 500H1060" stroke="#b8c4ce" stroke-width="1.5"/>
+<text x="560" y="547" class="zh">（2）同相接法</text>
+<g class="wire">
+  <!-- Feedback is taken from the clamped output, after R4. -->
+  <path d="M173 751V711H240 M320 711H449 M387 711V621H542 M622 621H819V757"/>
+  <path d="M153 751H193 M160 758H186 M167 765H179"/>
+  <rect x="240" y="699" width="80" height="24"/>
+  <rect x="542" y="609" width="80" height="24"/>
+  <rect x="449" y="661" width="150" height="192"/>
+  <path d="M499 677V707L528 692Z M173 803H240 M320 803H449"/>
+  <rect x="240" y="791" width="80" height="24"/>
+  <path d="M599 757H662 M742 757H950"/>
+  <rect x="662" y="745" width="80" height="24"/>
+  <path d="M819 757V819 M800 819H838L819 848Z M800 877H838L819 848Z M796 838V848H842V858 M819 877V944"/>
+  <path d="M799 944H839 M806 951H832 M813 958H825"/>
+  <path d="M173 905V944 M153 944H193 M160 951H186 M167 958H179"/>
+  <path d="M950 905V944 M930 944H970 M937 951H963 M944 958H956"/>
+</g>
+<g class="node">
+  <circle cx="387" cy="711" r="5.5"/><circle cx="819" cy="757" r="5.5"/>
+</g>
+<g class="port">
+  <circle cx="173" cy="803" r="6"/><circle cx="173" cy="905" r="6"/>
+  <circle cx="950" cy="757" r="6"/><circle cx="950" cy="905" r="6"/>
+</g>
+<g>
+  <text x="470" y="719">−</text><text x="470" y="811">+</text><text x="558" y="701">∞</text>
+  <text x="145" y="811">+</text><text x="145" y="913">−</text>
+  <text x="978" y="765">+</text><text x="978" y="913">−</text>
+</g>
+<g class="v">
+  <text x="140" y="862">u<tspan dy="6">1</tspan></text>
+  <text x="981" y="839">u<tspan dy="6">O</tspan></text>
+  <text x="280" y="678">R<tspan dy="6">1</tspan><tspan class="normal" dy="-6"> = 20 kΩ</tspan></text>
+  <text x="582" y="588">R<tspan dy="6">2</tspan><tspan class="normal" dy="-6"> = 40 kΩ</tspan></text>
+  <text x="280" y="850">R<tspan dy="6">3</tspan></text>
+  <text x="702" y="724">R<tspan dy="6">4</tspan></text>
+  <text x="695" y="855">±U<tspan dy="6">Z</tspan><tspan class="normal" dy="-6"> = ±12 V</tspan></text>
+</g>
+</svg>

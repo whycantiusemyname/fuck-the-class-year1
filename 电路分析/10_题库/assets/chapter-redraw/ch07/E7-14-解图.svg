@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1038" height="666" viewBox="0 0 1038 666" role="img" aria-labelledby="e7-14-title e7-14-desc">
+<title id="e7-14-title">E7-14 解图 · 反相微分电路的输入和输出波形</title>
+<desc id="e7-14-desc">首个上升沿从 t₀ 开始。经过 T₁ 后开始下降，再经过 T₂ 后再次上升，T₁、T₂ 均远大于 RC。上图按有限边沿示意输入 u₁，下图为负 RC 乘输入对时间的导数。上升沿对应负脉冲，下降沿对应正脉冲，平坦段输出为零。未给定幅值或边沿时长。</desc>
+<style>
+  text { fill:#142536; font: 27px 'Times New Roman','Liberation Serif',serif; text-anchor:middle }
+  .zh { font: 22px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .small { font: 19px 'Microsoft YaHei','Noto Sans SC',sans-serif; fill:#435668 }
+  .v { font-style:italic }
+  tspan { font-style:normal; font-size:19px }
+  .normal { font-style:normal; font-size:27px }
+  .axis { stroke:#243645; stroke-width:2.1; fill:none }
+  .tip { fill:#243645 }
+  .guide { stroke:#8997a3; stroke-dasharray:7 6; stroke-width:1.7; fill:none }
+  .trace { stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .blue { stroke:#164b88 }
+  .teal { stroke:#007366 }
+  .wire { stroke:#142536; stroke-width:2.6; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .node { fill:#142536 }
+  .port { stroke:#142536; stroke-width:2.5; fill:white }
+</style>
+<rect width="1038" height="666" fill="white"/>
+<g class="axis">
+  <path d="M62 215H984 M103 252V66 M62 423H984 M103 544V302"/>
+</g>
+<g class="tip">
+  <path d="M999 215L980 209V221Z M103 51L97 70H109Z M999 423L980 417V429Z M103 287L97 306H109Z"/>
+</g>
+<g class="guide">
+  <path d="M220 65V547 M548 65V547 M834 65V547"/>
+</g>
+<g class="axis">
+  <path d="M233 65H358 M410 65H535 M561 65H665 M717 65H821"/>
+</g>
+<g class="tip">
+  <path d="M220 65L236 60V70Z M548 65L532 60V70Z M548 65L564 60V70Z M834 65L818 60V70Z"/>
+</g>
+<g class="v">
+  <text x="384" y="73">T<tspan dy="6">1</tspan></text>
+  <text x="691" y="73">T<tspan dy="6">2</tspan></text>
+  <text x="59" y="82">u<tspan dy="6">1</tspan></text>
+  <text x="59" y="318">u<tspan dy="6">O</tspan></text>
+  <text x="982" y="249">t</text><text x="982" y="457">t</text>
+</g>
+<text x="79" y="245">0</text><text x="79" y="453">0</text>
+<!-- An eased step in each 44-unit edge interval has a parabolic derivative. -->
+<path class="trace blue" d="M103 215H220 C234.66667 215 249.33333 114 264 114 H548 C562.66667 114 577.33333 215 592 215 H834 C848.66667 215 863.33333 114 878 114 H953"/>
+<path class="trace teal" d="M103 423H220 Q242 603 264 423 H548 Q570 243 592 423 H834 Q856 603 878 423 H953"/>
+<g class="zh">
+  <text x="323" y="498" style="fill:#00675b">负脉冲</text>
+  <text x="654" y="354" style="fill:#00675b">正脉冲</text>
+  <text x="938" y="498" style="fill:#00675b">负脉冲</text>
+</g>
+<g class="v">
+  <text x="220" y="580">t<tspan dy="6">0</tspan></text>
+  <text x="548" y="580">t<tspan dy="6">0</tspan><tspan class="normal" dy="-6"> + </tspan>T<tspan dy="6">1</tspan></text>
+  <text x="834" y="580">t<tspan dy="6">0</tspan><tspan class="normal" dy="-6"> + </tspan>T<tspan dy="6">1</tspan><tspan class="normal" dy="-6"> + </tspan>T<tspan dy="6">2</tspan></text>
+</g>
+<text class="small" x="519" y="637">虚线标出各边沿的起点。波形仅示意极性与时序，幅值和边沿宽度未给定。</text>
+</svg>

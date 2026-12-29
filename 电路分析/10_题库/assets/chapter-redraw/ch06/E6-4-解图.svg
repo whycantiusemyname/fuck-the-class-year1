@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="494" viewBox="0 0 704 494" role="img" aria-labelledby="title desc">
+<title id="title">E6-4　静态时两只耦合电容的极性</title>
+<desc id="desc">按原书图 6-45(b)，在输入电压 ui 为零时标出 C1 和 C2 的极性。C1 右极板接基极为正，左极板为负。C2 左极板接集电极为正，右极板接负载 RL 为负。端口电压另用青色标出参考极性。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt { font-style:italic; }
+.volt,.pol,.key { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.mark { font-size:29px; fill:#a13c14; font-weight:bold; }
+.val { font-size:21px; }
+.h,.num,.note,.key,.warn { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num { fill:#076268; }
+.note,.key,.warn { font-size:19px; }
+.note { fill:#405568; }
+.warn { fill:#a13c14; }
+</style>
+<rect width="704" height="494" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="40" text-anchor="start" class="num">E6-4</text>
+<text x="121" y="40" text-anchor="start" class="h">耦合电容的静态极性</text>
+<text x="667" y="40" text-anchor="end" class="volt">u<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan> = 0</text>
+<path d="M32 59H672" stroke="#cfdae2" stroke-width="1.5"/>
+<path d="M58 262H165M177 262H362M262 262V191M262 139V98H593M398 98V118M398 170V230M398 294V449M398 203H491M503 203H593V300M593 352V449H58" />
+<rect x="253" y="139" width="18" height="52" fill="white"/>
+<rect x="389" y="118" width="18" height="52" fill="white"/>
+<rect x="584" y="300" width="18" height="52" fill="white"/>
+<path stroke-width="3.3" d="M165 240v44m12 0v-44"/>
+<path stroke-width="3.3" d="M491 181v44m12 0v-44"/>
+<path d="M362 239V285" stroke-width="3.7"/>
+<path d="M398 230L362 252M362 272L398 294" />
+<path d="M397 293.4L378 289.5L384.5 278.5Z" fill="#152b40" stroke="none"/>
+<circle cx="262" cy="262" r="4.4" fill="#152b40" stroke="none"/><circle cx="398" cy="98" r="4.4" fill="#152b40" stroke="none"/><circle cx="398" cy="203" r="4.4" fill="#152b40" stroke="none"/><circle cx="398" cy="449" r="4.4" fill="#152b40" stroke="none"/>
+<path d="M398 449v19m-17 0h34" />
+<circle cx="58" cy="262" r="5.5" fill="white"/><circle cx="58" cy="449" r="5.5" fill="white"/><circle cx="593" cy="98" r="5.5" fill="white"/><circle cx="593" cy="203" r="5.5" fill="white"/><circle cx="593" cy="449" r="5.5" fill="white"/>
+<text x="606" y="106" text-anchor="start" class="sym">+U<tspan dy="5" font-size="17" font-style="normal">CC</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="58" y="297" text-anchor="middle" class="pol">+</text>
+<text x="58" y="363" text-anchor="middle" class="volt">u<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="58" y="435" text-anchor="middle" class="pol">−</text>
+<text x="171" y="224" text-anchor="middle" class="sym">C<tspan dy="5" font-size="17" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="143" y="249" text-anchor="middle" class="mark">−</text>
+<text x="199" y="249" text-anchor="middle" class="mark">+</text>
+<text x="239" y="171" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="375" y="150" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="416" y="269" text-anchor="start" class="sym">T</text>
+<text x="497" y="165" text-anchor="middle" class="sym">C<tspan dy="5" font-size="17" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="469" y="190" text-anchor="middle" class="mark">+</text>
+<text x="525" y="190" text-anchor="middle" class="mark">−</text>
+<text x="571" y="332" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="639" y="279" text-anchor="middle" class="pol">+</text>
+<text x="639" y="332" text-anchor="middle" class="volt">u<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="639" y="392" text-anchor="middle" class="pol">−</text>
+</g>
+</svg>

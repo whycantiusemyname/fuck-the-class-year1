@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="408" viewBox="0 0 550 408" role="img" aria-labelledby="title desc">
+  <title id="title">均匀细棒复摆，按题干所作示意</title>
+  <desc id="desc">垂直于图面的水平固定轴穿过细棒上端 O。长为 l 的均匀细棒绕 O 在竖直平面内摆动。虚线为竖直平衡位置，C 是细棒中点。偏角仅作示意。</desc>
+  <rect width="550" height="408" fill="#fff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 33H254M144 33L158 19M168 33L182 19M192 33L206 19M216 33L230 19M240 33L254 19" stroke="#354b66" stroke-width="2.8"/>
+    <path d="M179 33L185 56H209L215 33Z" fill="#e7edf4" stroke="#354b66" stroke-width="2.5"/>
+    <path d="M197 56V356" stroke="#667890" stroke-width="2.1" stroke-dasharray="7 7"/>
+    <g transform="translate(197 56) rotate(-22)">
+      <rect x="-7" y="0" width="14" height="284" rx="2" fill="#b8dcd9" stroke="#14575b" stroke-width="2.8"/>
+      <path d="M17 0H66M17 284H66M55 2V282" stroke="#354b66" stroke-width="1.8"/>
+      <path d="M55 1L50 15H60ZM55 283L50 269H60Z" stroke="#354b66" fill="#354b66"/>
+      <circle cy="142" r="5" fill="#172d42"/>
+    </g>
+    <circle cx="197" cy="56" r="11" fill="#fff" stroke="#172d42" stroke-width="2.8"/><circle cx="197" cy="56" r="3.4" fill="#172d42"/>
+    <path d="M197 146A90 90 0 0 0 230.7 139.4" stroke="#a1541b" stroke-width="2.1"/>
+    <path d="M137 65H92V90M122 302H190M306 304L339 337H391" stroke="#8292a6" stroke-width="1.6"/>
+    <path d="M137 65L180 57" stroke="#8292a6" stroke-width="1.6"/>
+  </g>
+  <g font-family="Cambria,Georgia,serif" font-size="25" fill="#172d42" font-style="italic">
+    <text x="169" y="87">O</text><text x="217" y="178" fill="#a1541b">θ</text>
+    <text x="219" y="205">C</text><text x="322" y="171" font-size="30">l</text>
+  </g>
+  <g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="18" fill="#354b66">
+    <text x="48" y="113">水平固定轴</text><text x="42" y="309">平衡位置</text><text x="401" y="343">均匀细棒</text>
+    <text x="275" y="388" font-size="16" text-anchor="middle">按题干示意，偏角已放大</text>
+  </g>
+</svg>

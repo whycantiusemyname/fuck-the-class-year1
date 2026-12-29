@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="780" viewBox="0 0 918 780" role="img" aria-labelledby="title desc">
+<title id="title">E6-8　共射放大电路的饱和失真与截止失真</title>
+<desc id="desc">按图 6-47 绘制的定性波形，横轴时间 t。输入 ui 的单位为 mV，输出 uo 的单位为 V，幅度和时间均未定标。输入第一半周为正，输出反相。(a) UCEQ ≤ 1 V，负半周削底，表现为饱和失真。(b) UCEQ ≈ UCC，正半周受限，按原图保留圆顶压缩的示意。灰色虚曲线只表示未受限的反相波形延长线。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt { font-style:italic; }
+.volt,.pol,.key { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.mark { font-size:29px; fill:#a13c14; font-weight:bold; }
+.val { font-size:21px; }
+.h,.num,.note,.key,.warn { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num { fill:#076268; }
+.note,.key,.warn { font-size:19px; }
+.note { fill:#405568; }
+.warn { fill:#a13c14; }
+</style>
+<rect width="918" height="780" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="31" y="39" text-anchor="start" class="num">E6-8</text>
+<text x="117" y="39" text-anchor="start" class="h">共射放大电路的失真波形</text>
+<text x="885" y="39" text-anchor="end" class="note">定性示意，时间和幅度未定标</text>
+<path d="M31 59H885" stroke="#cfdae2" stroke-width="1.5"/>
+<path d="M375 177V746M635 177V746" stroke="#b8c6cf" stroke-width="1.8" stroke-dasharray="7 6"/>
+<path d="M115 273V78M115 177H686" stroke-width="2"/>
+<path d="M115 68l-5.5 17h11Z" fill="#152b40" stroke="none"/>
+<path d="M697 177l-17 -5.5v11Z" fill="#152b40" stroke="none"/>
+<text x="98" y="186" text-anchor="end" class="val">0</text>
+<text x="686" y="206" text-anchor="middle" class="sym">t</text>
+<text x="99" y="105" text-anchor="end" class="sym">u<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan><tspan font-size="22" font-style="normal"> / mV</tspan></text>
+<path d="M115 504V309M115 408H686" stroke-width="2"/>
+<path d="M115 299l-5.5 17h11Z" fill="#152b40" stroke="none"/>
+<path d="M697 408l-17 -5.5v11Z" fill="#152b40" stroke="none"/>
+<text x="98" y="417" text-anchor="end" class="val">0</text>
+<text x="686" y="437" text-anchor="middle" class="sym">t</text>
+<text x="99" y="336" text-anchor="end" class="sym">u<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan><tspan font-size="22" font-style="normal"> / V</tspan></text>
+<path d="M115 735V540M115 639H686" stroke-width="2"/>
+<path d="M115 530l-5.5 17h11Z" fill="#152b40" stroke="none"/>
+<path d="M697 639l-17 -5.5v11Z" fill="#152b40" stroke="none"/>
+<text x="98" y="648" text-anchor="end" class="val">0</text>
+<text x="686" y="668" text-anchor="middle" class="sym">t</text>
+<text x="99" y="567" text-anchor="end" class="sym">u<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan><tspan font-size="22" font-style="normal"> / V</tspan></text>
+<path d="M115 177C158 143.5 201 113 245 113S332 143.5 375 177C418 210.5 461 241 505 241S592 210.5 635 177" stroke="#075861" stroke-width="4.5"/>
+<path d="M158.33 450C187 475 216 492 245 492S303 475 331.67 450" stroke="#75899a" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M115 408C129.44 422.66 143.89 437.31 158.33 450M331.67 450C346.11 437.31 360.56 422.66 375 408C418.33 364.02 461.67 324 505 324S591.67 364.02 635 408" stroke="#075861" stroke-width="4.5"/>
+<path d="M158.33 450H331.67" stroke="#aa4317" stroke-width="4.5"/>
+<path d="M115 639C158.33 682.98 201.67 723 245 723S331.67 682.98 375 639" stroke="#075861" stroke-width="4.5"/>
+<path d="M375 639C418.33 595.02 461.67 555 505 555S591.67 595.02 635 639" stroke="#75899a" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M375 639C410 611 456 601 505 601S600 611 635 639" stroke="#aa4317" stroke-width="4.5"/>
+<text x="732" y="183" text-anchor="start" class="h">正弦输入</text>
+<text x="732" y="370" text-anchor="start" class="h">(a) 饱和失真</text>
+<text x="732" y="412" text-anchor="start" class="sym">U<tspan dy="5" font-size="17" font-style="normal">CEQ</tspan><tspan dy="-5">&#8203;</tspan> ≤ 1 <tspan font-style="normal">V</tspan></text>
+<text x="732" y="453" text-anchor="start" class="warn">负半周削底</text>
+<text x="732" y="601" text-anchor="start" class="h">(b) 截止失真</text>
+<text x="732" y="643" text-anchor="start" class="sym">U<tspan dy="5" font-size="17" font-style="normal">CEQ</tspan><tspan dy="-5">&#8203;</tspan> ≈ U<tspan dy="5" font-size="17" font-style="normal">CC</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="732" y="684" text-anchor="start" class="warn">正半周受限</text>
+<path d="M331 756H383" stroke="#75899a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="398" y="763" text-anchor="start" class="note">未受限波形的延长线</text>
+</g>
+</svg>

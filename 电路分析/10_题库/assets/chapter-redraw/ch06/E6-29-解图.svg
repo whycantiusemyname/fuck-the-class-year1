@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="416" viewBox="0 0 1010 416" role="img" aria-labelledby="title desc">
+<title id="title">习题 E6-29 解图　结型场效应管共源放大电路的中频小信号等效电路</title>
+<desc id="desc">中频近似下，耦合电容 C₁、C₂ 视为短路，C₃ 旁路 2 kΩ 的源极电阻 R₃。源极 S 为交流地。栅极 G 经 R₁（5 MΩ）接地，栅源电压 u_gs 与输入 u_i 相同。受控电流源从漏极 D 指向源极 S，电流为 g_m u_gs。R₂（6.8 kΩ）和负载 R_L（10 kΩ）分别从漏极接至交流地，输出 u_o 取漏极对地电压。按原书的小信号近似忽略管内漏源电阻。</desc>
+<rect width="1010" height="416" fill="white"/>
+<g fill="none" stroke="#152c42" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M55 76H354 M189 76V164 M189 232V320"/>
+  <path d="M492 146V76H952 M492 234V320 M55 320H952"/>
+  <path d="M687 76V164 M687 232V320 M827 76V164 M827 232V320"/>
+  <rect x="179" y="164" width="20" height="68"/>
+  <rect x="677" y="164" width="20" height="68"/>
+  <rect x="817" y="164" width="20" height="68"/>
+  <path d="M492 146L525 190L492 234L459 190Z"/>
+  <path d="M492 166V209" stroke="#005a67" stroke-width="3"/>
+  <path d="M485 199L492 216L499 199Z" fill="#005a67" stroke="none"/>
+  <path d="M629 52H549" stroke="#005a67"/>
+  <path d="M555 46L537 52L555 58Z" fill="#005a67" stroke="none"/>
+  <path d="M492 320V346 M475 346H509 M481 353H503 M487 360H497"/>
+  <g fill="#152c42" stroke="none">
+    <circle cx="189" cy="76" r="4.8"/><circle cx="189" cy="320" r="4.8"/>
+    <circle cx="492" cy="320" r="4.8"/>
+    <circle cx="687" cy="76" r="4.8"/><circle cx="687" cy="320" r="4.8"/>
+    <circle cx="827" cy="76" r="4.8"/><circle cx="827" cy="320" r="4.8"/>
+  </g>
+  <g fill="white">
+    <circle cx="55" cy="76" r="6"/><circle cx="55" cy="320" r="6"/>
+    <circle cx="354" cy="76" r="6"/><circle cx="492" cy="76" r="6"/>
+    <circle cx="952" cy="76" r="6"/><circle cx="952" cy="320" r="6"/>
+  </g>
+</g>
+<g fill="#152c42" font-family="Times New Roman, DejaVu Serif, serif" font-size="27" text-anchor="middle">
+  <text x="354" y="53">G</text><text x="492" y="53">D</text><text x="459" y="351">S</text>
+  <g font-size="29" fill="#005a67">
+    <text x="55" y="120">+</text><text x="55" y="294">−</text>
+    <text x="354" y="120">+</text><text x="354" y="294">−</text>
+    <text x="952" y="120">+</text><text x="952" y="294">−</text>
+    <text x="55" y="202"><tspan font-style="italic">u</tspan><tspan dy="6" font-size="20">i</tspan></text>
+    <text x="354" y="202"><tspan font-style="italic">u</tspan><tspan dy="6" font-size="20">gs</tspan></text>
+    <text x="952" y="202"><tspan font-style="italic">u</tspan><tspan dy="6" font-size="20">o</tspan></text>
+    <text x="583" y="32"><tspan font-style="italic">i</tspan><tspan dy="6" font-size="20">d</tspan></text>
+    <text x="583" y="198"><tspan font-style="italic">g</tspan><tspan dy="6" font-size="20">m</tspan><tspan dy="-6" dx="4" font-style="italic">u</tspan><tspan dy="6" font-size="20">gs</tspan></text>
+  </g>
+  <g text-anchor="start">
+    <text x="218" y="187"><tspan font-style="italic">R</tspan><tspan dy="6" font-size="18">1</tspan></text>
+    <text x="716" y="187"><tspan font-style="italic">R</tspan><tspan dy="6" font-size="18">2</tspan></text>
+    <text x="856" y="187"><tspan font-style="italic">R</tspan><tspan dy="6" font-size="18">L</tspan></text>
+    <g font-size="23">
+      <text x="218" y="223">5 MΩ</text><text x="716" y="223">6.8 kΩ</text><text x="856" y="223">10 kΩ</text>
+    </g>
+  </g>
+  <text x="505" y="395" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="20" fill="#344d60">中频近似下，C<tspan dy="4" font-size="15">1</tspan><tspan dy="-4">、C</tspan><tspan dy="4" font-size="15">2</tspan><tspan dy="-4"> 视为短路，C</tspan><tspan dy="4" font-size="15">3</tspan><tspan dy="-4"> 旁路 R</tspan><tspan dy="4" font-size="15">3</tspan><tspan dy="-4">，+10 V 电源端为交流地。</tspan></text>
+</g>
+</svg>

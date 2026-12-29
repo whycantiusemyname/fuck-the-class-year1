@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="952" viewBox="0 0 868 952" role="img" aria-labelledby="title desc">
+<title id="title">E6-24　电压串联负反馈的两种接法</title>
+<desc id="desc">参照书图 6-58。(a) 射极跟随器。信号源 us 经 RS 接至输入端 ui，C1 耦合至基极，发射极经 C2 接负载 RL，RE 上的电压串联反馈到输入。(b) 两级共射。T1 集电极通过 C2 接 T2 基极，T2 集电极一支经 C3 接负载，另一支经 RF 回到 T1 发射极。RF 引线与 T2 基极引线交叉但不连接。反馈电压 uf 取 RE 两端，上正下负。实点为连接点，空心圆为端子。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt,.current { font-style:italic; }
+.volt,.pol,.current { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.h,.num,.note,.ok,.warn,.legend,.minor { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num,.ok { fill:#076268; }
+.note,.ok,.warn { font-size:20px; }
+.warn { fill:#9d4516; }
+.legend,.minor { fill:#465d70; font-size:18px; }
+.current { font-size:22px; }
+.port { font-size:25px; font-weight:bold; }
+</style>
+<rect width="868" height="952" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="44" text-anchor="start" class="num">(a)</text>
+<text x="88" y="44" text-anchor="start" class="h">射极跟随器</text>
+<path d="M115 215H231M243 215H430M340 215V176M340 124V86H684M466 86V183M466 247V331M466 383V431H115M115 215V244M115 296V328M115 384V431M466 296H568M580 296H684V331M684 383V431H466M466 431V450M449 450H483" />
+<rect x="106" y="244" width="18" height="52" fill="white"/>
+<circle cx="115" cy="356" r="28"/>
+<rect x="331" y="124" width="18" height="52" fill="white"/>
+<path stroke-width="3.3" d="M231 194v42m12 0v-42"/>
+<g transform="translate(466 215)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-1 31.4L-20 27.5L-13.5 16.5Z" fill="#152b40" stroke="none"/></g>
+<rect x="457" y="331" width="18" height="52" fill="white"/>
+<path stroke-width="3.3" d="M568 275v42m12 0v-42"/>
+<rect x="675" y="331" width="18" height="52" fill="white"/>
+<circle cx="340" cy="215" r="4.6" fill="#152b40" stroke="none"/><circle cx="466" cy="86" r="4.6" fill="#152b40" stroke="none"/><circle cx="466" cy="296" r="4.6" fill="#152b40" stroke="none"/><circle cx="466" cy="431" r="4.6" fill="#152b40" stroke="none"/>
+<circle cx="684" cy="86" r="5.4" fill="white"/>
+<text x="700" y="93" text-anchor="start" class="sym">+U<tspan dy="5" font-size="16" font-style="normal">CC</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="91" y="276" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">S</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="80" y="331" text-anchor="middle" class="pol">+</text>
+<text x="74" y="363" text-anchor="end" class="volt">u<tspan dy="5" font-size="16" font-style="normal">s</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="80" y="395" text-anchor="middle" class="pol">−</text>
+<text x="181" y="247" text-anchor="middle" class="pol">+</text>
+<text x="181" y="330" text-anchor="middle" class="volt">u<tspan dy="5" font-size="16" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="181" y="418" text-anchor="middle" class="pol">−</text>
+<text x="237" y="180" text-anchor="middle" class="sym">C<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="260" y="203" text-anchor="middle" class="pol">+</text>
+<text x="362" y="156" text-anchor="start" class="sym">R<tspan dy="5" font-size="16" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="484" y="222" text-anchor="start" class="sym">T</text>
+<text x="444" y="363" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="574" y="261" text-anchor="middle" class="sym">C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="551" y="322" text-anchor="middle" class="pol">+</text>
+<text x="662" y="363" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="730" y="323" text-anchor="middle" class="pol">+</text>
+<text x="730" y="363" text-anchor="middle" class="volt">u<tspan dy="5" font-size="16" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="730" y="411" text-anchor="middle" class="pol">−</text>
+<path d="M38 476H830" stroke="#ced8de" stroke-width="1.8"/>
+<g transform="translate(0 475)">
+<text x="38" y="47" text-anchor="start" class="num">(b)</text>
+<text x="88" y="47" text-anchor="start" class="h">两级共射放大电路</text>
+<path d="M51 259H116M128 259H267M192 259V168M192 116V93H763M303 93V116M303 168V227M303 191H383M395 191H486M486 93V116M486 168V259H579M615 93V116M615 168V227M615 191H680M692 191H763V286M763 338V437H51M615 291V437M303 291V350M303 402V456M286 456H320" />
+<rect x="183" y="116" width="18" height="52" fill="white"/>
+<rect x="294" y="116" width="18" height="52" fill="white"/>
+<rect x="477" y="116" width="18" height="52" fill="white"/>
+<rect x="606" y="116" width="18" height="52" fill="white"/>
+<rect x="294" y="350" width="18" height="52" fill="white"/>
+<rect x="754" y="286" width="18" height="52" fill="white"/>
+<path stroke-width="3.3" d="M116 238v42m12 0v-42"/>
+<path stroke-width="3.3" d="M383 170v42m12 0v-42"/>
+<path stroke-width="3.3" d="M680 170v42m12 0v-42"/>
+<g transform="translate(303 259)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-1 31.4L-20 27.5L-13.5 16.5Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(615 259)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-1 31.4L-20 27.5L-13.5 16.5Z" fill="#152b40" stroke="none"/></g>
+<g stroke="#075861">
+<path d="M303 320H411M463 320H536V269M536 249V191H615" />
+<rect x="411" y="311" width="52" height="18" fill="white"/>
+<path d="M536 249A10 10 0 0 1 536 269" stroke="white" stroke-width="11"/>
+<path d="M536 244V249A10 10 0 0 1 536 269V274" />
+</g>
+<circle cx="192" cy="259" r="4.6" fill="#152b40" stroke="none"/><circle cx="303" cy="93" r="4.6" fill="#152b40" stroke="none"/><circle cx="303" cy="191" r="4.6" fill="#152b40" stroke="none"/><circle cx="486" cy="93" r="4.6" fill="#152b40" stroke="none"/><circle cx="486" cy="191" r="4.6" fill="#152b40" stroke="none"/><circle cx="615" cy="93" r="4.6" fill="#152b40" stroke="none"/><circle cx="615" cy="191" r="4.6" fill="#152b40" stroke="none"/><circle cx="303" cy="320" r="4.6" fill="#152b40" stroke="none"/><circle cx="303" cy="437" r="4.6" fill="#152b40" stroke="none"/><circle cx="615" cy="437" r="4.6" fill="#152b40" stroke="none"/>
+<circle cx="51" cy="259" r="5.4" fill="white"/><circle cx="51" cy="437" r="5.4" fill="white"/><circle cx="763" cy="93" r="5.4" fill="white"/>
+<text x="779" y="100" text-anchor="start" class="sym">+U<tspan dy="5" font-size="16" font-style="normal">CC</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="51" y="291" text-anchor="middle" class="pol">+</text>
+<text x="51" y="355" text-anchor="middle" class="volt">u<tspan dy="5" font-size="16" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="51" y="424" text-anchor="middle" class="pol">−</text>
+<text x="122" y="308" text-anchor="middle" class="sym">C<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="169" y="149" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="281" y="149" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">C1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="321" y="266" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="389" y="239" text-anchor="middle" class="sym">C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="464" y="149" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="593" y="149" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">C2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="632" y="266" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="686" y="239" text-anchor="middle" class="sym">C<tspan dy="5" font-size="16" font-style="normal">3</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="741" y="319" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="807" y="277" text-anchor="middle" class="pol">+</text>
+<text x="807" y="319" text-anchor="middle" class="volt">u<tspan dy="5" font-size="16" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="807" y="366" text-anchor="middle" class="pol">−</text>
+<text x="437" y="294" text-anchor="middle" class="volt">R<tspan dy="5" font-size="16" font-style="normal">F</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="281" y="383" text-anchor="end" class="sym">R<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="341" y="349" text-anchor="middle" class="pol">+</text>
+<text x="341" y="383" text-anchor="middle" class="volt">u<tspan dy="5" font-size="16" font-style="normal">f</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="341" y="425" text-anchor="middle" class="pol">−</text>
+</g>
+</g>
+</svg>

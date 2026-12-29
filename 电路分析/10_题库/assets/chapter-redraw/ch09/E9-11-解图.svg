@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="564" viewBox="0 0 1340 564" role="img" aria-labelledby="title desc">
+  <title id="title">习题 E9-11 解图　中心抽头式 ±15 V 双路稳压电源</title>
+  <desc id="desc">隔离变压器的 18–0–18 V 次级两端 a、b 接四只 1N4007 构成的整流桥。D1、D2 共阴极为桥正端，接 W7815 输入。D3、D4 共阳极为桥负端，接 W7915 输入。中心抽头 CT 直接接公共 0 V、两只 4700 μF / 35 V 电解电容的中点和两个稳压器的地端。两只电解电容均上正下负，负路电容的正端接 0 V。每路输出电流小于 500 mA。实心点表示电气连接，带留白的拱线为跨线不连接。只画次级，稳压器按功能端绘制。</desc>
+  <rect width="1340" height="564" fill="#fff"/>
+  <g stroke="#15212d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- 次级两半绕组串接，中心抽头单独引出 -->
+    <path d="M59 116V448 M67 116V448" stroke-width="3.3"/>
+    <path d="M341 210H278V116H93V139
+      c-22 0 -22 26 0 26 c-22 0 -22 26 0 26 c-22 0 -22 26 0 26 c-22 0 -22 26 0 26
+      V321
+      c-22 0 -22 26 0 26 c-22 0 -22 26 0 26 c-22 0 -22 26 0 26 c-22 0 -22 26 0 26
+      V448H278V354H317"/>
+    <!-- 桥中点 a 接 D1/D3，b 接 D2/D4。上下母线分别为桥正、负极。 -->
+    <path d="M341 210V152 M341 122V82H850 M341 210V404 M341 434V482H850
+             M491 82V122 M491 152V354 M491 354V404 M491 434V482"/>
+    <g fill="white" stroke-width="3">
+      <path d="M322 152L341 122L360 152Z M321 122H361"/>
+      <path d="M472 152L491 122L510 152Z M471 122H511"/>
+      <path d="M322 434L341 404L360 434Z M321 404H361"/>
+      <path d="M472 434L491 404L510 434Z M471 404H511"/>
+    </g>
+    <!-- 两个交流端与中心抽头为三个不同节点 -->
+    <path d="M330 354a11 11 0 0 1 22 0 M330 282a11 11 0 0 1 22 0 M480 282a11 11 0 0 1 22 0" stroke="white" stroke-width="9"/>
+    <path d="M317 354H330a11 11 0 0 1 22 0H491"/>
+    <path d="M93 282H330a11 11 0 0 1 22 0H480a11 11 0 0 1 22 0H1189"/>
+    <!-- 两只滤波电解电容，上平板为正极 -->
+    <path d="M595 82V175 M595 193.5V282 M595 282V375 M595 393.5V482"/>
+    <path d="M571 175H619 M571 189Q595 198 619 189 M571 375H619 M571 389Q595 398 619 389" stroke-width="3.6"/>
+    <!-- 输入、输出旁路及稳压器公共端 -->
+    <path d="M784 82V176 M784 188V376 M784 388V482
+             M1092 82V176 M1092 188V376 M1092 388V482"/>
+    <path d="M763 176H805 M763 188H805 M763 376H805 M763 388H805
+             M1071 176H1113 M1071 188H1113 M1071 376H1113 M1071 388H1113" stroke-width="3.4"/>
+    <path d="M937 122V442 M1024 82H1189 M1024 482H1189"/>
+    <g fill="white">
+      <rect x="850" y="42" width="174" height="80"/>
+      <rect x="850" y="442" width="174" height="80"/>
+      <circle cx="1189" cy="82" r="6"/>
+      <circle cx="1189" cy="282" r="6"/>
+      <circle cx="1189" cy="482" r="6"/>
+    </g>
+    <path d="M1010 282V312 M992 312H1028 M999 319H1021 M1005 326H1015"/>
+    <g fill="#15212d" stroke="none">
+      <circle cx="93" cy="282" r="5"/>
+      <circle cx="341" cy="210" r="5"/><circle cx="491" cy="354" r="5"/>
+      <circle cx="491" cy="82" r="5"/><circle cx="491" cy="482" r="5"/>
+      <circle cx="595" cy="82" r="5"/><circle cx="595" cy="282" r="5"/><circle cx="595" cy="482" r="5"/>
+      <circle cx="784" cy="82" r="5"/><circle cx="784" cy="282" r="5"/><circle cx="784" cy="482" r="5"/>
+      <circle cx="937" cy="282" r="5"/><circle cx="1010" cy="282" r="5"/>
+      <circle cx="1092" cy="82" r="5"/><circle cx="1092" cy="282" r="5"/><circle cx="1092" cy="482" r="5"/>
+    </g>
+  </g>
+  <g fill="#15212d" font-family="Times New Roman, DejaVu Serif, serif" font-size="25" text-anchor="middle">
+    <text x="165" y="45" font-size="22" font-family="Microsoft YaHei, SimHei, sans-serif">隔离变压器次级</text>
+    <text x="165" y="80" font-size="27">18–0–18 V</text>
+    <text x="122" y="103" font-style="italic">a</text>
+    <text x="122" y="476" font-style="italic">b</text>
+    <text x="180" y="201">18 V ∼</text><text x="180" y="378">18 V ∼</text>
+    <text x="125" y="269" font-size="22">CT</text><text x="183" y="269">0 V</text>
+    <text x="415" y="47" font-size="26">4 × 1N4007</text>
+    <text x="387" y="144"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="18">1</tspan></text>
+    <text x="537" y="144"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="18">2</tspan></text>
+    <text x="387" y="426"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="18">3</tspan></text>
+    <text x="537" y="426"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="18">4</tspan></text>
+    <text x="313" y="202">∼</text><text x="464" y="340">∼</text>
+    <text x="521" y="72" font-size="30">+</text><text x="521" y="513" font-size="30">−</text>
+    <text x="573" y="163" font-size="28">+</text><text x="573" y="363" font-size="28">+</text>
+    <text x="665" y="146"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="19">+</tspan></text>
+    <text x="665" y="346"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="19">−</tspan></text>
+    <g font-size="23">
+      <text x="684" y="184">4700 μF</text><text x="684" y="212">35 V</text>
+      <text x="684" y="384">4700 μF</text><text x="684" y="412">35 V</text>
+    </g>
+    <text x="840" y="188"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="17">in+</tspan></text>
+    <text x="840" y="388"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="17">in−</tspan></text>
+    <text x="1156" y="188"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="17">out+</tspan></text>
+    <text x="1156" y="388"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="17">out−</tspan></text>
+    <g font-size="26" font-weight="bold">
+      <text x="937" y="90">W7815</text><text x="937" y="490">W7915</text>
+    </g>
+    <g font-size="18" font-family="Arial, sans-serif">
+      <text x="823" y="70">IN</text><text x="1057" y="70">OUT</text>
+      <text x="823" y="470">IN</text><text x="1057" y="470">OUT</text>
+      <text x="971" y="149">GND</text><text x="971" y="427">GND</text>
+    </g>
+    <g text-anchor="start">
+      <text x="1211" y="91" font-size="29">+15 V</text>
+      <text x="1211" y="291" font-size="29">0 V</text>
+      <text x="1211" y="491" font-size="29">−15 V</text>
+      <text x="1211" y="124" font-size="22">&lt; 500 mA</text>
+      <text x="1211" y="524" font-size="22">&lt; 500 mA</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="585" viewBox="0 0 1020 585" role="img" aria-labelledby="E6-13-title E6-13-desc">
+<title id="E6-13-title">E6-13 解图 · 射极输出器的中频微变等效电路</title>
+<desc id="E6-13-desc">信号源经 100 Ω 源电阻接基极 B，输入电压在源电阻之后对地测量。基极经 100 kΩ 偏置电阻接交流地，经 r_be 接发射极 E。集电极 C 交流接地，受控源 βi_b 从 C 指向 E。发射极对地并接 2 kΩ 和 4 kΩ，输出电压上正下负。</desc>
+<style>
+  text { fill:#142536; font: 27px 'Times New Roman','Liberation Serif',serif; text-anchor:middle }
+  .zh { font: 22px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .head { font: bold 25px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .small { font: 19px 'Microsoft YaHei','Noto Sans SC',sans-serif; fill:#435668 }
+  .v { font-style:italic }
+  .val { font-size:22px; fill:#425569 }
+  tspan { font-style:normal; font-size:19px }
+  .normal { font-style:normal; font-size:27px }
+  .axis { stroke:#243645; stroke-width:2.1; fill:none }
+  .tip { fill:#243645 }
+  .guide { stroke:#8997a3; stroke-dasharray:7 6; stroke-width:1.7; fill:none }
+  .trace { stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .blue { stroke:#164b88 }
+  .teal { stroke:#007366 }
+  .wire { stroke:#142536; stroke-width:2.6; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .node { fill:#142536 }
+  .port { stroke:#142536; stroke-width:2.5; fill:white }
+</style>
+<rect width="1020" height="585" fill="white"/>
+<text class="head" x="510" y="40">E6-13　射极输出器的中频微变等效电路</text>
+<g class="wire">
+<path d="M100 135H320 M100 135V186 M100 268V326 M100 394V470H947"/>
+<rect x="87" y="186" width="26" height="82"/>
+<circle cx="100" cy="360" r="34"/>
+<path d="M91 345H109 M100 336V354 M91 375H109"/>
+<path d="M320 135V262 M320 344V470"/>
+<rect x="307" y="262" width="26" height="82"/>
+</g>
+<circle class="node" cx="320" cy="135" r="5"/>
+<circle class="node" cx="320" cy="470" r="5"/>
+<text class="v" x="46" y="218">R<tspan dy="6">S</tspan></text>
+<text class="v" x="42" y="366">u<tspan dy="6">s</tspan></text>
+<text x="199" y="178">+</text>
+<text class="v" x="199" y="310">u<tspan dy="6">i</tspan></text>
+<text x="199" y="456">−</text>
+<text x="320" y="116">B</text>
+<path class="axis" d="M368 114H443"/>
+<path class="tip" d="M451 114L434 108V120Z"/>
+<text class="v" x="405" y="96">i<tspan dy="6">b</tspan></text>
+<text class="val" x="46" y="251">100 Ω</text>
+<text class="v" x="264" y="295">R<tspan dy="6">B</tspan></text>
+<text class="val" x="261" y="327">100 kΩ</text>
+<g class="wire">
+<path d="M320 135H486V170 M486 252V293H947 M630 293V320 M630 402V470 M804 293V320 M804 402V470"/>
+<rect x="473" y="170" width="26" height="82"/>
+<rect x="617" y="320" width="26" height="82"/>
+<rect x="791" y="320" width="26" height="82"/>
+<path d="M630 100V155L666 211L630 267L594 211L630 155 M630 267V293 M630 185V231"/>
+<path d="M609 100H651 M616 92H644 M623 84H637"/>
+<path d="M630 470V496 M609 496H651 M616 504H644 M623 512H637"/>
+</g>
+<path class="tip" d="M630 239L622 219H638Z"/>
+<text class="v" x="440" y="218">r<tspan dy="6">be</tspan></text>
+<text x="660" y="139">C</text>
+<text class="small" x="731" y="104">交流地</text>
+<text class="v" x="708" y="218">βi<tspan dy="6">b</tspan></text>
+<text x="594" y="281">E</text>
+<text class="v" x="565" y="354">R<tspan dy="6">E</tspan></text>
+<text class="val" x="565" y="388">2 kΩ</text>
+<text class="v" x="740" y="354">R<tspan dy="6">L</tspan></text>
+<text class="val" x="740" y="388">4 kΩ</text>
+<g class="node"><circle cx="630" cy="293" r="5"/><circle cx="804" cy="293" r="5"/><circle cx="630" cy="470" r="5"/><circle cx="804" cy="470" r="5"/></g>
+<g class="port"><circle cx="947" cy="293" r="6"/><circle cx="947" cy="470" r="6"/></g>
+<text x="947" y="330">+</text><text class="v" x="947" y="386">u<tspan dy="6">o</tspan></text><text x="947" y="453">−</text>
+<text class="small" x="510" y="558">中频近似下，两个耦合电容均视为短路，直流电源置零。图中保留负载。</text>
+</svg>

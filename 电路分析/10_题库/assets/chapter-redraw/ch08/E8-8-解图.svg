@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img" aria-labelledby="e88-title e88-desc">
+  <title id="e88-title">E8-8 解图　限幅方波与反相积分三角波</title>
+  <desc id="e88-desc">上图为 R₃ 后的限幅电压 u_o1，取值为正负 6 V。下图为积分输出 u_o，峰值为正负 10 V。取 t=0 为方波上跳沿，此时三角波位于正峰。方波为正的 1.65 ms 内三角波线性降至负峰，随后在负半周回升。周期 T=3.30 ms，竖虚线标出各次翻转。</desc>
+  <style>
+    text { font-family:"Times New Roman", Cambria, serif; font-size:31px; fill:#172532 }
+    .math { font-style:italic }
+    .sub { font-size:22px; font-style:normal }
+    .sq { fill:#174d92 }
+    .tri { fill:#a43f13 }
+    .name { font-size:38px; font-style:italic }
+    .name tspan { font-size:26px; font-style:normal }
+    .level { text-anchor:end }
+    .time { text-anchor:middle }
+    .axis { fill:none; stroke:#23333f; stroke-width:2.2 }
+    .level-guide { fill:none; stroke:#a0abb3; stroke-width:1.5; stroke-dasharray:8 8 }
+    .sync { fill:none; stroke:#778796; stroke-width:1.8; stroke-dasharray:8 7 }
+    .brace { fill:none; stroke:#374856; stroke-width:2 }
+    .trace { fill:none; stroke-width:5; stroke-linejoin:round; stroke-linecap:round }
+  </style>
+  <rect width="1120" height="650" fill="#fff"/>
+  <!-- Vertical guides mark transitions shared by both traces. -->
+  <path class="level-guide" d="M190 102H998 M190 234H998 M190 353H998 M190 573H998"/>
+  <path class="sync" d="M380 102V599 M570 102V599 M760 102V599 M950 102V599"/>
+  <g class="axis">
+    <path d="M190 266V77 M181 168H1035 M190 599V310 M181 463H1035"/>
+    <path d="M182 102H190 M182 234H190 M182 353H190 M182 573H190"/>
+  </g>
+  <path fill="#23333f" d="M190 60L183 81H197Z M190 294L183 315H197Z M1051 168L1030 161V175Z M1051 463L1030 456V470Z"/>
+  <!-- The square wave steps down at each minimum and up at each maximum. -->
+  <path id="square" class="trace" stroke="#174d92" d="M190 102H380V234H570V102H760V234H950V102H997.5"/>
+  <path id="triangle" class="trace" stroke="#a43f13" d="M190 353L380 573L570 353L760 573L950 353L997.5 408"/>
+  <g fill="#a43f13">
+    <circle cx="190" cy="353" r="6"/><circle cx="380" cy="573" r="6"/>
+    <circle cx="570" cy="353" r="6"/><circle cx="760" cy="573" r="6"/><circle cx="950" cy="353" r="6"/>
+  </g>
+  <g class="level">
+    <text x="162" y="178">0</text><text x="162" y="473">0</text>
+  </g>
+  <g class="brace">
+    <path d="M190 24V48 M570 24V81 M205 36H282 M478 36H555"/>
+  </g>
+  <path fill="#374856" d="M191 36L209 30V42Z M569 36L551 30V42Z"/>
+  <text x="380" y="46" class="time"><tspan class="math">T</tspan> = 3.30 ms</text>
+  <g class="level">
+    <text class="name sq" x="158" y="51">u<tspan dy="8">o1</tspan></text>
+    <text class="sq" x="90" y="51"><tspan class="math">R</tspan><tspan class="sub" dy="7">3</tspan><tspan dy="-7" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="24"> 后</tspan></text>
+    <text x="162" y="112">+6 V</text><text x="162" y="244">−6 V</text>
+    <text class="name tri" x="158" y="307">u<tspan dy="8">o</tspan></text>
+    <text x="162" y="363">+10 V</text><text x="162" y="583">−10 V</text>
+  </g>
+  <text x="1060" y="153" class="time"><tspan class="math">t</tspan> / ms</text>
+  <text x="1060" y="448" class="time"><tspan class="math">t</tspan> / ms</text>
+  <g class="time">
+    <text x="190" y="632">0</text><text x="380" y="632">1.65</text>
+    <text x="570" y="632">3.30</text><text x="760" y="632">4.95</text><text x="950" y="632">6.60</text>
+  </g>
+</svg>

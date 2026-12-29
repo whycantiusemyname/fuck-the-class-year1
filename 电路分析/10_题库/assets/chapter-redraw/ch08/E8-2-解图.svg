@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="731" viewBox="0 0 740 731" role="img" aria-labelledby="title2 desc2">
+  <title id="title2">E8-2 解图　次级接地端 2 与初级集电极侧同名</title>
+  <desc id="desc2">题给黑点在初级 L 的集电极侧，电容 C 并联在初级。反馈绕组的端 1 经 C₁ 回到基极，端 2 接地，补标蓝色同名点。独立负载绕组与 R_L 构成闭合回路。取基极瞬时正，则集电极瞬时负，反馈端 1 对地为正。</desc>
+  <style>
+    .circuit { fill:none; stroke:#14181d; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round }
+    .parts { fill:white; stroke:#14181d; stroke-width:3; stroke-linejoin:round }
+    .ink { fill:#14181d; stroke:none }
+    .answer { fill:none; stroke:#125bb4; stroke-width:3.6; stroke-linecap:round; stroke-linejoin:round }
+    text { fill:#14181d; font-family:"Times New Roman","Cambria",serif; font-size:31px; font-style:italic }
+    .sub { font-style:normal; font-size:21px }
+    .roman { font-style:normal }
+    .sign { fill:#a34213; font-style:normal; font-weight:bold; font-size:33px; text-anchor:middle }
+    .pol { fill:#125bb4; font-style:normal; font-weight:bold; font-size:39px; text-anchor:middle }
+    .caption { font-family:"Microsoft YaHei","Noto Sans CJK SC",SimSun,sans-serif; font-size:22px; font-style:normal }
+    .num { font-family:Arial,sans-serif; font-weight:bold; font-size:23px; font-style:normal }
+  </style>
+  <rect width="740" height="731" fill="white"/>
+  <!-- Collector supply, base divider, emitter bypass -->
+  <g class="circuit">
+    <path d="M405 85V183 M405 139H205V210 M205 274V488 M205 552V601H448V525"/>
+    <path d="M43 394H116 M130 394H304 M116 369V419 M130 369V419"/>
+    <path d="M405 327V350H352L304 379 M304 356V432 M304 409L352 438V488 M352 552V629"/>
+    <path d="M352 461H448V511 M424 511H472 M424 525H472 M327 629H377"/>
+  </g>
+  <g class="parts">
+    <circle cx="405" cy="85" r="7"/>
+    <rect x="194" y="210" width="22" height="64"/>
+    <rect x="194" y="488" width="22" height="64"/>
+    <rect x="341" y="488" width="22" height="64"/>
+  </g>
+  <g class="ink">
+    <path d="M352 438L328 432L336 419Z"/>
+    <circle cx="405" cy="139" r="5"/><circle cx="205" cy="394" r="5.5"/>
+    <circle cx="352" cy="461" r="5"/><circle cx="352" cy="601" r="5.5"/>
+  </g>
+  <!-- The tank is on the primary side. The other two windings are independent. -->
+  <g class="circuit">
+    <path d="M351 248V183H459V199 M351 262V327H459V311 M327 248H375 M327 262H375"/>
+    <path d="M459 199a14 14 0 0 1 0 28a14 14 0 0 1 0 28a14 14 0 0 1 0 28a14 14 0 0 1 0 28"/>
+    <path d="M43 394V34H653V123H545V133a14 14 0 0 0 0 28a14 14 0 0 0 0 28a14 14 0 0 0 0 28a14 14 0 0 0 0 28V255H625V286 M600 286H650"/>
+    <path d="M648 350V313H545V326a14 14 0 0 0 0 28a14 14 0 0 0 0 28a14 14 0 0 0 0 28a14 14 0 0 0 0 28V451H648V414"/>
+  </g>
+  <rect class="parts" x="637" y="350" width="22" height="64"/>
+  <g class="ink">
+    <circle cx="405" cy="183" r="5"/><circle cx="405" cy="327" r="5"/>
+    <circle id="primary-dot" cx="439" cy="300" r="7"/>
+  </g>
+  <circle id="secondary-dot" cx="597" cy="231" r="8.5" fill="#125bb4"/>
+  <text x="426" y="95"><tspan class="roman">+</tspan>U<tspan class="sub" dy="7">CC</tspan></text>
+  <text x="173" y="250" text-anchor="end">R<tspan class="sub" dy="7">B1</tspan></text>
+  <text x="173" y="528" text-anchor="end">R<tspan class="sub" dy="7">B2</tspan></text>
+  <text x="123" y="348" text-anchor="middle">C<tspan class="sub" dy="7">1</tspan></text>
+  <text x="350" y="402">T</text>
+  <text x="317" y="528" text-anchor="end">R<tspan class="sub" dy="7">E</tspan></text>
+  <text x="487" y="528">C<tspan class="sub" dy="7">E</tspan></text>
+  <text x="419" y="262">L</text>
+  <text x="293" y="265">C</text>
+  <text class="roman" x="560" y="165">1</text>
+  <text class="roman" x="560" y="241">2</text>
+  <text x="675" y="391">R<tspan class="sub" dy="7">L</tspan></text>
+  <text class="sign" x="158" y="384">+</text>
+  <text class="sign" x="276" y="384">+</text>
+  <text class="sign" x="320" y="336">−</text>
+  <text class="sign" x="566" y="110">+</text>
+  <g transform="translate(0 664)">
+    <path d="M32 0H708" fill="none" stroke="#ccd3db" stroke-width="1.5"/>
+    <text class="num" x="34" y="41">E8-2</text>
+    <circle cx="150" cy="33" r="7" fill="#14181d"/>
+    <text class="caption" x="169" y="41">题给同名端</text>
+    <circle cx="338" cy="33" r="8" fill="#125bb4"/>
+    <text class="caption" x="358" y="41">补标同名端</text>
+    <text class="sign" x="535" y="42">+ −</text>
+    <text class="caption" x="578" y="41">瞬时极性</text>
+  </g>
+</svg>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1180" viewBox="0 0 1120 1180" role="img" aria-labelledby="title desc">
+<title id="title">E6-27　复合管的书中连接与常规连接对照</title>
+<desc id="desc">左列按图 6-59、6-60 照录，细箭头为书中电流参考方向，不能据此认定两管能同时正向放大。右列给出常规接法。各图 B 均接前管 B1。第一行前后均为 PNP，E1 接 B2。书图的 C1 接 E2，常规达林顿的 C1 接 C2。第二行前 NPN 后 PNP，C1 接 B2。书图 E1 接 E2，常规互补接法 E1 接 C2。左列两图的前管均无法在后管正向放大时同时正向放大。右列两图在合适偏置下分别等效 PNP、NPN。实点为连接点，空心圆为端子。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt,.current { font-style:italic; }
+.volt,.pol,.current { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.h,.num,.note,.ok,.warn,.legend,.minor { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num,.ok { fill:#076268; }
+.note,.ok,.warn { font-size:20px; }
+.warn { fill:#9d4516; }
+.legend,.minor { fill:#465d70; font-size:18px; }
+.current { font-size:22px; }
+.port { font-size:25px; font-weight:bold; }
+</style>
+<rect width="1120" height="1180" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="1088" y="39" text-anchor="end" class="legend">细箭头表示电流参考方向，管符号上的箭头标出发射极。</text>
+<text x="32" y="40" text-anchor="start" class="h">（1）前管 PNP，后管 PNP</text>
+<text x="32" y="83" text-anchor="start" class="warn">书中连接 · 图 6-59</text>
+<text x="590" y="83" text-anchor="start" class="ok">常规连接 · 共集电极的 PNP 达林顿管</text>
+<path d="M560 62V536" stroke="#d1dce2" stroke-width="1.8"/>
+<g transform="translate(23 97)">
+<path d="M52 154H157M193 122V92H387M387 42V186M193 186V218H351M387 250V316" />
+<g transform="translate(193 154)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 12.45L-20 27.5L-13.5 16.5Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(387 218)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 -12.45L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<circle cx="52" cy="154" r="5.4" fill="white"/><circle cx="387" cy="42" r="5.4" fill="white"/><circle cx="387" cy="316" r="5.4" fill="white"/>
+<circle cx="387" cy="92" r="4.6" fill="#152b40" stroke="none"/>
+<text x="35" y="162" text-anchor="end" class="port">B</text>
+<text x="387" y="26" text-anchor="middle" class="port">E</text>
+<text x="387" y="348" text-anchor="middle" class="port">C</text>
+<text x="216" y="162" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="407" y="226" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<g transform="translate(103 138) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 78) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 233) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 59) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 138) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 286) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<text x="103" y="119" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="60" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">C1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="261" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">E1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="65" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="145" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="293" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">C2</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+<g transform="translate(583 97)">
+<path d="M52 218H157M193 186V154H351M193 250V278H387M387 42V122M387 186V316" />
+<g transform="translate(193 218)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 -12.45L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(387 154)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 -12.45L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<circle cx="52" cy="218" r="5.4" fill="white"/><circle cx="387" cy="42" r="5.4" fill="white"/><circle cx="387" cy="316" r="5.4" fill="white"/>
+<circle cx="387" cy="278" r="4.6" fill="#152b40" stroke="none"/>
+<text x="35" y="226" text-anchor="end" class="port">B</text>
+<text x="387" y="26" text-anchor="middle" class="port">E</text>
+<text x="387" y="348" text-anchor="middle" class="port">C</text>
+<text x="216" y="226" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="407" y="162" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<g transform="translate(103 202) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 138) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 293) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 84) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 218) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 302) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<text x="103" y="183" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="120" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">E1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="323" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">C1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="91" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">E2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="225" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="309" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+<text x="280" y="480" text-anchor="middle" class="eq">B = B<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 E = E<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan> = C<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 C = C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="840" y="480" text-anchor="middle" class="eq">B = B<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 E = E<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan>　　 C = C<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan> = C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="516" text-anchor="middle" class="note">后管正向放大时，前管 C 极电位高于 E 极</text>
+<text x="280" y="548" text-anchor="middle" class="warn">两管无法同时正向放大</text>
+<text x="840" y="516" text-anchor="middle" class="note">前管发射极接后管基极，两个集电极相连</text>
+<text x="840" y="548" text-anchor="middle" class="ok">适当偏置下可同时正向放大，等效为 PNP 管</text>
+<path d="M32 576H1088" stroke="#bfcfd8" stroke-width="1.8"/>
+<g transform="translate(0 586)">
+<text x="32" y="40" text-anchor="start" class="h">（2）前管 NPN，后管 PNP</text>
+<text x="32" y="83" text-anchor="start" class="warn">书中连接 · 图 6-60</text>
+<text x="590" y="83" text-anchor="start" class="ok">常规连接 · 前 NPN 后 PNP 的互补复合管</text>
+<path d="M560 62V536" stroke="#d1dce2" stroke-width="1.8"/>
+<g transform="translate(23 97)">
+<path d="M52 154H157M193 122V92H387M387 42V186M193 186V218H351M387 250V316" />
+<g transform="translate(193 154)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-1 -31.4L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(387 218)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 -12.45L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<circle cx="52" cy="154" r="5.4" fill="white"/><circle cx="387" cy="42" r="5.4" fill="white"/><circle cx="387" cy="316" r="5.4" fill="white"/>
+<circle cx="387" cy="92" r="4.6" fill="#152b40" stroke="none"/>
+<text x="35" y="162" text-anchor="end" class="port">B</text>
+<text x="387" y="26" text-anchor="middle" class="port">C</text>
+<text x="387" y="348" text-anchor="middle" class="port">E</text>
+<text x="216" y="162" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="407" y="226" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<g transform="translate(103 138) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 78) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 233) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 59) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 138) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 286) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<text x="103" y="119" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="60" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">E1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="261" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">C1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="65" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="145" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="293" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">C2</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+<g transform="translate(583 97)">
+<path d="M52 218H157M193 186V154H351M193 250V278H387M387 42V122M387 186V316" />
+<g transform="translate(193 218)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-1 31.4L-20 27.5L-13.5 16.5Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(387 154)"><path d="M-36 -23V23" stroke-width="3.7"/><path d="M0 -32L-36 -10M-36 10L0 32"/><path d="M-32 -12.45L-20 -27.5L-13.5 -16.5Z" fill="#152b40" stroke="none"/></g>
+<circle cx="52" cy="218" r="5.4" fill="white"/><circle cx="387" cy="42" r="5.4" fill="white"/><circle cx="387" cy="316" r="5.4" fill="white"/>
+<circle cx="387" cy="278" r="4.6" fill="#152b40" stroke="none"/>
+<text x="35" y="226" text-anchor="end" class="port">B</text>
+<text x="387" y="26" text-anchor="middle" class="port">C</text>
+<text x="387" y="348" text-anchor="middle" class="port">E</text>
+<text x="216" y="226" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="407" y="162" text-anchor="start" class="sym">T<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<g transform="translate(103 202) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 138) rotate(180)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(280 293) rotate(0)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 84) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 218) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(411 302) rotate(90)" stroke="#075861" stroke-width="1.9"><path d="M-24 0H18"/><path d="M24 0L9 -4.7V4.7Z" fill="#075861" stroke="none"/></g>
+<text x="103" y="183" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">B1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="120" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">B2</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">C1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="323" text-anchor="middle" class="current">i<tspan dy="5" font-size="16" font-style="normal">E1</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="91" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan>=i<tspan dy="5" font-size="16" font-style="normal">E2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="225" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">C2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="425" y="309" text-anchor="start" class="current">i<tspan dy="5" font-size="16" font-style="normal">E</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+<text x="280" y="480" text-anchor="middle" class="eq">B = B<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 C = E<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan> = E<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 E = C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="840" y="480" text-anchor="middle" class="eq">B = B<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan>　　 C = E<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan>　　 E = E<tspan dy="5" font-size="16" font-style="normal">1</tspan><tspan dy="-5">&#8203;</tspan> = C<tspan dy="5" font-size="16" font-style="normal">2</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="280" y="516" text-anchor="middle" class="note">后管正向放大时，前管 E 极电位高于 C 极</text>
+<text x="280" y="548" text-anchor="middle" class="warn">两管无法同时正向放大</text>
+<text x="840" y="516" text-anchor="middle" class="note">前管集电极接后管基极，前管发射极接后管集电极</text>
+<text x="840" y="548" text-anchor="middle" class="ok">适当偏置下可同时正向放大，等效为 NPN 管</text>
+</g>
+</g>
+</svg>

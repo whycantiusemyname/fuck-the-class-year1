@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="828" viewBox="0 0 1048 828" role="img" aria-labelledby="e7-19-title e7-19-desc">
+<title id="e7-19-title">E7-19 解图 · 输入电压与两级比较器的输出波形</title>
+<desc id="e7-19-desc">三行共用时间方向，分别为 u_i、u_O1、u_O2，电压单位为 V，时间单位为 s。输入正弦峰值为 3 V，从零向正，依次为正、负、正三个半周后回到零。输入由正转负时，第一级从 −6 V 翻至 +6 V，第二级从 +10 V 翻至 −10 V。输入由负转正时，两级反向翻转。图示区间止于最后一次回零，未设周期数值。</desc>
+<style>
+  text { fill:#142536; font: 27px 'Times New Roman','Liberation Serif',serif; text-anchor:middle }
+  .zh { font: 22px 'Microsoft YaHei','Noto Sans SC',sans-serif }
+  .small { font: 19px 'Microsoft YaHei','Noto Sans SC',sans-serif; fill:#435668 }
+  .v { font-style:italic }
+  tspan { font-style:normal; font-size:19px }
+  .normal { font-style:normal; font-size:27px }
+  .axis { stroke:#243645; stroke-width:2.1; fill:none }
+  .tip { fill:#243645 }
+  .guide { stroke:#8997a3; stroke-dasharray:7 6; stroke-width:1.7; fill:none }
+  .trace { stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .blue { stroke:#164b88 }
+  .teal { stroke:#007366 }
+  .wire { stroke:#142536; stroke-width:2.6; stroke-linejoin:round; stroke-linecap:round; fill:none }
+  .node { fill:#142536 }
+  .port { stroke:#142536; stroke-width:2.5; fill:white }
+</style>
+<rect width="1048" height="828" fill="white"/>
+<g class="axis">
+  <path d="M137 166H990 M150 267V58 M137 410H990 M150 510V302 M137 654H990 M150 758V546"/>
+</g>
+<g class="tip">
+  <path d="M1005 166L986 160V172Z M1005 410L986 404V416Z M1005 654L986 648V660Z"/>
+  <path d="M150 43L144 62H156Z M150 287L144 306H156Z M150 531L144 550H156Z"/>
+</g>
+<g class="guide">
+  <path d="M402 66V750 M654 66V750 M906 166V750"/>
+  <path d="M150 92H906 M150 240H906 M150 336H402 M150 484H654 M150 580H654 M150 728H402"/>
+</g>
+<g class="zh">
+  <text x="402" y="44">正转负</text><text x="654" y="44">负转正</text>
+</g>
+<g class="v">
+  <text x="83" y="53">u<tspan dy="6">i</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="75" y="297">u<tspan dy="6">O1</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="75" y="541">u<tspan dy="6">O2</tspan><tspan class="normal" dy="-6"> / V</tspan></text>
+  <text x="978" y="202">t<tspan class="normal"> / s</tspan></text>
+  <text x="978" y="446">t<tspan class="normal"> / s</tspan></text>
+  <text x="978" y="690">t<tspan class="normal"> / s</tspan></text>
+</g>
+<g>
+  <text x="110" y="101">+3</text><text x="119" y="175">0</text><text x="110" y="249">−3</text>
+  <text x="110" y="345">+6</text><text x="119" y="419">0</text><text x="110" y="493">−6</text>
+  <text x="104" y="589">+10</text><text x="119" y="663">0</text><text x="104" y="737">−10</text>
+</g>
+<path class="trace blue" d="M150 166
+ C171 146.627 192 127.373 213 113.674
+ C234 99.975 255 92 276 92
+ C297 92 318 99.975 339 113.674
+ C360 127.373 381 146.627 402 166
+ C423 185.373 444 204.627 465 218.326
+ C486 232.025 507 240 528 240
+ C549 240 570 232.025 591 218.326
+ C612 204.627 633 185.373 654 166
+ C675 146.627 696 127.373 717 113.674
+ C738 99.975 759 92 780 92
+ C801 92 822 99.975 843 113.674
+ C864 127.373 885 146.627 906 166"/>
+<path class="trace teal" d="M150 484H402V336H654V484H906"/>
+<path fill="#007366" d="M402 359L393 381H411Z M654 461L645 439H663Z"/>
+<path class="trace" stroke="#924326" d="M150 580H402V728H654V580H906"/>
+<path fill="#924326" d="M402 705L393 683H411Z M654 603L645 625H663Z"/>
+<text class="small" x="524" y="797">箭头表示输出翻转方向。三行时间轴对齐，输入周期未给定。</text>
+</svg>

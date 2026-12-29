@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="748" viewBox="0 0 820 748" role="img" aria-labelledby="title desc">
+<title id="title">E6-7　共射放大电路的中频微变等效图</title>
+<desc id="desc">按图 6-46 拆分两种负载状态。直流电源交流接地，C1、C2 在中频视为短路。RB 与 rbe 均跨接基极 B 和交流地，发射极 E 接地。受控电流源 βİb 从集电极 C 指向 E。上图 RL 开路，只保留 RC；下图 RL 为 6 kΩ，与 RC 并联。忽略晶体管的输出电阻。</desc>
+<style>
+text { stroke:none; fill:#152b40; font-family:'Times New Roman','Liberation Serif',serif; font-size:26px; }
+.sym,.volt { font-style:italic; }
+.volt,.pol,.key { fill:#075861; }
+.pol { font-size:23px; font-weight:bold; }
+.mark { font-size:29px; fill:#a13c14; font-weight:bold; }
+.val { font-size:21px; }
+.h,.num,.note,.key,.warn { font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif; }
+.h,.num { font-size:24px; font-weight:bold; }
+.num { fill:#076268; }
+.note,.key,.warn { font-size:19px; }
+.note { fill:#405568; }
+.warn { fill:#a13c14; }
+</style>
+<rect width="820" height="748" fill="white"/>
+<g fill="none" stroke="#152b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<text x="34" y="39" text-anchor="start" class="num">E6-7</text>
+<text x="122" y="39" text-anchor="start" class="h">中频微变等效电路</text>
+<text x="786" y="39" text-anchor="end" class="note">电源交流接地，耦合电容视为短路</text>
+<path d="M34 59H786M34 400H786" stroke="#cfdae2" stroke-width="1.5"/>
+<g transform="translate(0 72)">
+<text x="34" y="30" text-anchor="start" class="num">(1)</text>
+<text x="87" y="30" text-anchor="start" class="h">负载开路</text>
+<text x="786" y="30" text-anchor="end" class="volt">R<tspan dy="5" font-size="17" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan> → ∞</text>
+<path d="M59 96H287V170M287 222V296M167 96V170M167 222V296M59 296H753M402 158V96H753M402 234V296M551 96V170M551 222V296" />
+<rect x="158" y="170" width="18" height="52" fill="white"/>
+<rect x="278" y="170" width="18" height="52" fill="white"/>
+<rect x="542" y="170" width="18" height="52" fill="white"/>
+<g transform="translate(402 196)"><path d="M0 -38L24 0L0 38L-24 0Z" fill="#fff"/><path d="M0 -21V11"/><path d="M0 24L-6 5H6Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(230 82) rotate(0)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(477 82) rotate(180)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<path d="M287 296v19m-17 0h34" />
+<circle cx="167" cy="96" r="4.4" fill="#152b40" stroke="none"/><circle cx="167" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="287" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="402" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="551" cy="96" r="4.4" fill="#152b40" stroke="none"/><circle cx="551" cy="296" r="4.4" fill="#152b40" stroke="none"/>
+<circle cx="59" cy="96" r="5.5" fill="white"/><circle cx="59" cy="296" r="5.5" fill="white"/><circle cx="753" cy="96" r="5.5" fill="white"/><circle cx="753" cy="296" r="5.5" fill="white"/>
+<text x="59" y="129" text-anchor="middle" class="pol">+</text>
+<text x="59" y="203" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="59" y="282" text-anchor="middle" class="pol">−</text>
+<text x="167" y="81" text-anchor="middle" class="node">B</text>
+<text x="230" y="64" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="145" y="203" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="265" y="203" text-anchor="end" class="sym">r<tspan dy="5" font-size="17" font-style="normal">be</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="304" y="283" text-anchor="start" class="node">E</text>
+<text x="437" y="203" text-anchor="start" class="volt">βİ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="477" y="64" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">c</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="551" y="81" text-anchor="middle" class="node">C</text>
+<text x="529" y="203" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="753" y="129" text-anchor="middle" class="pol">+</text>
+<text x="753" y="203" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="753" y="282" text-anchor="middle" class="pol">−</text>
+
+</g>
+<g transform="translate(0 411)">
+<text x="34" y="30" text-anchor="start" class="num">(2)</text>
+<text x="87" y="30" text-anchor="start" class="h">接入负载</text>
+<text x="786" y="30" text-anchor="end" class="volt">R<tspan dy="5" font-size="17" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan> = 6 <tspan font-style="normal">kΩ</tspan></text>
+<path d="M59 96H287V170M287 222V296M167 96V170M167 222V296M59 296H753M402 158V96H753M402 234V296M551 96V170M551 222V296" />
+<rect x="158" y="170" width="18" height="52" fill="white"/>
+<rect x="278" y="170" width="18" height="52" fill="white"/>
+<rect x="542" y="170" width="18" height="52" fill="white"/>
+<g transform="translate(402 196)"><path d="M0 -38L24 0L0 38L-24 0Z" fill="#fff"/><path d="M0 -21V11"/><path d="M0 24L-6 5H6Z" fill="#152b40" stroke="none"/></g>
+<g transform="translate(230 82) rotate(0)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<g transform="translate(477 82) rotate(180)" stroke="#075861" stroke-width="2.3"><path d="M-25 0H16"/><path d="M26 0L9 -5.5V5.5Z" fill="#075861" stroke="none"/></g>
+<path d="M287 296v19m-17 0h34" />
+<circle cx="167" cy="96" r="4.4" fill="#152b40" stroke="none"/><circle cx="167" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="287" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="402" cy="296" r="4.4" fill="#152b40" stroke="none"/><circle cx="551" cy="96" r="4.4" fill="#152b40" stroke="none"/><circle cx="551" cy="296" r="4.4" fill="#152b40" stroke="none"/>
+<circle cx="59" cy="96" r="5.5" fill="white"/><circle cx="59" cy="296" r="5.5" fill="white"/><circle cx="753" cy="96" r="5.5" fill="white"/><circle cx="753" cy="296" r="5.5" fill="white"/>
+<text x="59" y="129" text-anchor="middle" class="pol">+</text>
+<text x="59" y="203" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">i</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="59" y="282" text-anchor="middle" class="pol">−</text>
+<text x="167" y="81" text-anchor="middle" class="node">B</text>
+<text x="230" y="64" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="145" y="203" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">B</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="265" y="203" text-anchor="end" class="sym">r<tspan dy="5" font-size="17" font-style="normal">be</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="304" y="283" text-anchor="start" class="node">E</text>
+<text x="437" y="203" text-anchor="start" class="volt">βİ<tspan dy="5" font-size="17" font-style="normal">b</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="477" y="64" text-anchor="middle" class="volt">İ<tspan dy="5" font-size="17" font-style="normal">c</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="551" y="81" text-anchor="middle" class="node">C</text>
+<text x="529" y="203" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">C</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="753" y="129" text-anchor="middle" class="pol">+</text>
+<text x="753" y="203" text-anchor="middle" class="volt">U̇<tspan dy="5" font-size="17" font-style="normal">o</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="753" y="282" text-anchor="middle" class="pol">−</text>
+<path d="M668 96V170M668 222V296" /><rect x="659" y="170" width="18" height="52" fill="white"/><circle cx="668" cy="96" r="4.4" fill="#152b40" stroke="none"/><circle cx="668" cy="296" r="4.4" fill="#152b40" stroke="none"/><text x="646" y="203" text-anchor="end" class="sym">R<tspan dy="5" font-size="17" font-style="normal">L</tspan><tspan dy="-5">&#8203;</tspan></text>
+</g>
+</g>
+</svg>

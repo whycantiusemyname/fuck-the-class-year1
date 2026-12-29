@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="506" viewBox="0 0 880 506" role="img" aria-labelledby="title desc">
+  <title id="title">题图 E9-18　W7812 与运放组成的可调稳压电路</title>
+  <desc id="desc">输入 Ui 的正端接 W7812 的 IN，OUT 接输出 Uo 的正端。输入和输出负端共线。运放输出接 W7812 的公共端 COM。R3 从输出正端到运放反相输入端，R4 从反相输入端到 COM。R1、电位器 Rp、R2 自输出正端依次串联至负端，Rp 滑片接同相输入端。</desc>
+  <rect width="880" height="506" fill="#fff"/>
+  <g fill="none" stroke="#172d42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M68 70H214M412 70H812M68 449H812"/>
+    <path d="M313 111V288H363M313 170H408M498 170H563V141M563 89V70M563 170V233H501"/>
+    <path d="M688 70V148M688 214V256M688 332V365M688 429V449"/>
+    <rect x="214" y="29" width="198" height="82" rx="3" fill="#eff6fc"/>
+    <path d="M363 288L501 203V373Z" fill="#eff6fc"/>
+    <rect x="408" y="159" width="90" height="22" fill="#fff"/>
+    <rect x="552" y="89" width="22" height="52" fill="#fff"/>
+    <rect x="677" y="148" width="22" height="66" fill="#fff"/>
+    <rect x="677" y="256" width="22" height="76" fill="#f0f9f6"/>
+    <rect x="677" y="365" width="22" height="64" fill="#fff"/>
+    <path d="M501 343H608V294H667" stroke="#006f65"/>
+    <path d="M675 294L660 287V301Z" fill="#006f65" stroke="#006f65"/>
+    <g fill="#fff">
+      <circle cx="68" cy="70" r="6"/><circle cx="812" cy="70" r="6"/>
+      <circle cx="68" cy="449" r="6"/><circle cx="812" cy="449" r="6"/>
+    </g>
+  </g>
+  <g fill="#172d42">
+    <circle cx="313" cy="170" r="5"/><circle cx="563" cy="170" r="5"/>
+    <circle cx="563" cy="70" r="5"/><circle cx="688" cy="70" r="5"/><circle cx="688" cy="449" r="5"/>
+  </g>
+  <g font-family="Cambria,Georgia,serif" font-size="29" text-anchor="middle" fill="#172d42">
+    <text x="313" y="80" font-weight="bold">W7812</text>
+    <text x="471" y="245">−</text><text x="471" y="345">+</text><text x="439" y="299">∞</text>
+    <text x="68" y="114">+</text><text x="812" y="114">+</text>
+    <text x="68" y="428">−</text><text x="812" y="428">−</text>
+    <g font-style="italic">
+      <text x="68" y="267">U<tspan dy="6" font-size="20">i</tspan></text>
+      <text x="812" y="267">U<tspan dy="6" font-size="20">o</tspan></text>
+      <text x="519" y="121">R<tspan dy="6" font-size="20" font-style="normal">3</tspan></text>
+      <text x="453" y="141">R<tspan dy="6" font-size="20" font-style="normal">4</tspan></text>
+      <text x="738" y="189">R<tspan dy="6" font-size="20" font-style="normal">1</tspan></text>
+      <text x="738" y="302" fill="#006f65">R<tspan dy="6" font-size="21">p</tspan></text>
+      <text x="738" y="406">R<tspan dy="6" font-size="20" font-style="normal">2</tspan></text>
+    </g>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#405974" text-anchor="middle">
+    <text x="183" y="56">IN</text><text x="451" y="56">OUT</text><text x="273" y="142">COM</text>
+  </g>
+</svg>

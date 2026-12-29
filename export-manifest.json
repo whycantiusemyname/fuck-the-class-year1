@@ -12,7 +12,7 @@
   {
     "path": "README.md",
     "bytes": 2926,
-    "sha256": "7cbd2f114a548b4004ec9ac24c819c1d18de304910a398f65d5f40181e073e40"
+    "sha256": "9ba019db38aea4396b368afa4c3e0719daeb5b3c027e3b8a69ba6c6243ef9e29"
   },
   {
     "path": "tools/export_year1.py",
@@ -5035,6 +5035,11 @@
     "sha256": "4efba9d13846e4ba822e6671dd582e5551fb16af90f13a46e6d7f8b31974d5d3"
   },
   {
+    "path": "物理/10_题库/_assets/题图重绘/24-25期末-选1-题干示意.svg",
+    "bytes": 2207,
+    "sha256": "385cb487df19874777b0ab8d896a9791cb957f6f9feeb964a20c565be8ec713b"
+  },
+  {
     "path": "物理/10_题库/_标签库.md",
     "bytes": 15026,
     "sha256": "6ec2cec8e309452101382dfaf588913134674dee57c894cf830e9fbf36b8a5dd"
@@ -5266,8 +5271,8 @@
   },
   {
     "path": "物理/10_题库/历年真题/期末/2024-2025学年大学物理I期末题面整理.md",
-    "bytes": 13336,
-    "sha256": "ca6cef263e13900c11baae30e56c5e7477252c005e583e1e46ec5599ea479098"
+    "bytes": 13312,
+    "sha256": "a791133b571e0a6d3f0f2bfada944220a15568bdb1ef3d85c13d83c67828350d"
   },
   {
     "path": "物理/10_题库/历年真题/期末/未标年份_大学物理上期末考题一题面整理.md",
@@ -5341,8 +5346,8 @@
   },
   {
     "path": "物理/10_题库/学习指导/学习指导_第14章_光的衍射_题面整理.md",
-    "bytes": 22861,
-    "sha256": "358617e9d44f7d61bb08b6513a529dee207fbe30bafa5b4174f5b71f341e6c3d"
+    "bytes": 22752,
+    "sha256": "223893f6a8d95d6ea2b17adab86aba4006c72869fb4575384e702b171e9ade00"
   },
   {
     "path": "物理/10_题库/学习指导/学习指导_第15章_光的偏振_题面整理.md",
@@ -7717,7 +7722,7 @@
   {
     "path": "物理/40_派生视图/考频矩阵.md",
     "bytes": 51519,
-    "sha256": "3c6d3d9a1031ee90430bb5b811c45ca3d4ca0f3bff8bfe25c659f8bb3428cb94"
+    "sha256": "9223c0b6030d733b0c409ee77bebbd14432c39ac825381f5cc44e9911da9d1d5"
   },
   {
     "path": "物理/90_缓存/pdf-to-markdown/大学物理习题册（上）/certified.md",
@@ -11007,7 +11012,7 @@
   {
     "path": "物理/90_缓存/s2-frequency-analysis.json",
     "bytes": 702620,
-    "sha256": "655b378065437ee082d3dcf804094d64b4c6ea9655c008e757121dfe3cdc742f"
+    "sha256": "57cb3197dd4b299bed031efa604ae19240a2c62029c17575f07d12024572e48b"
   },
   {
     "path": "物理/90_缓存/扫描整理/2024-2025期末/2024-2025学年大学物理I期末_方向校正合并_补19.pdf",
@@ -11726,13 +11731,13 @@
   },
   {
     "path": "电路分析/10_题库/README.md",
-    "bytes": 1381,
-    "sha256": "6ad1b0f1b3a070034154964d4434dd004bc1572c6012e3c41f141e1149bc0984"
+    "bytes": 1702,
+    "sha256": "1aff63db24dc0192b902da4188aa7e192eda3d854fb00382f28983742342fb28"
   },
   {
     "path": "电路分析/10_题库/_标签库.md",
-    "bytes": 7105,
-    "sha256": "a5076f15ddc2bd8bef539c339caaf1b0211ca74d3e87928316a97e50cf29f531"
+    "bytes": 7017,
+    "sha256": "3738e6f57406e84cbce369916b959f91391ab1e12daf12d995d42a56676cb0ba"
   },
   {
     "path": "电路分析/10_题库/assets/ch5/E5-1.png",
@@ -12275,6 +12280,61 @@
     "sha256": "162810a0b4db880101d99d046b14101b5b2beb3e666056a3c3baf5e7bca20708"
   },
   {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-10-解图.svg",
+    "bytes": 7239,
+    "sha256": "56375f67bd1eb7712bdd75c8ab670fc8f4f19d9ba5260034a7eafdab0814d5fe"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-13-解图.svg",
+    "bytes": 4139,
+    "sha256": "044e11ae793976e0176e83c864592fd271055e18def398ce7d0fa86e5f8c0ee3"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-17-解图.svg",
+    "bytes": 5590,
+    "sha256": "cdd03594f6d7c4d55db1b5838a2be9b9b1a707ac5e87d3d4492b41daf0188df9"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-19-解图.svg",
+    "bytes": 4180,
+    "sha256": "79498a4d88d42aecc5e50a13995034e28f9c552f2f7b3f9d8418f202f74a26d7"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-24-解图.svg",
+    "bytes": 10019,
+    "sha256": "312ff3b0c2fc4fffeec9d63b82ca7ba4ef3437a383963c044fe815ea892d3edc"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-27-解图.svg",
+    "bytes": 18784,
+    "sha256": "2fb90c563a3441f7785923dbffc5c658f5caabab02aa3fbf26ebe39dbabaef18"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-29-解图.svg",
+    "bytes": 4075,
+    "sha256": "d290cc81dbe6be483ab3c064fa7f6288cc7bae338c5a9fdd9db6a679ad625835"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-4-解图.svg",
+    "bytes": 4493,
+    "sha256": "36fc80704f8752bdf1893b8c6dd04c2d7b6bfe3a44c77bb443c845e869f3e51b"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-7-解图.svg",
+    "bytes": 8828,
+    "sha256": "6c331546892038cf8b1331282f02cb0429acc52c28ff21e216a9ff72f9e5655a"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-8-解图.svg",
+    "bytes": 5166,
+    "sha256": "2df12c07d0b533e211cda0624ceb67b47646cdefa8f1761fbb82f9809e0fe7a3"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch06/E6-9-解图.svg",
+    "bytes": 6864,
+    "sha256": "9472c6189deddf47e5e12bf6938dba441109511fe983b36a49da6e70dba93057"
+  },
+  {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F003.svg",
     "bytes": 55578,
     "sha256": "5e41794578c81106c79c4559cfeadbe55ae00006fb2dcb42240216ba53cd845b"
@@ -12331,13 +12391,13 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F035.svg",
-    "bytes": 22371,
-    "sha256": "07dfb630efbc59c4fef3a6ebae9468a8016792b399bed40acfc7394ff101619b"
+    "bytes": 3516,
+    "sha256": "d28c34b3966d916c5fbade58d4c930e7c17b2192216f5994300c01ca82f6d8d4"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F036.svg",
-    "bytes": 30918,
-    "sha256": "b2af1d9ccc3b340bb8fd8b6c99b08df79114040391d25d8a74209e76b8974c56"
+    "bytes": 5002,
+    "sha256": "e4bf49f1f79c03bb2b926abbfc74affe3e6b93c183aa720d7a5f25f329a84bc5"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F037.svg",
@@ -12346,8 +12406,8 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F038.svg",
-    "bytes": 26369,
-    "sha256": "c1da6f62caf2b60aafa6773b5615fa0c8a7183ae936abf79d902ba6ddace084d"
+    "bytes": 4082,
+    "sha256": "ab4f09c2e5aeccf052b865ad3fe0f81cc8e9e103115e24419873e08ed02cc423"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F039.svg",
@@ -12356,8 +12416,8 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F040.svg",
-    "bytes": 35161,
-    "sha256": "d0f6743ea5ddfc744c3e9b9cd4e675b1bbee3749a89871f5aa814a00bfcdf090"
+    "bytes": 6047,
+    "sha256": "efb7df353f4a5c8b43cefc72cece8df70294bb8cf44b9d013d1c9ac2cd89cf08"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F041.svg",
@@ -12366,18 +12426,18 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F042.svg",
-    "bytes": 22872,
-    "sha256": "e84a2955bf71752fc43d1c0bc6d6d1447834b538deddfcdd6909f53fc5a28c58"
+    "bytes": 4296,
+    "sha256": "a59b9a3f6d6cc5c4e8c95e7ea98bae55219a02b43abced7c4479b29d8c222531"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F043.svg",
-    "bytes": 20700,
-    "sha256": "bc12eac77f24b1410189257c662c68bcd007d900659cbfabe60318a8aabc4d1a"
+    "bytes": 3262,
+    "sha256": "8bd535d6298008de386ea857dc0edec306f242ed763bf23d5abcd9320caee5e8"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F044.svg",
-    "bytes": 27987,
-    "sha256": "b8fb20303cb5c7e9b77cfb97867f4cfeda7fd9d52d7a517f6f2c5601c4b469c8"
+    "bytes": 4778,
+    "sha256": "22a43ffc6d483273f5e3715e391e6ba7a4a4dc5d50d901472b1ecb96b7fc4308"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F045.svg",
@@ -12401,23 +12461,23 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F047.svg",
-    "bytes": 26311,
-    "sha256": "3d4c5a9a7ddad36d6ed4fe3a4a75462cd9b4505df9cfe365025b98362cf72b86"
+    "bytes": 4318,
+    "sha256": "e9e359401bb09fedb1d537883d174b5c603f2f627610027046a5be012e68ed9d"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F048.svg",
-    "bytes": 25695,
-    "sha256": "cdcac94b8b6b9ca6696ee6ce6838bfde0c9bd345a5ecb1c0e7ea10d33355aa10"
+    "bytes": 5318,
+    "sha256": "d98f802cbe4284d15f4144b388bddced780f8c1c9a8bfd00cf84d6fe998584e6"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F049.svg",
-    "bytes": 28762,
-    "sha256": "d8348db79b9a1b4a01998669edd7d8aa554b4407324a2379fc1285bf9048cb9b"
+    "bytes": 4379,
+    "sha256": "3e189398f54dca7ce6bb8611d5decebc1f5a9c03bfb926feb69f6794d9553d7c"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F050.svg",
-    "bytes": 23452,
-    "sha256": "a6bd88e4b5ba6e8756cc17312de066c713894edc2133239fb9e74977da43a1c7"
+    "bytes": 4283,
+    "sha256": "18de86d25c2a3c3d489a1d18c415f870a2f5eb4e7ef1eabe68eac695f0cfe1ef"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch06/F051.svg",
@@ -12615,6 +12675,26 @@
     "sha256": "1e79dc553ecfa6459729562b59dd8078d4fab4aaf1f339dc528a8e7e5ed1e3b9"
   },
   {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch07/E7-1-解图.svg",
+    "bytes": 6667,
+    "sha256": "13752a526b82225e947a4c92a603dcaf3db3bdc8ce36e68ece3470c5e176524c"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch07/E7-14-解图.svg",
+    "bytes": 3429,
+    "sha256": "d8ce3e7b1b52bd4b33c862201aa3c21a51e0b66e926729e4efcda5730445d369"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch07/E7-18-解图.svg",
+    "bytes": 5101,
+    "sha256": "9563fda204b6e4b2ec993a79e75faf580d5aad3344d82fe2e15f6cd36dd0e796"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch07/E7-19-解图.svg",
+    "bytes": 3782,
+    "sha256": "5436b37ea405431714ac22dd6787275be4f19dd70c5cf0f8e9bb6527dea546f4"
+  },
+  {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F006.svg",
     "bytes": 13214,
     "sha256": "a29b79d9e0863e045b1077dd5610a28ada02d41b1607ecd5db28bb4e55c54a14"
@@ -12651,13 +12731,13 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F056.svg",
-    "bytes": 24077,
-    "sha256": "6df29f9ae50180716826f16fbefed5461f41f8554e45e0e3a1fc4f4cf6d80932"
+    "bytes": 3522,
+    "sha256": "61d952a3b5f17ad843f399eddbc74cb3907901b26f499a8d84aa468719233647"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F057.svg",
-    "bytes": 18403,
-    "sha256": "4b535429c03b65f88da7405a2daae15e4bfaeee25ae11a701bebb83e890aa239"
+    "bytes": 2868,
+    "sha256": "0f6db8f31e5d43646e415ac2319a9f9c4058c3ee54c9737f09c9b70f59c18205"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F058.svg",
@@ -12676,8 +12756,8 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F061.svg",
-    "bytes": 45769,
-    "sha256": "eac9ad767546a1321b3e945c3dd144853f3a431daed0e19d494e9a90737cb4bf"
+    "bytes": 4716,
+    "sha256": "45ad1ad97d3965d0712530cf98c7fefad64607fe329c19b1f87570e6849ed79d"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F062.svg",
@@ -12716,13 +12796,13 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F069.svg",
-    "bytes": 30182,
-    "sha256": "461804fd2f32e249140fa7d0124bf0c1ea1758e9274806e01938a08de7d670d4"
+    "bytes": 3771,
+    "sha256": "e3d5d831ddf282bf85761c107fd21c2fbf64d379898d7948ae5b3b64703cfacb"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F070.svg",
-    "bytes": 40302,
-    "sha256": "5f97686d4327d6a191b0c7db40e68cde9edd565c4de4eeb7920bd45db0edc341"
+    "bytes": 4932,
+    "sha256": "6e161a55e855d7bd1b5d927c9d203c7fd005068836b982f8ff446c66d995e141"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch07/F071.svg",
@@ -12890,6 +12970,36 @@
     "sha256": "4562a4d326a044c576a1e9eb05e6d837048c6fdf4b4c96bf5b161fb538e2c58f"
   },
   {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-2-解图.svg",
+    "bytes": 4648,
+    "sha256": "3a7eea1077957e8544b9f81e2ba59f7dae4886801966e3c0504ced40199bbf93"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-3-解图.svg",
+    "bytes": 4779,
+    "sha256": "a3033ebf24c7d9786a20dbd5ff57ae93993cf41853a0985f3c96e6d1b9d3762d"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-5-解图.svg",
+    "bytes": 4847,
+    "sha256": "9bd5249317932f8f07ffa475609469b15bd92b3fab05d7c70edbbf634f7f6483"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-7-解图.svg",
+    "bytes": 4040,
+    "sha256": "db1e1b4f0ad0ecce774100394a3fae4895ebbdd148cdeb9cf296dc82f0af5fb3"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-8-解图.svg",
+    "bytes": 3607,
+    "sha256": "d37e7c1fb27dc1be867256ddca53d4a1c0c844bb2f7b9727faaf79db8bb368dd"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch08/E8-9-解图.svg",
+    "bytes": 4057,
+    "sha256": "95417cb9c2b2b3c53038e45c4815586a5e8cebaad2e1750dc69fe1a68b805195"
+  },
+  {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F072.svg",
     "bytes": 47481,
     "sha256": "4f7d47d2c853273df230b2ffe64d768a8bafca05287048edbe692edb97ad61a0"
@@ -12901,8 +13011,8 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F074.svg",
-    "bytes": 23571,
-    "sha256": "ebf508ecf8ba1f3d30c7e38fe6f04d52c367e689e9bdb9cd2f3e2635754cf5cb"
+    "bytes": 3376,
+    "sha256": "7653b3d556c0469afb154e444c304e39b8cf3a55c6b3a9cf5b1c19564042f055"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F075.svg",
@@ -12911,13 +13021,13 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F076.svg",
-    "bytes": 25398,
-    "sha256": "e3984c9b212835c91d1a69e0ee46b4d5130e69787ae1f8382ba30f0e66083709"
+    "bytes": 3485,
+    "sha256": "d55898a70506fc6c822d24bef8edfc654cdb06adc9feaf0919d1a4087e92a68f"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F077.svg",
-    "bytes": 18092,
-    "sha256": "2d680cb0e3737ce03aae04c1bd0e9fa1a1fb2abbd7b8716861d885819eb786b8"
+    "bytes": 2636,
+    "sha256": "56d158ea51aabe0aa78999ca772b22f43e33e403583b74eccfb85a1e3bb2d3eb"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F078.svg",
@@ -12926,13 +13036,13 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F079.svg",
-    "bytes": 25421,
-    "sha256": "0bccb953f3d5cbbd15bae82710b0feab69ba1f258d408a53c86679cb14984091"
+    "bytes": 3484,
+    "sha256": "81f6df26d1beeffb42664121c40e10d9ecd7f33102494fc3ff4bad5225486956"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F080.svg",
-    "bytes": 25696,
-    "sha256": "b5a629919767a0f5d7f15f220db4240af48d8aba761996f6f2b5f0d454a93561"
+    "bytes": 3677,
+    "sha256": "47d25f2f190df21374fc17a3a463920cceccd3b79c0cbcaf61b921309e41057b"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch08/F111.svg",
@@ -12995,29 +13105,44 @@
     "sha256": "31580e885946e0b012a5a3267d2ed5c8216f21864d9b229d72e557133d708ee3"
   },
   {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch09/E9-11-解图.svg",
+    "bytes": 6589,
+    "sha256": "b52921607d05137dd6abf8366b4177a451de89c5edd9130f34d85a114872b6da"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch09/E9-18.svg",
+    "bytes": 3082,
+    "sha256": "208f7ecf52a3b45e0198ac51f356ed2564c0a9d4bfb54d0c4c6aa26cdb7886ee"
+  },
+  {
+    "path": "电路分析/10_题库/assets/chapter-redraw/ch09/E9-9-解图.svg",
+    "bytes": 10058,
+    "sha256": "3b663a063814ceb0b070be60d70ccb0da391683242c6563b173971f81a438115"
+  },
+  {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F004.svg",
     "bytes": 55649,
     "sha256": "02a06266712f94b2e5e36e570ad01a94bb540d57b30b258e0238b733a2812557"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F081.svg",
-    "bytes": 47684,
-    "sha256": "20fb09c2efac61cc8b7ed33b5e9088eae17d2100d94ad62f9351d793e1d461c0"
+    "bytes": 7288,
+    "sha256": "2999a7618506bbd617c3e97842f23c08294eb5db1aa568ff93fef89afd9fad95"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F082.svg",
-    "bytes": 26347,
-    "sha256": "c5b5b7cec64fe2fb9450fbe4a6add13d4fddc4e6464d1dc3b7a914b342c6d8c8"
+    "bytes": 5973,
+    "sha256": "b73e8bc08a96329ae5ddde1ffa8e4f772e75474002d900b82fa0df6534fe7b98"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F083.svg",
-    "bytes": 25046,
-    "sha256": "3b2b2b106c031cf4ab472946abba05ff946cb236ae034e5211ec167fdd7ead5e"
+    "bytes": 5802,
+    "sha256": "7ac5263e505682375c5c39b467e50b6c8da893b517691c6fca94a25392b1038f"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F084.svg",
-    "bytes": 21061,
-    "sha256": "3f672850a3566cda146688af77c9e6b3415481fd7c9cd9cdf81c66abffbd1c72"
+    "bytes": 4749,
+    "sha256": "cc27b9a2c27aa2eab9f349a65d03cb614540b3ce980f2344bafe4bc4cbf0a182"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F085.svg",
@@ -13026,23 +13151,23 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F086.svg",
-    "bytes": 39552,
-    "sha256": "cbfe0d46756dba1b347657404371d5c314fd2d9ca36bc5971ae7ea6b28061e4f"
+    "bytes": 9298,
+    "sha256": "fe56ed365e35b56b19a96eabeef6f9504fcc2f4a01dff4a09fd34ba5ed7172c4"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F087.svg",
-    "bytes": 48005,
-    "sha256": "5f69e361639840eca221a4e7188082098fa963d2a6144b4129b0f57de85cad52"
+    "bytes": 9556,
+    "sha256": "4ffbf8e45157420599c2b2b254a8e12e9af18672065210e734546b937f5abe98"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F088.svg",
-    "bytes": 29776,
-    "sha256": "8d0dfb896e6b4f5728146fe3d28cfdbb0ba140ef3c9c9df0355bfc05af457b1d"
+    "bytes": 6458,
+    "sha256": "9b6077e9853f71ce7d1925a2d516cdb8dd8fdc7cb43b9b2545dca54f7da440e4"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F089.svg",
-    "bytes": 45119,
-    "sha256": "31a0d4de39700ec67101fae37d7558faf44d21fde206455cf1bd3e413ffe2acb"
+    "bytes": 8144,
+    "sha256": "0a1245f63240e92f39a35f5f958ee1491e258f861b0608521e2b62dc921ae987"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F090.svg",
@@ -13056,8 +13181,8 @@
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F092.svg",
-    "bytes": 69238,
-    "sha256": "f34e20fe04eb8e34de00fbe2747f0511a38e8af1caa2c1941d30fd433405966f"
+    "bytes": 14990,
+    "sha256": "ce3884ae55b4d09c94f9b56cfaf28be4c1331b90b27b71b41c3d66a7fe912b8e"
   },
   {
     "path": "电路分析/10_题库/assets/chapter-redraw/ch09/F093.svg",
@@ -13606,8 +13731,8 @@
   },
   {
     "path": "电路分析/10_题库/仿真作业入库说明.md",
-    "bytes": 4636,
-    "sha256": "3082618d7d95e67e81cbab53bdf99d0bdd666d70fef150d7e06531b667495f98"
+    "bytes": 4600,
+    "sha256": "3c9c801f2ecf0d4402a77b830d69dcac008085fef1dcdec21465b12094c70e7b"
   },
   {
     "path": "电路分析/10_题库/成惠团队期末卷_5-9章/2015-2016模拟电路期末A_5-9章题面整理.md",
@@ -14811,23 +14936,23 @@
   },
   {
     "path": "电路分析/10_题库/第6章课后习题_题面整理.md",
-    "bytes": 45544,
-    "sha256": "02745780cfe5add7bde16bc60ba2963239382a51a1fdd364f2e73bd724704803"
+    "bytes": 57165,
+    "sha256": "1f652fea2f90a90971270aa00ca07ce70dd0659b1855498c93432171f427b359"
   },
   {
     "path": "电路分析/10_题库/第7章课后习题_题面整理.md",
-    "bytes": 25702,
-    "sha256": "eb5ab8ed4dbe5964872d09edcf6d2bcd0cff8cab3a70467f9b6b1819bccc627e"
+    "bytes": 32679,
+    "sha256": "497a743701fc39d32702539d89808d5a839d69b263834b88b7b9190e441d47f9"
   },
   {
     "path": "电路分析/10_题库/第8章课后习题_题面整理.md",
-    "bytes": 14653,
-    "sha256": "b3e3aa93ed4b5d6b607b7467b077efaee62eee87524e5e848f7243edc957ad5f"
+    "bytes": 17340,
+    "sha256": "f6fb99573d2a659286042b3475d658910819a8123609cad8a2c980ee3af1ac1a"
   },
   {
     "path": "电路分析/10_题库/第9章课后习题_题面整理.md",
-    "bytes": 29264,
-    "sha256": "ab44c5d7c6768502d6f72ebee0e0ece52acd777addbbb7b5451840da3b365e60"
+    "bytes": 34337,
+    "sha256": "e29baf4b5f1eb388e94a594e8146622bdfeb08347d0f0bda5e3f4afb7f9b1adf"
   },
   {
     "path": "电路分析/20_知识/README.md",
@@ -15022,12 +15147,12 @@
   {
     "path": "电路分析/40_派生视图/考频矩阵.md",
     "bytes": 33934,
-    "sha256": "4f62ec543875ab8471e84db31b47dafad82d523c3d95f5d0f80e5e342cba5361"
+    "sha256": "b69b036d888a2a7747ddbd4281a47950df6995a3011b61573d80023e6f45b00a"
   },
   {
     "path": "电路分析/40_派生视图/解答完成索引.md",
-    "bytes": 6453,
-    "sha256": "9224d570d45002ba14e31cfcd99aeaf801c3c4b30f379b430388ee8651056309"
+    "bytes": 7046,
+    "sha256": "7f2c32826bdb8b9bd0dac77f02f3bc723233d63b966e5c1c3e0705d289f66b38"
   },
   {
     "path": "电路分析/40_派生视图/逐章图像重绘/全科重绘进度与待确认.md",
@@ -15152,7 +15277,7 @@
   {
     "path": "电路分析/90_缓存/s2-frequency-analysis.json",
     "bytes": 271510,
-    "sha256": "650f88e047652319da3a739a5cd17416938958bcb51b42618bd4bf358e2b7763"
+    "sha256": "198411f5176d6bd9018f1b3bf858c4ef28a301c2c278c44dd67b6f68c497544e"
   },
   {
     "path": "电路分析/90_缓存/s8-solo-20260909/chapter06-visual-sources.json",
@@ -15176,8 +15301,8 @@
   },
   {
     "path": "电路分析/README.md",
-    "bytes": 2033,
-    "sha256": "46e044811c684e6935cffda5e54a0a70806dfd2341b60b66b9d7745527c1b628"
+    "bytes": 2359,
+    "sha256": "a6b8563e539aebcfcf8f27793763a8e96376542ba37e97e940b3fef5c1e9a22a"
   },
   {
     "path": "电路分析/课程口径.md",
