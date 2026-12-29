@@ -19,9 +19,15 @@ def file_index(root):
 
 def excluded(path):
     """Return the exclusion category, or None for course reading material."""
-    p = Path(path)
+    p = Path(str(path).replace(chr(92), "/"))
     parts = p.parts
     name = p.name.lower()
+    if {"30_我的数据", "s7-dialogue", "s10-events"} & set(parts) or name in {
+        "学生状态快照.md", "本轮练习候选.md", "复盘报告.md", "冲刺包.md"
+    }:
+        return "private_study"
+    if re.search(r"(?:QQ(?:群)?|群号)\s*\d{5,}", p.as_posix(), re.I):
+        return "class_identifier"
     if parts and parts[0] == 'tools' and name in {'publish_policy.py', 'export_year1.py'}:
         return None
     if p.suffix.lower() in {'.py', '.pyc', '.js', '.sh', '.ps1', '.bat'}:
